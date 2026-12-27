@@ -7,6 +7,7 @@ import ollama
 
 SMALL = "qwen2.5:3b"
 LARGE = "qwen2.5:7b"
+CONTEXT = 16384  # same on every computer; a longer prompt would be cut
 
 # OLLAMA_HOST=0.0.0.0 tells the server to listen everywhere, but Windows cannot
 # connect to that address, so we call the local machine instead.
@@ -29,7 +30,8 @@ def ask_json(model, system, user, schema):
         messages=[{"role": "system", "content": system},
                   {"role": "user", "content": user}],
         format=schema,
-        options={"temperature": 0, "seed": 2026, "num_predict": 300},
+        options={"temperature": 0, "seed": 2026, "num_predict": 300,
+                 "num_ctx": CONTEXT},
     )
     return Answer(
         data=json.loads(r["message"]["content"]),
@@ -42,7 +44,8 @@ def ask_json(model, system, user, schema):
 def ask_tools(model, messages, tools):
     """Let a model choose tools. Returns (message, tokens, seconds)."""
     r = _client.chat(model=model, messages=messages, tools=tools,
-                     options={"temperature": 0, "seed": 2026, "num_predict": 300})
+                     options={"temperature": 0, "seed": 2026, "num_predict": 300,
+                 "num_ctx": CONTEXT})
     tokens = (r.get("prompt_eval_count") or 0) + (r.get("eval_count") or 0)
     seconds = ((r.get("total_duration") or 0) - (r.get("load_duration") or 0)) / 1e9
     return r["message"], tokens, seconds

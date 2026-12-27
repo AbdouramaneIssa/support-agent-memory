@@ -130,6 +130,15 @@ class Memory:
                              metadatas=[{"customer": self._hash(customer_id)}])
             return cur.lastrowid
 
+    def get_customers(self):
+        with self.lock:
+            rows = self.db.execute(
+                "SELECT customer_id, MIN(brand) AS brand FROM"
+                " (SELECT customer_id, brand FROM facts UNION"
+                "  SELECT customer_id, brand FROM summaries)"
+                " GROUP BY customer_id ORDER BY customer_id")
+            return [dict(r) for r in rows]
+
     def get_summaries(self, customer_id):
         with self.lock:
             rows = self.db.execute(

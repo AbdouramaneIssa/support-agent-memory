@@ -11,6 +11,7 @@ from backend.memory.store import CLAIMED
 
 FACT_TYPES = ["device", "address", "phone", "order", "issue", "refund", "other"]
 EXACT_TYPES = {"device", "address", "phone", "order"}  # must be copied word for word
+SINGLE_TYPES = {"address", "phone"}  # only one is current at a time
 MAX_ROUNDS = 3
 
 SYSTEM = """You manage the memory of a customer support team.
@@ -46,6 +47,7 @@ READ_WRITE = [
           fact_type=_TYPE, value=_TEXT),
     _tool("search_memory", "Find what we know about this customer.", query=_TEXT),
 ]
+WRITE = READ_WRITE[:2]
 FORGET = [
     _tool("delete_fact", "Forget one type of fact.", fact_type=_TYPE),
     _tool("delete_customer", "Forget everything about this customer."),
@@ -69,7 +71,8 @@ def run(memory, customer_id, brand, message, date, route, model,
     if route == "off_topic":
         return result
     # Deletion tools exist only when the Router saw a "forget me" request.
-    tools = FORGET if route == "forget_me" else READ_WRITE
+    # "history" = loading an old conversation: nothing to search for.
+    tools = {"forget_me": FORGET, "history": WRITE}.get(route, READ_WRITE)
     allowed = {t["function"]["name"] for t in tools}
     messages = [{"role": "system", "content": SYSTEM},
                 {"role": "user", "content": json.dumps(
@@ -115,7 +118,10 @@ def _execute(memory, customer_id, brand, message, date, source_tweet,
         for f in memory.get_facts(customer_id):
             if (f["fact_type"], f["value"].casefold()) == (fact_type, value.casefold()):
                 return "already known"
-        store = memory.add_fact if name == "add_fact" else memory.update_fact
+        # Small models often "add" a new address. Two current addresses make no
+        # sense, so the newest one always replaces the other.
+        replace = name == "update_fact" or fact_type in SINGLE_TYPES
+        store = memory.update_fact if replace else memory.add_fact
         store(customer_id, brand, fact_type, value, date,
               status=CLAIMED, source_tweet=source_tweet)
         return "stored"

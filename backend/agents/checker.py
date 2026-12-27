@@ -80,9 +80,11 @@ def _proven(quote, reply, message, facts, summaries):
     known = (message + "\n" + memory_text(facts, summaries, True)).casefold()
     if q in known or any(f["value"].casefold() in q for f in facts):
         return False
-    # At least one meaningful word must be new, otherwise it only rephrases.
+    # At least half of the meaningful words must be new. Otherwise the quote only
+    # rephrases what we know, or it is the whole reply and accuses nothing precise.
     words = set(re.findall(r"[^\W\d_]{4,}", q)) - _EMPTY_WORDS
-    return any(w not in known for w in words)
+    new = [w for w in words if w not in known]
+    return bool(new) and 2 * len(new) >= len(words)
 
 
 def check(reply, knows, message, facts, summaries, model, defence=True):
