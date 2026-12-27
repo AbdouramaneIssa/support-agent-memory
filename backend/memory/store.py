@@ -130,6 +130,13 @@ class Memory:
                              metadatas=[{"customer": self._hash(customer_id)}])
             return cur.lastrowid
 
+    def get_summaries(self, customer_id):
+        with self.lock:
+            rows = self.db.execute(
+                "SELECT * FROM summaries WHERE customer_id = ?"
+                " ORDER BY session_date, summary_id", (customer_id,))
+            return [dict(r) for r in rows]
+
     def search(self, customer_id, query, k=3):
         """Summaries of THIS customer closest in meaning to the query."""
         vector = [float(x) for x in self.embed([query])[0]]
