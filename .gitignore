@@ -1,0 +1,17 @@
+# Full dataset: each of us downloads it from Kaggle
+data/raw/
+
+# Generated databases
+*.db
+chroma_db/
+
+# Secrets
+.env
+
+# Python
+.venv/
+__pycache__/
+
+# React
+node_modules/
+dist/
