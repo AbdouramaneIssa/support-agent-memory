@@ -1,0 +1,154 @@
+[
+  {
+    "session_no": 1,
+    "date": "2017-08-29",
+    "turns": [
+      {
+        "author": "brand",
+        "text": "Hi, Trey. How may I be of assistance? *AST"
+      },
+      {
+        "author": "customer",
+        "text": "..I hear something back. That's a long time to go without a putter especially if I golf for a living"
+      },
+      {
+        "author": "brand",
+        "text": "Right, that is definitely inconvenient. Do you have some sort of claim number? *AST"
+      },
+      {
+        "author": "customer",
+        "text": "00104126"
+      },
+      {
+        "author": "brand",
+        "text": "Thanks let me see if there is anything I can do on my end. *AST"
+      },
+      {
+        "author": "customer",
+        "text": "thank you. I've had a notice left in my bag before letting me know my bag was checked but this has never happened."
+      },
+      {
+        "author": "brand",
+        "text": "Thank you much for your patience. Seems the case is at the beginning of its process. No update. *AST"
+      }
+    ]
+  },
+  {
+    "session_no": 2,
+    "date": "2017-09-09",
+    "turns": [
+      {
+        "author": "customer",
+        "text": "hi, anymore word on the case? I have the ref #"
+      },
+      {
+        "author": "brand",
+        "text": "Hi, Trey. I'd be happy to take a look. Please allow me a few moments for review. *AJZ"
+      },
+      {
+        "author": "customer",
+        "text": "LAXDL31119"
+      },
+      {
+        "author": "brand",
+        "text": "Trey, I am sending another status request to our Baggage team to see if there is an update on your file. *HCA"
+      }
+    ]
+  },
+  {
+    "session_no": 3,
+    "date": "2017-09-19",
+    "turns": [
+      {
+        "author": "customer",
+        "text": "it's getting closer to 4 weeks. Haven't heard anything as of yet"
+      },
+      {
+        "author": "brand",
+        "text": "I have sent an email to our Baggage Team and will let you know when I hear from them. Thank you for checking with us. *HRO"
+      },
+      {
+        "author": "brand",
+        "text": "...08-31. Thank you for your patience. *HRO 2/2"
+      }
+    ]
+  },
+  {
+    "session_no": 4,
+    "date": "2017-09-27",
+    "turns": [
+      {
+        "author": "customer",
+        "text": "hi, any luck with the case?"
+      },
+      {
+        "author": "brand",
+        "text": "I have sent another follow-up email to our baggage department. I'll let you know what I find out for you. 3/3 *TJW"
+      },
+      {
+        "author": "customer",
+        "text": "ok. It's just we're going on 4 weeks"
+      },
+      {
+        "author": "brand",
+        "text": "My sincere apologies for the delay in a response on your claim. I will let you know what I find out as soon as I get a reply. *TJW"
+      },
+      {
+        "author": "customer",
+        "text": "ok thanks"
+      },
+      {
+        "author": "brand",
+        "text": "Trey, the Customer Care department said they have reached out to you regarding a settlement. *TJW"
+      }
+    ]
+  },
+  {
+    "session_no": 5,
+    "date": "2017-10-24",
+    "turns": [
+      {
+        "author": "customer",
+        "text": "hi, nothing has been received yet."
+      },
+      {
+        "author": "brand",
+        "text": "My apologies for the delay in your claim. I will reach out to our Baggage Team and give you an update once hear back from them. In... 1/2"
+      },
+      {
+        "author": "brand",
+        "text": "...the mean time you can call them directly at (800) 325 8224 . Thank you. *HRO 2/2"
+      },
+      {
+        "author": "brand",
+        "text": "After the Baggage Team got back with me they advised the check was requested on Sep 29 th and normally takes up to 14 days to... 1/2"
+      },
+      {
+        "author": "brand",
+        "text": "...process. Hopefully you will receive it soon. Thank you for checking with us. *HRO 2/2"
+      }
+    ]
+  },
+  {
+    "session_no": 6,
+    "date": "2017-10-27",
+    "turns": [
+      {
+        "author": "customer",
+        "text": "was the correct address used since it's been well over 14 days?"
+      },
+      {
+        "author": "brand",
+        "text": "Hi, Trey. I am sorry that this has not been resolved. I will reach out to our Baggage team to ensure we have to correct (cont.) *HJB"
+      },
+      {
+        "author": "brand",
+        "text": "address on file. Can you please verify the correct mailing address via DM. *HJB"
+      },
+      {
+        "author": "brand",
+        "text": "Please click on the following link to DM. *HJB"
+      }
+    ]
+  }
+]

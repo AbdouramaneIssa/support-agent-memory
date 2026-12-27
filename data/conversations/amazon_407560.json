@@ -1,0 +1,76 @@
+[
+  {
+    "session_no": 1,
+    "date": "2017-10-25",
+    "turns": [
+      {
+        "author": "brand",
+        "text": "Je suis désolée pour le retard, quel est le transporteur de votre colis? ^MA"
+      },
+      {
+        "author": "customer",
+        "text": "Je crois que c'est UPS. J'espère juste que c'est un simple retard et qu'il n'y a pas eu d'erreur."
+      },
+      {
+        "author": "brand",
+        "text": "Que mentionne le suivi de votre colis actuellement ? ^KD"
+      },
+      {
+        "author": "customer",
+        "text": "Il me dit toujours livraison prévue avant 20h (sa montre doit être cassée 😉)."
+      },
+      {
+        "author": "brand",
+        "text": "Désolé pour cela. N'hésitez pas à nous joindre via pour effectuer de plus amples vérifications ^KD"
+      },
+      {
+        "author": "customer",
+        "text": "Aujourd'hui c'était la date de livraison estimée, pour une fois c'était trop optimiste. Je reviens vers vous s'il n'arrive pas prochainement"
+      },
+      {
+        "author": "brand",
+        "text": "Nous resterons à votre entière disposition :). ^BR"
+      }
+    ]
+  },
+  {
+    "session_no": 2,
+    "date": "2017-11-15",
+    "turns": [
+      {
+        "author": "brand",
+        "text": "Oh 😍! Il ne faut surtout pas énerver nos petits mordus de lecture. Quelle est la date de livraison prévue pour le second colis s'il vous plaît? ^SA"
+      },
+      {
+        "author": "customer",
+        "text": "Je crois qu'il est censé arriver demain ou vendredi. Ils tiendront avec ce qui est déjà arrivé (en avance en plus 😉). Merci !"
+      },
+      {
+        "author": "brand",
+        "text": "C'est pour bientôt alors :) Tenez-nous au courant s'il vous plaît... Sinon, quelle est la catégorie de livres que vos enfants préfèrent le plus 😜😝? ^SA"
+      },
+      {
+        "author": "customer",
+        "text": "En fait ils lisent de tout. Mon grand (bientôt 9 ans) lit surtout des bandes dessinées et toutes sortes de livres jeunesse. Et il lit à sa petite sœur (bientôt 4 ans) ce qu'elle lui demande."
+      },
+      {
+        "author": "brand",
+        "text": "C'est magnifique cette complicité entre frere et soeur 😍 N'hésitez pas à nous tenir au courant de la livraison Nathalie ☺️"
+      }
+    ]
+  },
+  {
+    "session_no": 3,
+    "date": "2017-11-17",
+    "turns": [
+      {
+        "author": "customer",
+        "text": "Ça y est tout est arrivé ! Merci pour la livraison rapide et soignée, on a de quoi lire et s'occuper pour un moment avec les enfants 👍"
+      },
+      {
+        "author": "brand",
+        "text": "Très bien Natalie. Merci de nous avoir informé. Nous restons à votre disposition en cas de besoin. ^SB"
+      }
+    ]
+  }
+]

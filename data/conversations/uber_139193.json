@@ -1,0 +1,56 @@
+[
+  {
+    "session_no": 1,
+    "date": "2017-11-11",
+    "turns": [
+      {
+        "author": "brand",
+        "text": "Sorry to hear about that! Can you please contact us via so our team can connect?"
+      },
+      {
+        "author": "customer",
+        "text": "I️ have in fact. Go check it out."
+      },
+      {
+        "author": "brand",
+        "text": "We're so sorry about that! Please send us a DM with your email address with details so we can connect."
+      }
+    ]
+  },
+  {
+    "session_no": 2,
+    "date": "2017-11-17",
+    "turns": [
+      {
+        "author": "brand",
+        "text": "Hi, Harrison. Please send us a DM with details on your support inquiry and we'll be glad to help."
+      },
+      {
+        "author": "customer",
+        "text": "That’s not true you’ll just send me a formatted tweet to complain in the app. That’s not helping not customer service. #DooDooBrown"
+      }
+    ]
+  },
+  {
+    "session_no": 3,
+    "date": "2017-11-19",
+    "turns": [
+      {
+        "author": "brand",
+        "text": "We're sorry to hear about the trouble! We're currently reviewing your email and will follow up shortly."
+      },
+      {
+        "author": "customer",
+        "text": "Yeah it stinks. Ruins the point of the service. Ruins confidence in placing orders. No bueno"
+      },
+      {
+        "author": "brand",
+        "text": "A member of our team will be in touch as soon as possible. Thank you for your patience."
+      },
+      {
+        "author": "brand",
+        "text": "Sorry for the delay, Harrison. Our team has followed up with you via email regarding this matter. If you have further questions or concerns, please reply to the email thread and we'll be sure to follow up with you."
+      }
+    ]
+  }
+]

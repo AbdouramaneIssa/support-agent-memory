@@ -1,0 +1,104 @@
+[
+  {
+    "session_no": 1,
+    "date": "2017-10-21",
+    "turns": [
+      {
+        "author": "brand",
+        "text": "Hey there. That doesn't sound good. Can you let us know the device, along with the Android and Spotify versions you're rocking? /QI"
+      },
+      {
+        "author": "customer",
+        "text": "Samsung Galaxy S8+, Android 7.0, Spotify 8.4.19.792. Today it's loading the app but not updating current song data when the track changes =/"
+      },
+      {
+        "author": "brand",
+        "text": "Thanks for the info. Can you try logging out of Spotify, restarting your device, and logging back in to see if that helps? /NY"
+      },
+      {
+        "author": "customer",
+        "text": "Will do; I'll get back to you."
+      },
+      {
+        "author": "brand",
+        "text": "Great! Keep us posted /DF"
+      }
+    ]
+  },
+  {
+    "session_no": 2,
+    "date": "2017-10-27",
+    "turns": [
+      {
+        "author": "customer",
+        "text": "It didn't really help."
+      },
+      {
+        "author": "brand",
+        "text": "Hmm. Could you send us your account's username or email address via DM? We'll take a look backstage /LP"
+      },
+      {
+        "author": "customer",
+        "text": "I don't mind doing it here, since I share here; username xaedere. Thanks."
+      },
+      {
+        "author": "brand",
+        "text": "We're afraid we'll also need the email address on your account. We'd suggest sending it via DM to make sure your info stays secure /LP"
+      },
+      {
+        "author": "customer",
+        "text": "Ah, of course. Well, that's no problem."
+      },
+      {
+        "author": "brand",
+        "text": "Thanks! We'll keep an eye out for your DM 🙂 /LP"
+      },
+      {
+        "author": "customer",
+        "text": "Also, if you need both you should've said \"and\" instead of just \"or\" =P"
+      },
+      {
+        "author": "customer",
+        "text": "Already sent it."
+      },
+      {
+        "author": "brand",
+        "text": "Sorry about that! We've sent a reply to your DM. Let's carry on chatting there /LP"
+      },
+      {
+        "author": "customer",
+        "text": "Still having problems even after installing the new version, sigh. I DMed you screenshots."
+      },
+      {
+        "author": "brand",
+        "text": "We've just replied to your DM. We'll carry on helping out there /MU"
+      }
+    ]
+  },
+  {
+    "session_no": 3,
+    "date": "2017-11-29",
+    "turns": [
+      {
+        "author": "brand",
+        "text": "Hey, that doesn't sound right. Can you let us know the Android and Spotify versions you're using? Also, is your Last.fm app up to date? /RH"
+      },
+      {
+        "author": "customer",
+        "text": "It really doesn't, does it?! Android 7.0, Spotify 8.4.25.771 armV7. And so far as I know it is, but I'll check. (Here's an example of the Spotify issue alone.)"
+      },
+      {
+        "author": "brand",
+        "text": "Thanks for the info. Can you try logging out of both apps > restarting your phone > logging back in? Let us know if that makes a difference /RH"
+      },
+      {
+        "author": "customer",
+        "text": "OK so far, but it did take a few tracks before it packed in last time. I'll keep an eye and let you know."
+      },
+      {
+        "author": "brand",
+        "text": "Sounds like a plan! We’ll be on the lookout if anything else comes up /GK"
+      }
+    ]
+  }
+]

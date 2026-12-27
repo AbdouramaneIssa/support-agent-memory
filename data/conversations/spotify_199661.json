@@ -1,0 +1,48 @@
+[
+  {
+    "session_no": 1,
+    "date": "2017-10-07",
+    "turns": [
+      {
+        "author": "brand",
+        "text": "Hi there. Thanks for letting us know. We'll get this reported. Great detective work! /QI"
+      },
+      {
+        "author": "customer",
+        "text": "Not a problem. Hopefully you'll fix it soon."
+      },
+      {
+        "author": "brand",
+        "text": "We appreciate your Have a great day /DR"
+      }
+    ]
+  },
+  {
+    "session_no": 2,
+    "date": "2017-10-09",
+    "turns": [
+      {
+        "author": "customer",
+        "text": "Hi there. I'll answer your survey once my request is fixed. I'd be really happy to see that you keep your word 😉"
+      },
+      {
+        "author": "brand",
+        "text": "We understand. If you ever need us again, just give us a shout. We're always here to help /CB"
+      }
+    ]
+  },
+  {
+    "session_no": 3,
+    "date": "2017-10-14",
+    "turns": [
+      {
+        "author": "customer",
+        "text": "Yey you did it!Thanks a lot.Any luck that you can also include these albums by ? They were all released under"
+      },
+      {
+        "author": "brand",
+        "text": "No worries! We’d love to have all of her stuff available, but we have some info about content here: /NY"
+      }
+    ]
+  }
+]

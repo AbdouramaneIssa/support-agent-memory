@@ -1,0 +1,70 @@
+[
+  {
+    "session_no": 1,
+    "date": "2017-11-04",
+    "turns": [
+      {
+        "author": "customer",
+        "text": "Any update?"
+      },
+      {
+        "author": "brand",
+        "text": "Thank you for reaching out. A member of our team has followed up with you via email. Please let us know if you have any questions."
+      },
+      {
+        "author": "customer",
+        "text": "Nobody followed up with me. All I got is an automated reply in Uber app"
+      },
+      {
+        "author": "brand",
+        "text": "We're sorry to hear about the trouble. A member of our team is reviewing your account and will be following up as soon as possible."
+      }
+    ]
+  },
+  {
+    "session_no": 2,
+    "date": "2017-11-15",
+    "turns": [
+      {
+        "author": "brand",
+        "text": "Thanks for following up, Rakend. We can see that the promotion in question applied to one of your recent trips. To keep receiving the 6th ride discount promotion keep taking trips while using the required payment method."
+      },
+      {
+        "author": "customer",
+        "text": "Hello, I'm not talking about recent trips. I've been using MasterCard for ~100trips during that offer. But only after recent complaint I've got the offer. I contacted support many times. All I'm getting is same reply."
+      },
+      {
+        "author": "brand",
+        "text": "Thank you for reaching out. A member of our team has followed up with you via email. From there you can reply with any further inquiries and questions you may have in regards to this concern. Please let us know if you have any additional questions or concerns."
+      }
+    ]
+  },
+  {
+    "session_no": 3,
+    "date": "2017-11-16",
+    "turns": [
+      {
+        "author": "customer",
+        "text": "No one contacted me. All i got is same message in Uber app to which I'm unable to respond."
+      },
+      {
+        "author": "brand",
+        "text": "We've received your in-app support inquiry. A member of our team will follow up with you there as soon as possible. We do appreciate your patience while we look into this for you. Please stay tuned for an update."
+      }
+    ]
+  },
+  {
+    "session_no": 4,
+    "date": "2017-11-26",
+    "turns": [
+      {
+        "author": "customer",
+        "text": "Pls help. They are hiding the issue due to bug in the app. I'm a regular user."
+      },
+      {
+        "author": "brand",
+        "text": "In an effort to enhance your support experience, and to avoid further confusion we'll be following up any further questions or concerns you may have through in-app support. Thank you so much for your patience and understanding with us."
+      }
+    ]
+  }
+]

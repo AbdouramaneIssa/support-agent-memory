@@ -1,0 +1,60 @@
+[
+  {
+    "session_no": 1,
+    "date": "2017-10-28",
+    "turns": [
+      {
+        "author": "brand",
+        "text": "Is your Android TV firmware up-to-date? We currently support all the devices shown here: ^MB"
+      },
+      {
+        "author": "customer",
+        "text": "Yep, the app is installed but I just wasn't sure if it would work as I'm in the Republic of Ireland as we had to wait for the PS4 app"
+      },
+      {
+        "author": "brand",
+        "text": "Hey Daniel. Please get in touch - a digital specialist will be happy to assist. Keep us posted. ^TP"
+      }
+    ]
+  },
+  {
+    "session_no": 2,
+    "date": "2017-11-12",
+    "turns": [
+      {
+        "author": "brand",
+        "text": "I'm sorry for the wait. This indicates that the controller is likely out of stock, but due back in-stock soon. Our dispatch time frames don't include when an item is out of stock, but will arrive by the date listed at check out and confirmation e-mail. ^AN"
+      },
+      {
+        "author": "customer",
+        "text": "It's the same for everything I look at, it says get it for November 21st"
+      },
+      {
+        "author": "brand",
+        "text": "Have you had a chance to contact us to report this delivery estimate: If you have, what options did they go over with you? Were they going to have our developers look into it further? ^AF"
+      }
+    ]
+  },
+  {
+    "session_no": 3,
+    "date": "2017-11-17",
+    "turns": [
+      {
+        "author": "brand",
+        "text": "Can I ask, what was the original delivery date given to you on the confirmation email please? Has your estimated delivery date changed please? ^GA"
+      },
+      {
+        "author": "brand",
+        "text": "Hi, Sometimes packages can be dispatched and delivered on the same day. What does the tracking currently say? ^KK"
+      },
+      {
+        "author": "customer",
+        "text": "Says between the 17th and 24th, it's just annoying more than anything really."
+      },
+      {
+        "author": "brand",
+        "text": "What delivery speed did you select when ordering? ^PK"
+      }
+    ]
+  }
+]

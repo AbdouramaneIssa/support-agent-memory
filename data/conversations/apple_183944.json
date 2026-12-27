@@ -1,0 +1,48 @@
+[
+  {
+    "session_no": 1,
+    "date": "2017-10-06",
+    "turns": [
+      {
+        "author": "brand",
+        "text": "We want to help. Did you device recover missing items from a backup?"
+      },
+      {
+        "author": "customer",
+        "text": "It attempted to, however many things are still missing or \"unable to download\" 🙄 Not to mention it takes 7 years to do anything 🐌 #snailpace"
+      },
+      {
+        "author": "brand",
+        "text": "OK, since you are restoring from backup. Make sure that you're connected to Wi-Fi:"
+      }
+    ]
+  },
+  {
+    "session_no": 2,
+    "date": "2017-10-08",
+    "turns": [
+      {
+        "author": "customer",
+        "text": "Awh it's ok, I've been advised to buy a new iPhone, since 6's won't support the new update and will now be 'useless' 🙂 thanks tho x"
+      },
+      {
+        "author": "brand",
+        "text": "We understand. We'd like to let you know that the iPhone 6 is compatible with iOS 11:"
+      }
+    ]
+  },
+  {
+    "session_no": 3,
+    "date": "2017-10-10",
+    "turns": [
+      {
+        "author": "customer",
+        "text": "Thought it may be compatible, I doubt that it's useable? I can't send/ receive messages/calls and nowww can't even set an alarm 🙄 #nothappy"
+      },
+      {
+        "author": "brand",
+        "text": "Send us a DM and we'll continue there."
+      }
+    ]
+  }
+]

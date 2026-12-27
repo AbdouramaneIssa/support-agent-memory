@@ -1,0 +1,136 @@
+[
+  {
+    "session_no": 1,
+    "date": "2017-11-02",
+    "turns": [
+      {
+        "author": "brand",
+        "text": "Thanks for sharing this with us. We will get this reviewed internally. ^CB"
+      },
+      {
+        "author": "customer",
+        "text": "Thank you so much. I was concerned because the new book is release date is nearing."
+      },
+      {
+        "author": "brand",
+        "text": "I get your concern, thanks for flagging this. ^MJ"
+      },
+      {
+        "author": "customer",
+        "text": "Thank you. The team seems to be working on this. I already see changes. Way to go."
+      },
+      {
+        "author": "brand",
+        "text": "You're welcome. Do keep us posted for any further concerns. We'll be glad to help. ^VN"
+      },
+      {
+        "author": "customer",
+        "text": "I had raised a ticket for merging my Amazon account and author page. Is it possible?"
+      },
+      {
+        "author": "brand",
+        "text": "I understand your concern, please contact us here: so that we can assist you accordingly. ^MN"
+      },
+      {
+        "author": "customer",
+        "text": "I've already done that."
+      }
+    ]
+  },
+  {
+    "session_no": 2,
+    "date": "2017-11-22",
+    "turns": [
+      {
+        "author": "brand",
+        "text": "Sorry to hear that your issue is still unresolved. If you've dropped an email to our support team, I expect your issue is currently being looked upon by us. However, if your concern is still bothering you, feel free to reach us back. ^HS"
+      },
+      {
+        "author": "customer",
+        "text": "I did send another email and was directed to Authors central. I sent an email there too. Where else should I go now?"
+      },
+      {
+        "author": "brand",
+        "text": "We apologize for the hassle. We'd like to make this right for you. Kindly, drop your details here: and we'll get in touch with you soon. ^BV"
+      }
+    ]
+  },
+  {
+    "session_no": 3,
+    "date": "2017-11-24",
+    "turns": [
+      {
+        "author": "customer",
+        "text": "I did drop the details here I think. It's such a simple task to provide proper browsing categories for the books. Why is it not happening?"
+      },
+      {
+        "author": "brand",
+        "text": "If you've shared the details in the link provided earlier, you should've received a correspondence by now here : . Please check. ^SD"
+      }
+    ]
+  },
+  {
+    "session_no": 4,
+    "date": "2017-11-26",
+    "turns": [
+      {
+        "author": "customer",
+        "text": "I did look it up. It asked for Order number and this is not about order, it is about the browsing categories. There is no option for that."
+      },
+      {
+        "author": "brand",
+        "text": "I understand your concern regarding the browsing categories. Please reply to the correspondence with your concern and we will look into it. ^AH"
+      },
+      {
+        "author": "customer",
+        "text": "I will look again but there is no column to write the concern. It asks for order number etc. Am I missing something? If I leave the columns empty the form doesn't get sent."
+      },
+      {
+        "author": "brand",
+        "text": "Kindly fill the block requesting for order number as \"NA\" and submit the details. We'll look into the concern and reach out to you soon. ^AP"
+      },
+      {
+        "author": "customer",
+        "text": "This is what happens. Why not just look into things without putting me through this hassle? So many emails and tweets later the issue remains unsolved."
+      },
+      {
+        "author": "brand",
+        "text": "We'd like to help you out. However, Twitter being a social media platform, we cannot access your Amazon account via Twitter. Please submit the form by entering random 4-digits in the order block. Do keep us posted if the issue persists. ^AP"
+      },
+      {
+        "author": "customer",
+        "text": "Doing. I sent many emails through your customer care help too but still doing as told"
+      },
+      {
+        "author": "brand",
+        "text": "I get your concern. We'll certainly look into it. Could you please confirm if you've shared your details through the link? ^AP"
+      },
+      {
+        "author": "customer",
+        "text": "Yes, I have."
+      },
+      {
+        "author": "brand",
+        "text": "Thanks for the confirmation. Our team will check and get back to you with an update soon. Request you to wait. ^NK"
+      }
+    ]
+  },
+  {
+    "session_no": 5,
+    "date": "2017-12-01",
+    "turns": [
+      {
+        "author": "brand",
+        "text": "Hello. Just to confirm which account is your author central with now? Are you looking to create a UK author central account or customer account? ^NV"
+      },
+      {
+        "author": "customer",
+        "text": "UK author central account. I have it already on"
+      },
+      {
+        "author": "brand",
+        "text": "Hey, please contact us here: and we'll be able to assist you further.^MA"
+      }
+    ]
+  }
+]

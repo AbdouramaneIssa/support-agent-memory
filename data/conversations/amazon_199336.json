@@ -1,0 +1,138 @@
+[
+  {
+    "session_no": 1,
+    "date": "2017-10-08",
+    "turns": [
+      {
+        "author": "brand",
+        "text": "Not all EMI options are under 'no cost' offer. Kindly check with the pertinent details under the item detail page. ^CB"
+      },
+      {
+        "author": "customer",
+        "text": "Go get a coffee. Your team acknowledge the mistake and fixed it."
+      },
+      {
+        "author": "customer",
+        "text": "Here are the updated screenshots which would help you realize the issue stands fixed."
+      },
+      {
+        "author": "brand",
+        "text": "Sorry for that. We'll definitely work on the miss. ^PS"
+      },
+      {
+        "author": "customer",
+        "text": "#takeiteasy bro don't ever under estimate your customers. In today's time they do their home work and then complaint."
+      },
+      {
+        "author": "brand",
+        "text": "I'll be sure to pass your feedback to the concerned team. ^SG"
+      }
+    ]
+  },
+  {
+    "session_no": 2,
+    "date": "2017-10-14",
+    "turns": [
+      {
+        "author": "brand",
+        "text": "Sorry for the trouble. Please connect with us here: and we'll have this checked. ^KA"
+      },
+      {
+        "author": "customer",
+        "text": "Nobody has time 4 that. I brought it to ur notice 4 ur benefit. If ur interested do it else Chuck it. Your sales are going to be impacted."
+      },
+      {
+        "author": "brand",
+        "text": "Please contact our support team through the link provided earlier and we will get the issue resolved at the earliest. ^GU"
+      },
+      {
+        "author": "customer",
+        "text": "Look here. I am not sure who hired you but you definitely not doing the KRA of a CC. Its ur job to relay back the issue else I fail to understand what is the use of online support."
+      },
+      {
+        "author": "brand",
+        "text": "Thanks for your insight on this. We'll consider your comments as feedback and ensure to pass it internally for improvements. ^AB"
+      }
+    ]
+  },
+  {
+    "session_no": 3,
+    "date": "2017-10-15",
+    "turns": [
+      {
+        "author": "brand",
+        "text": "We update our stock depending on the data we receive from our sellers. Stay tuned to the website for further updates. ^SQ"
+      },
+      {
+        "author": "customer",
+        "text": "Yup. Looks like it has been the hottest seller this #Diwali #iPhone8Plus"
+      }
+    ]
+  },
+  {
+    "session_no": 4,
+    "date": "2017-10-22",
+    "turns": [
+      {
+        "author": "brand",
+        "text": "Estimated delivery date for the order will be calculated depending upon certain factors like availability of the item 1/n ^SH"
+      },
+      {
+        "author": "brand",
+        "text": "with the seller, availability of courier etc. The estimated delivery date given at the time order was placed is the 2/n ^SH"
+      },
+      {
+        "author": "brand",
+        "text": "best we could have provided at that particular time. Kindly wait until estimated date and I'm positive your 3/n ^SH"
+      },
+      {
+        "author": "brand",
+        "text": "order will be delivered. 4/n ^SH"
+      },
+      {
+        "author": "customer",
+        "text": "In this there is only seller I.e. so how come this issue?"
+      },
+      {
+        "author": "brand",
+        "text": "Kindly reach out to our support team here: We'll look into it. ^PS"
+      }
+    ]
+  },
+  {
+    "session_no": 5,
+    "date": "2017-10-24",
+    "turns": [
+      {
+        "author": "customer",
+        "text": "thanks for delivering the #iPhone8plus case today and not make me wait till Saturday as per the original shipping schedule."
+      },
+      {
+        "author": "brand",
+        "text": "We're committed to delivering your order from the moment it is placed. Glad to know that it's delivered before the (1/2) ^MO"
+      },
+      {
+        "author": "brand",
+        "text": "expected delivery date. Do keep us posted if you've any further queries. (2/2) ^MO"
+      }
+    ]
+  },
+  {
+    "session_no": 6,
+    "date": "2017-11-19",
+    "turns": [
+      {
+        "author": "brand",
+        "text": "Re-installing the app will usually work in such cases, however, I'll surely pass on this feedback internally for review. ^SU"
+      },
+      {
+        "author": "customer",
+        "text": "No luck bro. Needs fixes from your dev team."
+      },
+      {
+        "author": "brand",
+        "text": "We've already passed this to our dev team internally. Let's see what can be done. ^SU"
+      }
+    ]
+  }
+]

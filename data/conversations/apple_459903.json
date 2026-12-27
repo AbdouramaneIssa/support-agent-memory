@@ -1,0 +1,64 @@
+[
+  {
+    "session_no": 1,
+    "date": "2017-10-29",
+    "turns": [
+      {
+        "author": "brand",
+        "text": "We're glad to look into this with you! Please DM us and let us know what happens if you press the Home button when it's on screen."
+      },
+      {
+        "author": "customer",
+        "text": "Thank you - I figured it out. Had to update my credit card in Settings."
+      },
+      {
+        "author": "brand",
+        "text": "Great! Glad to hear that you were able to resolve it. Don't hesitate to reach out again if you have any questions whatsoever."
+      },
+      {
+        "author": "customer",
+        "text": "Thank you. You people are awesome 👏🏼!"
+      }
+    ]
+  },
+  {
+    "session_no": 2,
+    "date": "2017-11-13",
+    "turns": [
+      {
+        "author": "brand",
+        "text": "Great question! This feature has actually been removed though and is no longer available for use on iOS 11."
+      },
+      {
+        "author": "customer",
+        "text": "Will it be made available in future updates? I don’t want to send Facebook my contacts but I do want my Facebook contacts in my Contacts app."
+      },
+      {
+        "author": "brand",
+        "text": "While we can't speculate on unreleased features, we appreciate your interest and encourage you to stay up to date on Apple news here:"
+      }
+    ]
+  },
+  {
+    "session_no": 3,
+    "date": "2017-11-22",
+    "turns": [
+      {
+        "author": "brand",
+        "text": "We're glad you reached out to us, and we'll do all we can to help. Which iOS version is running on your device? Tap on Settings > General > About to find out. Keep in mind, this question may be better suited for the curator of the website."
+      },
+      {
+        "author": "customer",
+        "text": "I’m on iOS 11.1.2. I’ll contact them as well, thank you ☺️"
+      },
+      {
+        "author": "customer",
+        "text": "Maybe my security settings?"
+      },
+      {
+        "author": "brand",
+        "text": "We're happy to look into this further. Send us a DM to get started. Thanks!"
+      }
+    ]
+  }
+]

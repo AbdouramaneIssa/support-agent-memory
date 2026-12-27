@@ -1,0 +1,148 @@
+[
+  {
+    "session_no": 1,
+    "date": "2017-10-01",
+    "turns": [
+      {
+        "author": "brand",
+        "text": "Hi Duncan! Sorry to hear you feel that way. Rest assured we'll let the right team know it's something you'd like to see /NJ"
+      },
+      {
+        "author": "customer",
+        "text": "It's not right that my kids have to listen to bad language in music just because Spotify doesn't care"
+      },
+      {
+        "author": "brand",
+        "text": "Of course we care! We hear you 🎧 Your feedback's been noted and will be passed on to the right folks /DD"
+      },
+      {
+        "author": "customer",
+        "text": "So can you tell me why an Explicit content filter hasn't already been implemented? #ProveSpotifyCares"
+      },
+      {
+        "author": "brand",
+        "text": "We don't have any info on this right now, but it's definitely something for the team to consider and we'll make sure it reaches them /DD"
+      },
+      {
+        "author": "customer",
+        "text": "So when is a decision going to be made? It's been known that customers have wanted an Explicit filter for years #ProveSpotifyCares"
+      },
+      {
+        "author": "brand",
+        "text": "2. we'll have an update soon. In the meantime, let us know if you need help with anything else and thanks for bearing with us /GU"
+      }
+    ]
+  },
+  {
+    "session_no": 2,
+    "date": "2017-10-05",
+    "turns": [
+      {
+        "author": "customer",
+        "text": "Hi Spotify. How's that request coming along. Found this today - Google/YouTube leading the way in social responsibility #ProveSpotifyCares"
+      },
+      {
+        "author": "brand",
+        "text": "We're always making improvements to the overall Spotify experience. Don't worry, we'll give them another nudge /PB"
+      },
+      {
+        "author": "customer",
+        "text": "Oh look. Here's another one...from GOOGLE PLAY! If their engineers can do it why can't yours? #ProveSpotifyCares"
+      },
+      {
+        "author": "brand",
+        "text": "We've already passed on your thoughts. Thanks for taking the time to reach out – your feedback's been noted 📝 /PB"
+      }
+    ]
+  },
+  {
+    "session_no": 3,
+    "date": "2017-10-11",
+    "turns": [
+      {
+        "author": "customer",
+        "text": "Me again. Just wanted to follow up to see how you guys are getting along with putting in that filter? #ProveSpotifyCares"
+      },
+      {
+        "author": "brand",
+        "text": "We understand your concern and our devs are already aware of this. Fingers crossed we'll have an update soon /GU"
+      },
+      {
+        "author": "customer",
+        "text": "Good to hear it. When is \"soon\"? #ProveSpotifyCares"
+      },
+      {
+        "author": "brand",
+        "text": "We don't have any info to share right now. Don't worry, we'll make sure to let everyone know as soon as we have something to announce /GU"
+      },
+      {
+        "author": "customer",
+        "text": "1. Well that's rather disappointing. Thought you guys might like to know that Apple Music...... #ProveSpotifyCares"
+      },
+      {
+        "author": "customer",
+        "text": "2. appears to be a step ahead of you as well! Just sayin..... #ProveSpotifyCares"
+      },
+      {
+        "author": "brand",
+        "text": "The right team is already looking into this. Hopefully, we'll have that feature available soon. For anything else, let us know /GU"
+      }
+    ]
+  },
+  {
+    "session_no": 4,
+    "date": "2017-10-21",
+    "turns": [
+      {
+        "author": "brand",
+        "text": "Hi Duncan! We appreciate your thoughts on this requested feature. You can keep an eye out for any updates here: /MK"
+      },
+      {
+        "author": "customer",
+        "text": "I just want to know when you're going to add this very minor change. I get the impression you're fobbing me off..Daniel? #ProveSpotifyCares"
+      },
+      {
+        "author": "brand",
+        "text": "Rest assured, your thoughts are always important to us! We're afraid we just don't have any new info to share on this feature's release /MK"
+      }
+    ]
+  },
+  {
+    "session_no": 5,
+    "date": "2017-11-11",
+    "turns": [
+      {
+        "author": "brand",
+        "text": "Hey there. We don't have any new info on this, but rest assured we've passed your feedback directly on. Thanks for sharing your thoughts! /M"
+      },
+      {
+        "author": "customer",
+        "text": "Anyone would be forgiven for thinking that I'm being fobbed off. DANIEL you're very quiet on this - you have kids, are you ok with them hearing bad language? #ProveSpotifyCares"
+      },
+      {
+        "author": "brand",
+        "text": "We hear you, and we appreciate all the feedback. In the meantime, we'll be here if there's anything else 🙂 /M"
+      },
+      {
+        "author": "customer",
+        "text": "Straight question. Why does spotify have no explicit filter? Straight answer please..... #ProveSpotifyCares"
+      },
+      {
+        "author": "brand",
+        "text": "Hey, it's an idea our devs will continue to keep an eye on. We don't have any more info right now but we'll continue to pass on feedback /J"
+      },
+      {
+        "author": "customer",
+        "text": "You've had your eye on it for over 5 feckin years - just do it for heaven's sake. Show your customers that you listening rather than just reeling out the same \"Hey we're listening!\" bollocks."
+      },
+      {
+        "author": "brand",
+        "text": "We're afraid we don't have any more info on this right now. As soon as we have any updates, we'll share them at /M"
+      },
+      {
+        "author": "customer",
+        "text": "Uh no....that\"s not an answer. Give me, and you other customers that have been asking for this for 5 years, the REASON why you don't provide this when every other music streaming service does. Answer?"
+      }
+    ]
+  }
+]

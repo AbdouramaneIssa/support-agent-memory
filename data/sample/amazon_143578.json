@@ -1,0 +1,56 @@
+[
+  {
+    "session_no": 1,
+    "date": "2017-11-19",
+    "turns": [
+      {
+        "author": "brand",
+        "text": "¡Hola Alan! Lamentamos el inconveniente. ¿El producto fue vendido y distribuido por Amazon o por un Vendedor Externo? ¡Saludos! ^FQ"
+      },
+      {
+        "author": "customer",
+        "text": "Es el vendido por amazon México, lo compre con envío prime, no llego u_u"
+      },
+      {
+        "author": "brand",
+        "text": "Comprendo tu molestia. Debido que no tenemos acceso a tu cuenta por este medio, lo ideal sería contactar directamente con Servicio al Cliente, un agente podrá revisar con más detalle y decirte que ha pasado. Puedes acceder a este enlace: ^FQ"
+      }
+    ]
+  },
+  {
+    "session_no": 2,
+    "date": "2017-11-24",
+    "turns": [
+      {
+        "author": "brand",
+        "text": "Hola, Alan. Todos nuestros productos tienen un plazo de devolución máximo de 30 días luego de recibido. Posterior a esa fecha tienes un año de garantía con el fabricante si el equipo que compraste era nuevo. ^CB"
+      },
+      {
+        "author": "customer",
+        "text": "Si pero no veo ninguna póliza de garantia, como la puedo hacer válida en caso de q lo necesite ?"
+      },
+      {
+        "author": "brand",
+        "text": "Alan, en caso de que necesites hacer válida la garantía con el fabricante lo que ellos te van a solicitar es una prueba de compra, la cual siempre estará disponible en la sección de pedidos de tu cuenta Amazon México. (1/2)"
+      },
+      {
+        "author": "brand",
+        "text": "Por otra parte, si quieres copia de la garantía del equipo, la puedes descargar directamente desde la página del fabricante. (2/2) ^CB"
+      }
+    ]
+  },
+  {
+    "session_no": 3,
+    "date": "2017-11-25",
+    "turns": [
+      {
+        "author": "customer",
+        "text": "Gracias, entonces con lo q sale en mis pedidos es mas q suficiente verdad ?"
+      },
+      {
+        "author": "brand",
+        "text": "Es correcto Alan. Si necesitas más informaciones no dudes en contactarnos. ^JJ"
+      }
+    ]
+  }
+]

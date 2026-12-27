@@ -1,0 +1,64 @@
+[
+  {
+    "session_no": 1,
+    "date": "2017-10-16",
+    "turns": [
+      {
+        "author": "brand",
+        "text": "We'd love to help! Do they lose power or show that they disconnect? Or is it that they just lose sound and not the connection?"
+      },
+      {
+        "author": "customer",
+        "text": "They don't lose power. They show as still connected in the music section of control center and in the battery tab"
+      },
+      {
+        "author": "brand",
+        "text": "We want you to enjoy your AirPods, so let's see what's going on. Is your iPhone the only device you have them paired with?"
+      },
+      {
+        "author": "customer",
+        "text": "Not the only device but I am nowhere near my Mac book pro when it happens"
+      },
+      {
+        "author": "brand",
+        "text": "Got it. Please DM us which iPhone you're currently using and we'll further review this for you."
+      }
+    ]
+  },
+  {
+    "session_no": 2,
+    "date": "2017-11-02",
+    "turns": [
+      {
+        "author": "brand",
+        "text": "We're here to help. Which macOS version are you currently running on your Mac?"
+      },
+      {
+        "author": "customer",
+        "text": "Mac OS Sierra"
+      },
+      {
+        "author": "brand",
+        "text": "Got it. Check out this article for more information on that message:"
+      }
+    ]
+  },
+  {
+    "session_no": 3,
+    "date": "2017-11-14",
+    "turns": [
+      {
+        "author": "brand",
+        "text": "We'll be happy to help you with the accessibility features on High Sierra. To confirm, does the entire Mac stop responding when using the feature? Have you tried restarting the Mac? Are you running macOS 10.13 or 10.13.1?"
+      },
+      {
+        "author": "customer",
+        "text": "The zoom freezes. The computer is still responsive but you cannot zoom in or out. You can’t move the zoomed area around. I restarted and it fixed it but it has happened a few times. I even tried turning the feature off and on again while it was frozen"
+      },
+      {
+        "author": "brand",
+        "text": "Got it! Send us a DM with the country you are located in and we will continue from there."
+      }
+    ]
+  }
+]

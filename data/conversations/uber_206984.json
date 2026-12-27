@@ -1,0 +1,60 @@
+[
+  {
+    "session_no": 1,
+    "date": "2017-09-07",
+    "turns": [
+      {
+        "author": "brand",
+        "text": "Happy to check the status of your support inquiry, Vijay. Please DM us your account email and we'll follow up. Thanks!"
+      },
+      {
+        "author": "customer",
+        "text": "__email__"
+      },
+      {
+        "author": "brand",
+        "text": "Hi Vijay, our team has reached out so please check your email to see our response."
+      }
+    ]
+  },
+  {
+    "session_no": 2,
+    "date": "2017-10-09",
+    "turns": [
+      {
+        "author": "customer",
+        "text": "My issue is still not resolve"
+      },
+      {
+        "author": "brand",
+        "text": "Apologies for the confusion, Vijay. We've escalated this issue and a member of our team has reached out via email with more information."
+      },
+      {
+        "author": "customer",
+        "text": "Still not getting any resolution"
+      },
+      {
+        "author": "brand",
+        "text": "Hi, Vikay. A member of our team is still reviewing this matter and will be reaching out to you as soon as possible."
+      },
+      {
+        "author": "customer",
+        "text": "it's Vijay not Vikay."
+      }
+    ]
+  },
+  {
+    "session_no": 3,
+    "date": "2017-10-12",
+    "turns": [
+      {
+        "author": "customer",
+        "text": "Any update please revert.."
+      },
+      {
+        "author": "brand",
+        "text": "Hey, Vijay. We've reached out via DM. Please follow up with us there for more information. Thanks for your patience."
+      }
+    ]
+  }
+]

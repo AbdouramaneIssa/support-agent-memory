@@ -1,0 +1,44 @@
+[
+  {
+    "session_no": 1,
+    "date": "2017-10-09",
+    "turns": [
+      {
+        "author": "brand",
+        "text": "Sorry to hear about this. Please send us a note here so we can connect."
+      },
+      {
+        "author": "customer",
+        "text": "done"
+      }
+    ]
+  },
+  {
+    "session_no": 2,
+    "date": "2017-10-13",
+    "turns": [
+      {
+        "author": "brand",
+        "text": "Absolutely! Send us a DM with your account email address + details and we'll be in touch."
+      },
+      {
+        "author": "customer",
+        "text": "problem solved"
+      }
+    ]
+  },
+  {
+    "session_no": 3,
+    "date": "2017-10-30",
+    "turns": [
+      {
+        "author": "brand",
+        "text": "We see your outreach and a member of our team will be following up via email as soon as possible. We appreciate your patience."
+      },
+      {
+        "author": "customer",
+        "text": "problem solved Thanks"
+      }
+    ]
+  }
+]

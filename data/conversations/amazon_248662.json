@@ -1,0 +1,68 @@
+[
+  {
+    "session_no": 1,
+    "date": "2017-10-11",
+    "turns": [
+      {
+        "author": "brand",
+        "text": "Oh no! We're always looking for ways to improve our packaging! Feel free to leave feedback here: ^ME"
+      },
+      {
+        "author": "customer",
+        "text": "It happens with most of my packages.i would have to leave it for everyone."
+      }
+    ]
+  },
+  {
+    "session_no": 2,
+    "date": "2017-11-28",
+    "turns": [
+      {
+        "author": "brand",
+        "text": "Which website did you purchase through? Amazon .com / .de / ,co.uk? ^MI"
+      },
+      {
+        "author": "customer",
+        "text": ".co.uk"
+      },
+      {
+        "author": "brand",
+        "text": "Thank you for the information. If the order is too far in the shipping process, there won't be an option to change order info. If this option is available it can be changed here: ^VS"
+      },
+      {
+        "author": "customer",
+        "text": "I keep getting this. Should be delivered on Friday. Want to change it to Sunday"
+      },
+      {
+        "author": "brand",
+        "text": "I'm sorry you're getting an error message while attempting to update your order! Please reach out to us here: so we may further assist. ^RO"
+      },
+      {
+        "author": "customer",
+        "text": "You need an easier way to change delivery date. Especially when there was 4 days left. I gave to cancel or let it fail is not practical. As I lose Black Friday deal"
+      }
+    ]
+  },
+  {
+    "session_no": 3,
+    "date": "2017-12-02",
+    "turns": [
+      {
+        "author": "brand",
+        "text": "We have replied to your Direct Message! We look forward to resolving your issue! ^AD"
+      },
+      {
+        "author": "customer",
+        "text": "Royal Mail are not replying to me"
+      },
+      {
+        "author": "customer",
+        "text": "I ordered through Amazon. Surely the ownership and responsibility lies with you for delivery. Please advise where my parcel is"
+      },
+      {
+        "author": "brand",
+        "text": "Hi Summer, please see your DM inbox. ^HS"
+      }
+    ]
+  }
+]

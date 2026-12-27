@@ -1,0 +1,88 @@
+[
+  {
+    "session_no": 1,
+    "date": "2017-11-09",
+    "turns": [
+      {
+        "author": "customer",
+        "text": "When I restart my mac it works fine, but after a while it happens again."
+      },
+      {
+        "author": "brand",
+        "text": "Which version of macOS do you have installed on your Mac? You'll see this by going to the  > About This Mac > Overview."
+      },
+      {
+        "author": "customer",
+        "text": "Its the High Sierra - 10.13"
+      },
+      {
+        "author": "brand",
+        "text": "Do you have another user account that you can use to see if this still happens there? If not let's go ahead and create a test user account to try this out. You can see how to do so here:"
+      },
+      {
+        "author": "customer",
+        "text": "I can try, but before I do that I need to be able to reproduce the issue consistently so I know for sure if it happens or not in the new user account. Any thoughts on how I can do that?"
+      },
+      {
+        "author": "brand",
+        "text": "You mentioned it happens after a bit of having the Mac on. Can we create a test user, leave it awake and test to see if the issue occurs after a period of time in that new user?"
+      }
+    ]
+  },
+  {
+    "session_no": 2,
+    "date": "2017-11-16",
+    "turns": [
+      {
+        "author": "customer",
+        "text": "yeah, let me try this."
+      },
+      {
+        "author": "brand",
+        "text": "Thanks! Meet us in DM with your findings."
+      }
+    ]
+  },
+  {
+    "session_no": 3,
+    "date": "2017-11-21",
+    "turns": [
+      {
+        "author": "brand",
+        "text": "Thanks for reaching out. We know how important those memories are. It's great to hear they’re still on iCloud. Has the iPhone been very recently updated? The photos may be syncing back to the device."
+      },
+      {
+        "author": "customer",
+        "text": "It was updated like ~5 days ago, as soon as it was released."
+      },
+      {
+        "author": "brand",
+        "text": "Got it. Is iCloud Library turned on? You can check at Settings > Photos."
+      },
+      {
+        "author": "customer",
+        "text": "Yes it is. And ahe hasn’t logged out from her apple id."
+      },
+      {
+        "author": "brand",
+        "text": "Let's toggle iCloud Photo Library off and back on again. That may jump-start the synchronization. If that doesn't do the trick, let's meet up in DM."
+      },
+      {
+        "author": "customer",
+        "text": "Should I delete the pictures saved locally?"
+      },
+      {
+        "author": "brand",
+        "text": "We would recommend that you either keep them or make sure they’re on"
+      },
+      {
+        "author": "customer",
+        "text": "It worked. Thanks!"
+      },
+      {
+        "author": "brand",
+        "text": "That's great news. We are so glad they came back onto the device without any issue!"
+      }
+    ]
+  }
+]

@@ -1,0 +1,60 @@
+[
+  {
+    "session_no": 1,
+    "date": "2017-11-06",
+    "turns": [
+      {
+        "author": "brand",
+        "text": "Hey, our prices fluctuate when tickets are constantly being viewed and purchased for a certain routing. *AJY"
+      },
+      {
+        "author": "customer",
+        "text": "I get that but $318 for the cheapest seat on a one-way flight is ridiculous."
+      },
+      {
+        "author": "brand",
+        "text": "Thank you for your interest in flying Delta. Prices are always subject to availability and change often. *AJZ"
+      }
+    ]
+  },
+  {
+    "session_no": 2,
+    "date": "2017-11-17",
+    "turns": [
+      {
+        "author": "brand",
+        "text": "I am terribly sorry for this inconvenience. Can you please send me your bag tag number? *TBW"
+      },
+      {
+        "author": "customer",
+        "text": "I finally found someone willing to help me and it looks like it was taken off the SD flight and put on the 1850 to SFO. But not my flight (1775) to SFO. So basically I get to hope that it's still there when I get there and that it's even at SFO. Tag number: 6006990852"
+      },
+      {
+        "author": "brand",
+        "text": "Your luggage will be sent to our Baggage Service Office since DL 1850 has already departed. It is showing that it is on board, and our Baggage Services department will have it in SFO for you. *TBW"
+      },
+      {
+        "author": "customer",
+        "text": "I hope so because that has over $500 in uniforms and I do not wanna have to have that conversation with my next command."
+      },
+      {
+        "author": "brand",
+        "text": "I completely understand. I hope everything works out for you. *TBW"
+      }
+    ]
+  },
+  {
+    "session_no": 3,
+    "date": "2017-11-25",
+    "turns": [
+      {
+        "author": "brand",
+        "text": "Is there something that we can assist you with? *ACJ"
+      },
+      {
+        "author": "customer",
+        "text": "No but only thanks to the fine people at . If they hadn't stepped in we would have an issue."
+      }
+    ]
+  }
+]

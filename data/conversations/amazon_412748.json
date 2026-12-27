@@ -1,0 +1,60 @@
+[
+  {
+    "session_no": 1,
+    "date": "2017-10-16",
+    "turns": [
+      {
+        "author": "brand",
+        "text": "Oh no! We're here to help. If the option is still available, you can edit your order here: ^VB"
+      },
+      {
+        "author": "customer",
+        "text": "Thanks, turns out it was just easier to cancel and then reorder in the proper size. Thanks, again! 👊🏼"
+      },
+      {
+        "author": "brand",
+        "text": "You're welcome. Reach out again if you have any questions in the future. ^JF"
+      },
+      {
+        "author": "customer",
+        "text": "Yeah, no worries, thanks again. Cheers!"
+      }
+    ]
+  },
+  {
+    "session_no": 2,
+    "date": "2017-10-18",
+    "turns": [
+      {
+        "author": "brand",
+        "text": "We'd like to check out options with you. Please contact in directly using this link: ^GL"
+      },
+      {
+        "author": "customer",
+        "text": "---Here's the invoice:"
+      }
+    ]
+  },
+  {
+    "session_no": 3,
+    "date": "2017-10-26",
+    "turns": [
+      {
+        "author": "brand",
+        "text": "Sorry you haven't received your order yet! Who is the carrier for this order: ^JP"
+      },
+      {
+        "author": "customer",
+        "text": "UPS —the company is called Looseplus, I believe."
+      },
+      {
+        "author": "brand",
+        "text": "We can take a closer look into available options. When you have time, we can be reached via phone: ^EP"
+      },
+      {
+        "author": "customer",
+        "text": "No worries, I’ll return in a week. Attempting to refund the expedited shipping cash I paid might go a long way. Thanks for your help."
+      }
+    ]
+  }
+]

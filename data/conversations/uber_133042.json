@@ -1,0 +1,68 @@
+[
+  {
+    "session_no": 1,
+    "date": "2017-11-05",
+    "turns": [
+      {
+        "author": "customer",
+        "text": "i already contacted them but they are not helping . they are not even replying."
+      },
+      {
+        "author": "brand",
+        "text": "We're currently reviewing your email and will be in touch shortly. We appreciate your patience!"
+      },
+      {
+        "author": "customer",
+        "text": "now they have disabled my account . i am not able to login also . they are saying delete your account . why i should delete my account"
+      },
+      {
+        "author": "brand",
+        "text": "A member of our team will follow up as soon as possible."
+      },
+      {
+        "author": "brand",
+        "text": "Our team has located your support inquiry and will be in touch shortly. Please be sure to keep an eye on your inbox for our reply."
+      },
+      {
+        "author": "customer",
+        "text": "when someone will contact ??? when my problem will be solve??its one week now and my problem is still not solved."
+      },
+      {
+        "author": "brand",
+        "text": "Here to help. A member of our team has recently followed up with your open support inquiry. Please continue following up there."
+      }
+    ]
+  },
+  {
+    "session_no": 2,
+    "date": "2017-11-30",
+    "turns": [
+      {
+        "author": "brand",
+        "text": "We're very sorry to hear about the trouble. We've escalated your concern and a member of our team will be following up as soon as possible."
+      },
+      {
+        "author": "customer",
+        "text": "they are following from last one month . when my app issue will be solve???"
+      },
+      {
+        "author": "brand",
+        "text": "Our team will be in touch via the open support thread we have with you. Please be sure to keep an eye on your inbox for our reply."
+      }
+    ]
+  },
+  {
+    "session_no": 3,
+    "date": "2017-12-02",
+    "turns": [
+      {
+        "author": "customer",
+        "text": "no body have contacted me"
+      },
+      {
+        "author": "brand",
+        "text": "Thank you for reaching out. We definitely take this very seriously and want to make sure that your concerns are addressed. A member of our team has followed up with you via email. From there you can reply with any further inquiries and questions."
+      }
+    ]
+  }
+]

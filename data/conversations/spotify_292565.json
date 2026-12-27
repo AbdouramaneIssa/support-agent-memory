@@ -1,0 +1,72 @@
+[
+  {
+    "session_no": 1,
+    "date": "2017-10-11",
+    "turns": [
+      {
+        "author": "brand",
+        "text": "Thanks for the feedback – we appreciate it! We’ll get this passed onto the right team 💚 /JS"
+      },
+      {
+        "author": "customer",
+        "text": "Tell them if thru want talent in NYC I'm the guy to book it for them."
+      },
+      {
+        "author": "brand",
+        "text": "We appreciate the offer. We'll let the right team know about it. Give us a shout for anything else /JS"
+      },
+      {
+        "author": "customer",
+        "text": "Cool"
+      },
+      {
+        "author": "customer",
+        "text": "I love #spotify thoughts are awesome. Nut you guys fefin6 want some better upcoming talent to represent your brand."
+      },
+      {
+        "author": "brand",
+        "text": "🙂 /JS"
+      }
+    ]
+  },
+  {
+    "session_no": 2,
+    "date": "2017-10-21",
+    "turns": [
+      {
+        "author": "brand",
+        "text": "Hi Logan! Can you DM us your account's email address? We'll take a look backstage /MG"
+      },
+      {
+        "author": "customer",
+        "text": "Sent"
+      },
+      {
+        "author": "brand",
+        "text": "Just to check, did you use Tourbox to add your concert: /MG"
+      },
+      {
+        "author": "customer",
+        "text": "Correct."
+      },
+      {
+        "author": "brand",
+        "text": "Our friends in Artist Support are the right folks to help with this. You can get in touch with them here: /GT"
+      }
+    ]
+  },
+  {
+    "session_no": 3,
+    "date": "2017-11-28",
+    "turns": [
+      {
+        "author": "brand",
+        "text": "Hey Logan! Everything should be running smoothly now. Let us know if this is still happening /CE"
+      },
+      {
+        "author": "customer",
+        "text": "Ideas just being pushy Aww you guys didn't have to respond. You're always in top of everything"
+      }
+    ]
+  }
+]

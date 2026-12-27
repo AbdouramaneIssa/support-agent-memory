@@ -1,0 +1,82 @@
+[
+  {
+    "session_no": 1,
+    "date": "2017-02-10",
+    "turns": [
+      {
+        "author": "brand",
+        "text": "Hi Max! You can help make it happen in the very near future by voting for a similar idea here: :) /UF"
+      },
+      {
+        "author": "customer",
+        "text": "but it's been requested for years now, what's the point?"
+      },
+      {
+        "author": "brand",
+        "text": "Our Devs team will check your votes and keep you updated on any news in the link we sent. Tweet us if you need more help /EA"
+      }
+    ]
+  },
+  {
+    "session_no": 2,
+    "date": "2017-11-24",
+    "turns": [
+      {
+        "author": "customer",
+        "text": "Any news???!"
+      },
+      {
+        "author": "brand",
+        "text": "Hi Max! We don't have any news on the Explicit Filter yet, but keep an eye on this post for updates: 👍 /RR"
+      }
+    ]
+  },
+  {
+    "session_no": 3,
+    "date": "2017-11-27",
+    "turns": [
+      {
+        "author": "customer",
+        "text": "Why not?"
+      },
+      {
+        "author": "brand",
+        "text": "We're unable to share any news regarding this at the moment. Rest assured, we're always looking for ways to improve the app. We'll be sure to pass your comments to our developers /CE"
+      }
+    ]
+  },
+  {
+    "session_no": 4,
+    "date": "2017-11-29",
+    "turns": [
+      {
+        "author": "customer",
+        "text": "Well you're obviously not in this case"
+      },
+      {
+        "author": "customer",
+        "text": "I'd rather you just said \"we have no intention of doing this\" than the glib \"Yeh we'll look at it\" comments you have been spouting for a year or more"
+      },
+      {
+        "author": "brand",
+        "text": "We appreciate your feedback. As soon as we have updates to share, we'll make sure to keep everybody posted. If there's anything else we can help with, just let us know /NG"
+      },
+      {
+        "author": "customer",
+        "text": "But why is it taking so long? Royalties related I guess?"
+      },
+      {
+        "author": "brand",
+        "text": "Sorry to hear you feel that way. We can guarantee you that your thoughts won't fall on deaf ears. If anything else comes up, let us know. We're here for you /AC"
+      },
+      {
+        "author": "customer",
+        "text": "But it has so far"
+      },
+      {
+        "author": "brand",
+        "text": "Not to worry, we'll make sure to let the right team know about this. Thanks for taking the time to reach out – your feedback's been noted 📝 /AC"
+      }
+    ]
+  }
+]

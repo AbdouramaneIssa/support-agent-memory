@@ -1,0 +1,80 @@
+[
+  {
+    "session_no": 1,
+    "date": "2017-10-11",
+    "turns": [
+      {
+        "author": "brand",
+        "text": "Hey! We've replied to your DM. Check it out and we'll continue over there /RC"
+      },
+      {
+        "author": "customer",
+        "text": "Thank you .. That s very kind of U ..Spotify Cares indeed xx"
+      }
+    ]
+  },
+  {
+    "session_no": 2,
+    "date": "2017-10-23",
+    "turns": [
+      {
+        "author": "brand",
+        "text": "Hey! They're a different brand that has their own set of featured albums. Just get in touch with them to pass your feedback on 🙂 /NJ"
+      },
+      {
+        "author": "customer",
+        "text": "What brands are u talking about ? 😊"
+      },
+      {
+        "author": "brand",
+        "text": "We're referring to Topsify as a brand that we're not officially affiliated with. Hope that clears things up /JS"
+      },
+      {
+        "author": "customer",
+        "text": "We are a lot to think u were . Thanks and have a nice day JS x"
+      },
+      {
+        "author": "brand",
+        "text": "You're welcome! Give us a shout if there's anything else we can help you with. 🙂 /JS"
+      },
+      {
+        "author": "customer",
+        "text": "I will . Thx for your disponibility ..please playlist"
+      }
+    ]
+  },
+  {
+    "session_no": 3,
+    "date": "2017-10-26",
+    "turns": [
+      {
+        "author": "brand",
+        "text": "Hey there! We'd love to help. Can you let us know what's happening exactly? /RC"
+      },
+      {
+        "author": "customer",
+        "text": "Hello RC ;) : is this legal and views added to my royalties . Is Spotify sustain , approve and monitorize this ?"
+      },
+      {
+        "author": "customer",
+        "text": "Or this :"
+      },
+      {
+        "author": "customer",
+        "text": "or this :"
+      },
+      {
+        "author": "brand",
+        "text": "We consider purchased streams as fraudulent. Using promotional services to buy streams could result in your content being removed /M"
+      },
+      {
+        "author": "customer",
+        "text": "This is what i wanted to hear thanks M and thanks for this ..But are u doing something to put down those sites yourself ?"
+      },
+      {
+        "author": "brand",
+        "text": "We're passing on all reports to the right team. If you need anything else, just shout! /K"
+      }
+    ]
+  }
+]

@@ -1,0 +1,84 @@
+[
+  {
+    "session_no": 1,
+    "date": "2017-10-27",
+    "turns": [
+      {
+        "author": "brand",
+        "text": "Hey! We don't have info about this, but we’ll have it available to you as soon as it’s available to us. /DF"
+      },
+      {
+        "author": "customer",
+        "text": "Ok I have the info. It's no been classified in the UK. It's out today, and advertised on Spotify for release today."
+      },
+      {
+        "author": "brand",
+        "text": "Got it! We're working on it, and we hope to have it available soon. There's more info here: /DF"
+      }
+    ]
+  },
+  {
+    "session_no": 2,
+    "date": "2017-11-05",
+    "turns": [
+      {
+        "author": "brand",
+        "text": "Hi Scott, this doesn't sound right. Can you let us know the Spotify version you're running? We'll see what we can suggest /NY"
+      },
+      {
+        "author": "customer",
+        "text": "It pauses every 20 secs.wont cast to chromecast or ps4 either."
+      },
+      {
+        "author": "brand",
+        "text": "Thanks for the info. Just to check, is this happening via WiFi, 3G/4G, or both? Does restarting your connection help at all? /NY"
+      },
+      {
+        "author": "customer",
+        "text": "On all connections, as out in car it's pausing.but songs are saved in library.it plays for 10-15 secs when casting and pauses still."
+      },
+      {
+        "author": "brand",
+        "text": "Got it. Can you try logging out of Spotify, restarting your device, and logging back in? Any better? /NY"
+      },
+      {
+        "author": "customer",
+        "text": "Now it's casting to chromecast but can't control music. When I go to next song it plays out loud on phone, and current song stays on tv"
+      },
+      {
+        "author": "brand",
+        "text": "Best thing to try here is a reinstall. Just follow the steps at Let us know how it plays out /NY"
+      },
+      {
+        "author": "customer",
+        "text": "Might be worth noting, this has only happened since the new Android OS was released yesterday, as it's messed up loads of other things too."
+      },
+      {
+        "author": "brand",
+        "text": "Gotcha. We'll notify our devs so they can give it a look. For now, keep us posted if the reinstall helped fix the issue /NY"
+      }
+    ]
+  },
+  {
+    "session_no": 3,
+    "date": "2017-11-06",
+    "turns": [
+      {
+        "author": "customer",
+        "text": "Still the same 😔 this is so annoying. Pausing constantly."
+      },
+      {
+        "author": "brand",
+        "text": "Hmm. Is this happening on a different device? Keep us in the loop /NY"
+      },
+      {
+        "author": "customer",
+        "text": "Phone. Chromecast. Ps4. It's really starting to annoy me."
+      },
+      {
+        "author": "brand",
+        "text": "Can you DM us your account's email address? We'll see what we can suggest /SJ"
+      }
+    ]
+  }
+]

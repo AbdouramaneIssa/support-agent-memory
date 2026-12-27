@@ -1,0 +1,60 @@
+[
+  {
+    "session_no": 1,
+    "date": "2017-10-17",
+    "turns": [
+      {
+        "author": "brand",
+        "text": "We're happy to look into this with you. Is the movie going to be synced over from a computer, or downloaded directly on the iPad?"
+      },
+      {
+        "author": "customer",
+        "text": "I do both but when im going on a trip i usaly download it for off line use"
+      },
+      {
+        "author": "brand",
+        "text": "No worries! You'll be able to watch the movie. Your device will play it at the highest-quality available:"
+      },
+      {
+        "author": "customer",
+        "text": "Ok thanks cause i got a good batch of movies that was upgrade to 4k when linked my movies anywhere to iTunes"
+      }
+    ]
+  },
+  {
+    "session_no": 2,
+    "date": "2017-10-20",
+    "turns": [
+      {
+        "author": "brand",
+        "text": "That would largely be dependent on the device you are wanting to watch it on. What device are you trying to view the movies on?"
+      },
+      {
+        "author": "customer",
+        "text": "ipad air the 1st one cause on the iTunes store it shows Baby Driver and Transformers the last night for 4K and i have both HD versions"
+      },
+      {
+        "author": "brand",
+        "text": "If you have 4K devices, previous purchases then may show the 4K upgrade available:"
+      }
+    ]
+  },
+  {
+    "session_no": 3,
+    "date": "2017-11-03",
+    "turns": [
+      {
+        "author": "brand",
+        "text": "That's certainly not what we'd expect you to experience. When did this start? Is it restarting to the Apple logo or spinning gear?"
+      },
+      {
+        "author": "customer",
+        "text": "Well it will sometimes it dose restarting to just the apple logo and just tonight it just turns off and would not come back on"
+      },
+      {
+        "author": "brand",
+        "text": "When you plug it into a power source, what do you see? DM us and we'll continue there."
+      }
+    ]
+  }
+]

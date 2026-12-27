@@ -1,0 +1,66 @@
+[
+  {
+    "session_no": 1,
+    "date": "2017-09-21",
+    "turns": [
+      {
+        "author": "brand",
+        "text": "Hey Michael, we understand how you feel about it. What device, operating system, and Spotify version is this happening on? /AY"
+      },
+      {
+        "author": "customer",
+        "text": "I'm using iPhone 7 and have the latest version installed"
+      },
+      {
+        "author": "brand",
+        "text": "Thanks. Does logging out > restarting your device by holding the Sleep/Wake + Volume Down buttons for 10 seconds > logging in help? /AY"
+      }
+    ]
+  },
+  {
+    "session_no": 2,
+    "date": "2017-10-11",
+    "turns": [
+      {
+        "author": "customer",
+        "text": "How come my account has been paused? I’m the only one using Spotify. Only music I’ve been listening to has been played Why does this appear?"
+      },
+      {
+        "author": "brand",
+        "text": "Hey Michael, help's here! Can you DM us your account's email address? We'll check backstage /GK"
+      }
+    ]
+  },
+  {
+    "session_no": 3,
+    "date": "2017-10-18",
+    "turns": [
+      {
+        "author": "customer",
+        "text": "My Spotify keeps logging out and I can’t play music from my lock screen. How come? iPhone 7 and updated"
+      },
+      {
+        "author": "brand",
+        "text": "Hey! Could you let us know the iOS and Spotify versions you're running? We'll see what we can suggest /RC"
+      }
+    ]
+  },
+  {
+    "session_no": 4,
+    "date": "2017-11-02",
+    "turns": [
+      {
+        "author": "customer",
+        "text": "Spotify keeps stopping and starting. Songs won’t play through the home screen. Can I have a refund for premium? #veryfrustrated !"
+      },
+      {
+        "author": "brand",
+        "text": "Hi Michael, help's arrived! We have some info we'd like to share with you via DM. Let's carry on chatting there /DV"
+      },
+      {
+        "author": "brand",
+        "text": "Got it. Can you DM us your account's email address? We'll take a look backstage /DV"
+      }
+    ]
+  }
+]

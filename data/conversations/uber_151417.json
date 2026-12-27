@@ -1,0 +1,80 @@
+[
+  {
+    "session_no": 1,
+    "date": "2017-10-16",
+    "turns": [
+      {
+        "author": "customer",
+        "text": "I have reached out on the app already. Plz check your dm as I have replied already."
+      },
+      {
+        "author": "customer",
+        "text": "Reaching you guys is really terrible. I feel you guys are as emotionless as your app... If you need human compassion for the public hire me!"
+      },
+      {
+        "author": "customer",
+        "text": "It's ridiculous that I am having such hard time reaching you guys. I reported a driver driving over my foot within minutes of it happening"
+      },
+      {
+        "author": "brand",
+        "text": "We're going to follow up via DM again shortly!"
+      }
+    ]
+  },
+  {
+    "session_no": 2,
+    "date": "2017-11-24",
+    "turns": [
+      {
+        "author": "brand",
+        "text": "We have followed up via DM."
+      },
+      {
+        "author": "customer",
+        "text": "Not good enough you guys are lying about how big the security breech really is. I need to reach head office"
+      }
+    ]
+  },
+  {
+    "session_no": 3,
+    "date": "2017-11-27",
+    "turns": [
+      {
+        "author": "brand",
+        "text": "We're currently reviewing your email and will be in touch shortly. We appreciate your patience!"
+      },
+      {
+        "author": "customer",
+        "text": "Honestly what has to happen before head office will care... This is really stressful."
+      },
+      {
+        "author": "customer",
+        "text": "I missed an interview for 70,000 a year beca using of your glitch and billing practices"
+      },
+      {
+        "author": "brand",
+        "text": "Our team has recently responded via email. Please reply there if you have additional questions!"
+      },
+      {
+        "author": "customer",
+        "text": "I would like to be contacted by head office."
+      },
+      {
+        "author": "brand",
+        "text": "We've sent some additional details via DM. Please check your inbox."
+      },
+      {
+        "author": "customer",
+        "text": "Keep in mind I have missed an interview for 70,000$ a year due to you billing practices. I would like to speak with Headoffice"
+      },
+      {
+        "author": "customer",
+        "text": "About compensation"
+      },
+      {
+        "author": "brand",
+        "text": "We have received your DM and will be in contact with you there shortly."
+      }
+    ]
+  }
+]

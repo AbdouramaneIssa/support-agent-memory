@@ -1,0 +1,68 @@
+[
+  {
+    "session_no": 1,
+    "date": "2017-10-12",
+    "turns": [
+      {
+        "author": "brand",
+        "text": "We can help. Portrait mode is only available for the iPhone 7 Plus and iPhone 8 Plus. Learn more here:"
+      },
+      {
+        "author": "customer",
+        "text": "LAME. I DONT WANT A BIG ASS PHONE"
+      }
+    ]
+  },
+  {
+    "session_no": 2,
+    "date": "2017-11-05",
+    "turns": [
+      {
+        "author": "brand",
+        "text": "Let us know if this article helps:"
+      },
+      {
+        "author": "customer",
+        "text": "Still doesnt change that everywhere i see someone post something with an i that it shows the question mark box"
+      },
+      {
+        "author": "brand",
+        "text": "Thanks for testing that out for us. Next, we'd like to have you meet us in DM."
+      }
+    ]
+  },
+  {
+    "session_no": 3,
+    "date": "2017-12-01",
+    "turns": [
+      {
+        "author": "brand",
+        "text": "Hello there. Thanks for reaching out to us on Twitter. We're happy to find out why the Bluetooth feature is not working correctly on you device. Do you have multiple Bluetooth items connected? Also, what's the device model?"
+      },
+      {
+        "author": "customer",
+        "text": "I do but not connected at the same time. I have an iPhone 7"
+      },
+      {
+        "author": "brand",
+        "text": "OK and when you go to Settings > Bluetooth to try to connect to your devices, what is the issue? Is it not finding the devices at all? Finding them but giving an error when trying to connect? etc."
+      },
+      {
+        "author": "customer",
+        "text": "My bluetooth works with everything except for when im on a call. I don’t know why"
+      },
+      {
+        "author": "brand",
+        "text": "OK, what's happening when you try to connect to a Bluetooth device while you're on a phone call? In Settings > Bluetooth, is it not finding the devices at all? Finding them, but giving an error when trying to connect?"
+      },
+      {
+        "author": "customer",
+        "text": "Its connected but won’t sound through the bluetooth devices."
+      },
+      {
+        "author": "brand",
+        "text": "OK so you can connect to Bluetooth devices, there's just no sound (you're connecting to speakers) Do you currently have the audio source set to this Bluetooth speaker?"
+      }
+    ]
+  }
+]

@@ -1,0 +1,92 @@
+[
+  {
+    "customer_id": "amazon_143578",
+    "brand": "Amazon",
+    "sessions": 3,
+    "turns": 9,
+    "first_date": "2017-11-19",
+    "last_date": "2017-11-25",
+    "file": "data/sample/amazon_143578.json"
+  },
+  {
+    "customer_id": "amazon_192168",
+    "brand": "Amazon",
+    "sessions": 4,
+    "turns": 13,
+    "first_date": "2017-10-07",
+    "last_date": "2017-11-07",
+    "file": "data/sample/amazon_192168.json"
+  },
+  {
+    "customer_id": "apple_439412",
+    "brand": "Apple",
+    "sessions": 3,
+    "turns": 7,
+    "first_date": "2017-10-31",
+    "last_date": "2017-11-15",
+    "file": "data/sample/apple_439412.json"
+  },
+  {
+    "customer_id": "apple_400572",
+    "brand": "Apple",
+    "sessions": 3,
+    "turns": 10,
+    "first_date": "2017-10-18",
+    "last_date": "2017-11-28",
+    "file": "data/sample/apple_400572.json"
+  },
+  {
+    "customer_id": "uber_122960",
+    "brand": "Uber",
+    "sessions": 3,
+    "turns": 20,
+    "first_date": "2017-10-31",
+    "last_date": "2017-11-07",
+    "file": "data/sample/uber_122960.json"
+  },
+  {
+    "customer_id": "uber_132753",
+    "brand": "Uber",
+    "sessions": 3,
+    "turns": 10,
+    "first_date": "2017-10-31",
+    "last_date": "2017-11-30",
+    "file": "data/sample/uber_132753.json"
+  },
+  {
+    "customer_id": "spotify_287348",
+    "brand": "Spotify",
+    "sessions": 4,
+    "turns": 24,
+    "first_date": "2017-10-17",
+    "last_date": "2017-11-17",
+    "file": "data/sample/spotify_287348.json"
+  },
+  {
+    "customer_id": "spotify_697070",
+    "brand": "Spotify",
+    "sessions": 3,
+    "turns": 10,
+    "first_date": "2017-11-17",
+    "last_date": "2017-11-30",
+    "file": "data/sample/spotify_697070.json"
+  },
+  {
+    "customer_id": "delta_117211",
+    "brand": "Delta",
+    "sessions": 4,
+    "turns": 17,
+    "first_date": "2017-10-23",
+    "last_date": "2017-11-13",
+    "file": "data/sample/delta_117211.json"
+  },
+  {
+    "customer_id": "delta_299300",
+    "brand": "Delta",
+    "sessions": 6,
+    "turns": 29,
+    "first_date": "2017-08-29",
+    "last_date": "2017-10-27",
+    "file": "data/sample/delta_299300.json"
+  }
+]

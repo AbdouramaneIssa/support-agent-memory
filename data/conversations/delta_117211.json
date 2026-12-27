@@ -1,0 +1,94 @@
+[
+  {
+    "session_no": 1,
+    "date": "2017-10-23",
+    "turns": [
+      {
+        "author": "brand",
+        "text": "I am so sorry for the turbulence Chris. *ALS"
+      },
+      {
+        "author": "customer",
+        "text": "Not your guys fault, Mother Nature was mean today. Pilot on flight 2165 did outstanding job."
+      },
+      {
+        "author": "brand",
+        "text": "Appreciate you understanding. Safe travels! *ALS"
+      }
+    ]
+  },
+  {
+    "session_no": 2,
+    "date": "2017-10-31",
+    "turns": [
+      {
+        "author": "brand",
+        "text": "...on the upgrade list. 😃 *TJN 2/2"
+      },
+      {
+        "author": "brand",
+        "text": "Hi, Chris! Thanks for reaching out. I have your reservations details pulled up, and it appears that you are indeed already activated... 1/2"
+      },
+      {
+        "author": "customer",
+        "text": "Should be the standby list, not upgrade?"
+      },
+      {
+        "author": "customer",
+        "text": "I had the option to see the standby list for 1445, but it’s gone now, so I believe you took me off of it"
+      },
+      {
+        "author": "brand",
+        "text": "It is still there, try it now. I re-set the confirmation #. *TBT"
+      }
+    ]
+  },
+  {
+    "session_no": 3,
+    "date": "2017-11-06",
+    "turns": [
+      {
+        "author": "brand",
+        "text": "Hi, Chris. I'll be happy to take a look. I will share details via DM. *AJZ"
+      },
+      {
+        "author": "customer",
+        "text": "#BestCustomerServices"
+      },
+      {
+        "author": "brand",
+        "text": "We now have you on Standby for the 11:41 AM departure from ATL to CLT. Have an awesome flight. Tweet us if you need us. *AJZ"
+      },
+      {
+        "author": "customer",
+        "text": "Awesome! You guys are amazing."
+      },
+      {
+        "author": "brand",
+        "text": "It was our pleasure, we appreciate your continued loyalty to us and hope you have a great day! *TRR"
+      }
+    ]
+  },
+  {
+    "session_no": 4,
+    "date": "2017-11-13",
+    "turns": [
+      {
+        "author": "brand",
+        "text": "Oh no! I apologize for this. How may I assist you via this channel? *ATJ"
+      },
+      {
+        "author": "customer",
+        "text": "Let’s see, you guys upgrade to a middle seat which isn’t an upgrade. Then I have no options to move back when I know there are seats available. Your app gives me an bogus error saying I’m on standby so I can’t move. The last update wasn’t a good one for you guy."
+      },
+      {
+        "author": "brand",
+        "text": "Hmm, let's take a look. The system is correct. The reservation is on \"Standby\" for First Class. Thank you for your feedback. It will be used to help make us better. I am glad to see that you were able to get an aisle seat on this flight. *ATJ"
+      },
+      {
+        "author": "brand",
+        "text": "Thank you for flying with us. Enjoy your flight. *ATJ"
+      }
+    ]
+  }
+]

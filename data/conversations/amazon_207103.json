@@ -1,0 +1,72 @@
+[
+  {
+    "session_no": 1,
+    "date": "2017-01-24",
+    "turns": [
+      {
+        "author": "brand",
+        "text": "Hey! Sorry to hear about that. Better luck next time. ^MM"
+      },
+      {
+        "author": "customer",
+        "text": "Gave correct answers still lost. Unlucky me."
+      }
+    ]
+  },
+  {
+    "session_no": 2,
+    "date": "2017-10-09",
+    "turns": [
+      {
+        "author": "brand",
+        "text": "Sorry to know that you didn't. Kindly try again. ^SG"
+      },
+      {
+        "author": "customer",
+        "text": "Always giving it a try even after losing. Hope to win one day."
+      },
+      {
+        "author": "brand",
+        "text": "That's the spirit, Anita. Wish you all the best for the upcoming contests. Good Luck! :) ^SA"
+      }
+    ]
+  },
+  {
+    "session_no": 3,
+    "date": "2017-11-07",
+    "turns": [
+      {
+        "author": "brand",
+        "text": "them here: and it'll be sorted. 2/2 ^SK"
+      },
+      {
+        "author": "brand",
+        "text": "I'm sorry about this. Have you reported this to our support team? If not, please connect with 1/2 ^SK"
+      },
+      {
+        "author": "customer",
+        "text": "Issues never get sorted there. They have excuse for everything"
+      },
+      {
+        "author": "brand",
+        "text": "We would like to help you. Please share your details with us here: We'll get in touch shortly. ^CB"
+      },
+      {
+        "author": "customer",
+        "text": "I have told you the issue I am facing, not only I many are facing the same issue."
+      },
+      {
+        "author": "customer",
+        "text": "Shared details on both the links provided. Kindly resolve this fake price issues facing since 3 months back."
+      },
+      {
+        "author": "brand",
+        "text": "I get your disappointment, Anita. As you've shared your details, our team will check and get back to you with an 1/2 ^NK"
+      },
+      {
+        "author": "brand",
+        "text": "update soon. Request you to wait. 2/2 ^NK"
+      }
+    ]
+  }
+]

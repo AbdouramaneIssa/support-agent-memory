@@ -1,0 +1,60 @@
+[
+  {
+    "session_no": 1,
+    "date": "2017-10-31",
+    "turns": [
+      {
+        "author": "brand",
+        "text": "Sorry to hear what happened. Please send us a note here; and our team will get in touch."
+      },
+      {
+        "author": "customer",
+        "text": "It’s asking for various credentials please don’t fook I want my refund"
+      },
+      {
+        "author": "brand",
+        "text": "If you're having difficulty using the link, please connect with us at and a member of our team will follow up."
+      }
+    ]
+  },
+  {
+    "session_no": 2,
+    "date": "2017-11-27",
+    "turns": [
+      {
+        "author": "customer",
+        "text": "I booked uber pool for 169 bucks from vansant vihar to gurgaon, how the hell it got upgraded to uberGo and I got charged 271! Refund my"
+      },
+      {
+        "author": "customer",
+        "text": "Money for 3 trips 102+21+20 143 rs."
+      },
+      {
+        "author": "brand",
+        "text": "Send us a note at and a member of our team will follow up soon."
+      },
+      {
+        "author": "customer",
+        "text": "I will not send any note call me or check my account details and resolve! Simple"
+      },
+      {
+        "author": "brand",
+        "text": "Hi Sushmita. We understand that you would like to speak on the phone. Though we do not currently provide phone support right now, we’ll be happy to work with you. For us to look further into your request, send a note to so we can follow up."
+      }
+    ]
+  },
+  {
+    "session_no": 3,
+    "date": "2017-11-30",
+    "turns": [
+      {
+        "author": "customer",
+        "text": "I’m waiting for my money! Stop eating unnecessary money"
+      },
+      {
+        "author": "brand",
+        "text": "Please send us a DM with your account info and the trip details and we'll be glad to take a look."
+      }
+    ]
+  }
+]

@@ -1,0 +1,56 @@
+[
+  {
+    "session_no": 1,
+    "date": "2017-10-01",
+    "turns": [
+      {
+        "author": "brand",
+        "text": "We'd love to help with this. Are you able to delete the icon by performing these steps?"
+      },
+      {
+        "author": "customer",
+        "text": "No sir. No delete badge appear on that particular icon. However a restart does the job. Thanks for the help though."
+      },
+      {
+        "author": "brand",
+        "text": "You're very welcome, and we're glad to hear that restarting the device helped."
+      }
+    ]
+  },
+  {
+    "session_no": 2,
+    "date": "2017-10-03",
+    "turns": [
+      {
+        "author": "customer",
+        "text": "Faced this problem again on another iPhone, note that the icons has a specific place, not sure about reproduction steps."
+      },
+      {
+        "author": "brand",
+        "text": "Was a restart performed for that iPhone? Also, does that image appear in Settings > General > iPhone Storage?"
+      }
+    ]
+  },
+  {
+    "session_no": 3,
+    "date": "2017-10-05",
+    "turns": [
+      {
+        "author": "customer",
+        "text": "No, it's not there on the list in iPhone Storage section of Settings, I am sure restart would do the magic."
+      },
+      {
+        "author": "brand",
+        "text": "Which model do you have and is iOS 11.0.2 installed? Any steps tried besides a restart and the ones in the link we provided?"
+      },
+      {
+        "author": "customer",
+        "text": "I have iPhone 6 and 5s, I faced the same issue on both. They both are on 11.0.1. I tried all steps mentioned in URL. Only restart worked."
+      },
+      {
+        "author": "brand",
+        "text": "We also recommend that you update to our latest version, iOS 11.0.2."
+      }
+    ]
+  }
+]

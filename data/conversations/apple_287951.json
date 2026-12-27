@@ -1,0 +1,82 @@
+[
+  {
+    "session_no": 1,
+    "date": "2017-11-13",
+    "turns": [
+      {
+        "author": "brand",
+        "text": "We'd like to find out why this is happening. Does it seem to be only certain keys that do this? Have you restarted your iPhone since noticing that this happens?"
+      },
+      {
+        "author": "customer",
+        "text": "I can’t replicate it. But it happens randomly. In my case it was for the letter ‘s’. I’ve restarted, but again, I can’t replicate the issue."
+      },
+      {
+        "author": "brand",
+        "text": "Got it. Can you tell us the exact iOS version currently installed?"
+      },
+      {
+        "author": "customer",
+        "text": "Currently running on 11.1 I see there’s an update to 11.1.1. Issue might be from not running the most current version :) I’ll install and see if it happens again."
+      },
+      {
+        "author": "brand",
+        "text": "Sounds good. Please keep us posted!"
+      }
+    ]
+  },
+  {
+    "session_no": 2,
+    "date": "2017-11-15",
+    "turns": [
+      {
+        "author": "customer",
+        "text": "Quick question. How do I get rid of this square?"
+      },
+      {
+        "author": "brand",
+        "text": "We're glad to help! It appears you've enabled an accessibility feature called Zoom. You can disable this option in Settings > General > Accessibility > Zoom. It may be associated with the accessibility shortcut. Here's more information:"
+      },
+      {
+        "author": "customer",
+        "text": "Thanks. You're all awesome."
+      },
+      {
+        "author": "brand",
+        "text": "You're welcome. That's because we have the best customers. Let us know if you need us again, take care."
+      }
+    ]
+  },
+  {
+    "session_no": 3,
+    "date": "2017-11-23",
+    "turns": [
+      {
+        "author": "brand",
+        "text": "We can assist you. Which model of Mac are you using?"
+      },
+      {
+        "author": "customer",
+        "text": "Reopened and repinned to menu. Thanks guys!!"
+      },
+      {
+        "author": "brand",
+        "text": "You're quite welcome! Have a great day."
+      }
+    ]
+  },
+  {
+    "session_no": 4,
+    "date": "2017-11-25",
+    "turns": [
+      {
+        "author": "customer",
+        "text": "Nope. Spoke too soon. This happened after restart:"
+      },
+      {
+        "author": "brand",
+        "text": "Let's see what we can do about that. Can you tell us which version of MacOS High Sierra you're running? Send us a DM and we'll go from there."
+      }
+    ]
+  }
+]

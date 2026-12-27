@@ -1,0 +1,106 @@
+[
+  {
+    "session_no": 1,
+    "date": "2017-10-10",
+    "turns": [
+      {
+        "author": "brand",
+        "text": "Hello Bryony, We apologize for the delayed response. I can send a message to request an update. *HCK"
+      },
+      {
+        "author": "brand",
+        "text": "I will need in addition to your case numbers, your name, ticket and confirmation number, email address, Flight number and the date. *HCK"
+      },
+      {
+        "author": "brand",
+        "text": "I will send to request over immediately to our Customer Care Team. Thanks. *HCK"
+      },
+      {
+        "author": "customer",
+        "text": "If a case number alone can't find my case then what is it for? I should not be asked to provide personal information over social media!"
+      },
+      {
+        "author": "brand",
+        "text": "If we are unable to locate your case by case number we also use other identifying information to search. *HDG"
+      }
+    ]
+  },
+  {
+    "session_no": 2,
+    "date": "2017-10-13",
+    "turns": [
+      {
+        "author": "customer",
+        "text": "so are you saying you can't find my case? I would like an answer to my complaint please, I have been waiting 37 days...how much longer?"
+      },
+      {
+        "author": "brand",
+        "text": "Our team is currently backlogged and the response time has been extended to 60 business days. *HJB"
+      },
+      {
+        "author": "brand",
+        "text": "Can I offer any assistance while you wait. Pls DM more details to this link: *HJB"
+      },
+      {
+        "author": "customer",
+        "text": "60 business days is ridiculous..and you weren't going to notify me of this before I contacted you on twitter?"
+      },
+      {
+        "author": "brand",
+        "text": "Please know that our team is working diligently to respond to all emails in the order in which they were received. If we can assist... 1/2"
+      },
+      {
+        "author": "brand",
+        "text": "...in any way, please let me know. *HJB 2/2"
+      },
+      {
+        "author": "customer",
+        "text": "Why did you ask me for my details to look into the case and now it's going to be 60 days wait? This is not being taken seriously at all"
+      },
+      {
+        "author": "brand",
+        "text": "Hi Bryony! Unfortunately, our customer care department is really backlogged and it is taking longer than usual. Again I truly... 1/2"
+      },
+      {
+        "author": "brand",
+        "text": "...apologize for the long wait. *TMC 2/2"
+      }
+    ]
+  },
+  {
+    "session_no": 3,
+    "date": "2017-10-17",
+    "turns": [
+      {
+        "author": "customer",
+        "text": "So if the system is back logged 60 business days is that from the 7th sept when I sent the complaint or 13th oct when you told me this?"
+      },
+      {
+        "author": "brand",
+        "text": "I appreciate your patience. A response can be expected within 60 business days from the date the complaint was filed. *AMC"
+      }
+    ]
+  },
+  {
+    "session_no": 4,
+    "date": "2017-12-01",
+    "turns": [
+      {
+        "author": "customer",
+        "text": "It has now been 61 business days since I filed my complaint. It's truly an outrage that you cannot reply to me!"
+      },
+      {
+        "author": "brand",
+        "text": "I apologize for the delay in responding. I'll reach out to the team to find out where your case stands. Thanks for tweeting us today. *HNW"
+      },
+      {
+        "author": "brand",
+        "text": "Sorry for the delay in responding. Your case is being handled by our offshore Care agents since you reside out of the U.S. You will be contacted once they arrive at your claim. *HNW"
+      },
+      {
+        "author": "customer",
+        "text": "This is absolutely ridiculous! It's a different excuse every time with you lot. I haven't had a straight answer from you once...such a disappointing service!"
+      }
+    ]
+  }
+]

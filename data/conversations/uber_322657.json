@@ -1,0 +1,52 @@
+[
+  {
+    "session_no": 1,
+    "date": "2017-10-16",
+    "turns": [
+      {
+        "author": "brand",
+        "text": "We're here to help! Please write in at and we'll be happy to look into it for you!"
+      },
+      {
+        "author": "customer",
+        "text": "I have already do that. I was told I was ineligible."
+      },
+      {
+        "author": "brand",
+        "text": "We're here to help! Send us a DM with your email address so we can connect."
+      }
+    ]
+  },
+  {
+    "session_no": 2,
+    "date": "2017-10-20",
+    "turns": [
+      {
+        "author": "customer",
+        "text": "I was told it was fixed! Thx"
+      },
+      {
+        "author": "brand",
+        "text": "Thanks for the update, Vaelynn! If you need further assistance, please let us know. We're always here to help."
+      }
+    ]
+  },
+  {
+    "session_no": 3,
+    "date": "2017-11-28",
+    "turns": [
+      {
+        "author": "brand",
+        "text": "Here to help. Send us a note at so our team can connect."
+      },
+      {
+        "author": "customer",
+        "text": "Thank you!!"
+      },
+      {
+        "author": "brand",
+        "text": "We're sorry to hear this was your experience. Please send us a DM (Direct Message) with your email address with details so we can follow up."
+      }
+    ]
+  }
+]

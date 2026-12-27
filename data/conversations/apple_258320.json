@@ -1,0 +1,68 @@
+[
+  {
+    "session_no": 1,
+    "date": "2017-10-22",
+    "turns": [
+      {
+        "author": "brand",
+        "text": "We'd like to help. Let's try restarting the device and see if this continues. Let us know the result."
+      },
+      {
+        "author": "customer",
+        "text": "I have restarted several times since Friday the 13th. The issue keeps coming back randomly. For example just some minutes back (video)"
+      },
+      {
+        "author": "customer",
+        "text": "...and this time also backboardd crashed."
+      },
+      {
+        "author": "brand",
+        "text": "Send us a DM and we'll have a closer look at this with you."
+      }
+    ]
+  },
+  {
+    "session_no": 2,
+    "date": "2017-11-12",
+    "turns": [
+      {
+        "author": "brand",
+        "text": "We want to look into this with you. Please DM us any other details and we'll continue investigating this concern with you there."
+      },
+      {
+        "author": "brand",
+        "text": "We want to help with this Apple ID issue. Just to make sure we fully understand, are you having to change your Apple ID password each time or are you just needing to update your password?"
+      },
+      {
+        "author": "customer",
+        "text": "New mobile accepted Apple ID with old password as normal as part of the setup. Towards the very end of setup, it finalized some settings - suddenly new mobile stated: Apple ID is locked for security reasons. After this all devices popped up Apple ID password request."
+      },
+      {
+        "author": "customer",
+        "text": "And only way forward was to recover password via SMS to knows number, after which I had to start typing password to all 3rd party apps and all iCloud settings in all devices. Great experience continues."
+      },
+      {
+        "author": "customer",
+        "text": "And by the way, cannot currently activate iMessage NOR FaceTime with ANY single iOS 11 device."
+      },
+      {
+        "author": "brand",
+        "text": "We want to look into these issues with you. Please DM us details if you're successfully logged in with all your devices and what happens when you attempt to log into iMessage or FaceTime and we'll work with you there."
+      }
+    ]
+  },
+  {
+    "session_no": 3,
+    "date": "2017-12-03",
+    "turns": [
+      {
+        "author": "brand",
+        "text": "Send us a DM and give us an outline of the issues you're experiencing. We'll work on them one at a time."
+      },
+      {
+        "author": "customer",
+        "text": "Well. Seriously, I don’t even care anymore, so no thanks. Big thanks for iOS 11. I’ll be sure to not upgrade to iOS 12 anytime before mid 2019."
+      }
+    ]
+  }
+]

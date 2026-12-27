@@ -1,0 +1,102 @@
+[
+  {
+    "session_no": 1,
+    "date": "2017-10-22",
+    "turns": [
+      {
+        "author": "brand",
+        "text": "Thanks for reaching out, we're here to help. Which version of iOS 11 are you using? Does restarting your iPhone help?"
+      },
+      {
+        "author": "brand",
+        "text": "We understand the concern over battery life and we're here to help. Let's look into support options in DM. Send us a message."
+      },
+      {
+        "author": "brand",
+        "text": "We are here to help. Unpairing your Apple Watch will also reset it to factory settings. This explains:"
+      },
+      {
+        "author": "customer",
+        "text": "Do I lose my activity data? The Activity app seems to have gone missing"
+      },
+      {
+        "author": "brand",
+        "text": "Before resetting your watch your iPhone makes a backup of your Apple Watch. Have you already reset it? Let us know in DM."
+      }
+    ]
+  },
+  {
+    "session_no": 2,
+    "date": "2017-10-29",
+    "turns": [
+      {
+        "author": "brand",
+        "text": "Let's get you back to listening to your music. What happens when you try to download it? Are you able to download other albums?"
+      },
+      {
+        "author": "customer",
+        "text": "I Am"
+      },
+      {
+        "author": "brand",
+        "text": "What happens when you try to download this album? Are you getting a message or anything else?"
+      },
+      {
+        "author": "customer",
+        "text": "No message, it just keeps downloading but it won’t work"
+      },
+      {
+        "author": "brand",
+        "text": "We'd like to take a deeper look into this, DM us and we'll continue there."
+      },
+      {
+        "author": "customer",
+        "text": "I restarted the device, now it works"
+      },
+      {
+        "author": "brand",
+        "text": "Fantastic! We're glad you're able to download that album to enjoy now. Feel free to reach back out in the future."
+      }
+    ]
+  },
+  {
+    "session_no": 3,
+    "date": "2017-11-08",
+    "turns": [
+      {
+        "author": "brand",
+        "text": "You have our support. DM us the device you're using, and details about the problem you're running into, and we'll get started."
+      },
+      {
+        "author": "brand",
+        "text": "We're glad you asked. We can help you download your past purchases. Check this out:"
+      },
+      {
+        "author": "customer",
+        "text": "I need to please quickly see it on iPhone, not anywhere else"
+      },
+      {
+        "author": "brand",
+        "text": "Using that previous link that we sent over, you can use it to download those on the iPhone. Let us know if you have questions."
+      }
+    ]
+  },
+  {
+    "session_no": 4,
+    "date": "2017-11-29",
+    "turns": [
+      {
+        "author": "brand",
+        "text": "Let's look into this for you. When did you first notice this issue? Also, which version of macOS are you currently using?"
+      },
+      {
+        "author": "customer",
+        "text": "10.13.1 High Sierra. it's been happening for a while now"
+      },
+      {
+        "author": "brand",
+        "text": "Let's go to the Messages App > Preferences > Accounts > iMessage > Sign out. Restart your Mac and sign back into IMessage. Once you sign back in, test your device. Let us know the results via DM."
+      }
+    ]
+  }
+]

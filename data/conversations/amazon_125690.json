@@ -1,0 +1,116 @@
+[
+  {
+    "session_no": 1,
+    "date": "2017-10-28",
+    "turns": [
+      {
+        "author": "brand",
+        "text": "Oh my! Deliveries are made until 8 PM. Keep us updated, Barb! ^AB"
+      },
+      {
+        "author": "customer",
+        "text": "How is there already a delivery delay at 4pm when it's 11:20? Is that the eta?"
+      },
+      {
+        "author": "brand",
+        "text": "One-Day shipping refers to the time in transit once an order ships. Did we miss the delivery date in the confirmation e-mail? ^GG"
+      },
+      {
+        "author": "customer",
+        "text": "Yup. At 11:15 am there was a delay that happened at 4 pm... usps doesn't even show it has the package."
+      },
+      {
+        "author": "customer",
+        "text": "Paid the fee to get it here TODAY by 8 pm and no one knows where it's located..."
+      },
+      {
+        "author": "brand",
+        "text": "I'm sorry for the delay! Please keep us posted, carriers have until 8PM to deliver. If you order doesn't arrive, let us know. ^AG"
+      },
+      {
+        "author": "customer",
+        "text": "Lolol okay. USPS doesn't even have it. 👌🏼"
+      },
+      {
+        "author": "customer",
+        "text": "Cool. First and last time I pay extra to get something the next day. I better get the fee back."
+      },
+      {
+        "author": "brand",
+        "text": "We'd like to help. You may be eligible for a shipping refund if your order meets the conditions here: ^SJ"
+      },
+      {
+        "author": "customer",
+        "text": "I paid for one day shipping. Email shows one day shipping. It's not here. \"May be eligible\" okay. 🙄"
+      },
+      {
+        "author": "customer",
+        "text": "What I LOVE is the fact at 11 am there was already a delay at 4 pm... that's not possible. USPS doesn't even show the same tracking info."
+      },
+      {
+        "author": "brand",
+        "text": "That tracking info is odd. We'd like to look into this with you in real time. Please reach us here: ^BL"
+      }
+    ]
+  },
+  {
+    "session_no": 2,
+    "date": "2017-11-19",
+    "turns": [
+      {
+        "author": "brand",
+        "text": "I'm sorry for any inconvenience! Please provide your details here: and a member from my team will escalate the order to Amazon Logistics for review. Thanks in advance. ^EZ"
+      },
+      {
+        "author": "customer",
+        "text": "Just let me know what I should tell my patient on Monday; since it’s for her treatment. 👌🏼"
+      },
+      {
+        "author": "brand",
+        "text": "We've received your information and will be escalating it shortly. Thank you for your patience as we look into this delivery issue. ^KB"
+      },
+      {
+        "author": "customer",
+        "text": "When will someone contact me? You know, about your delivery team delivering my package to the wrong house…"
+      },
+      {
+        "author": "brand",
+        "text": "It can take 24 business hours before our team is able to reach out to you. Please keep an eye on your e-mail in case they have sent any information to you. ^MJ"
+      },
+      {
+        "author": "customer",
+        "text": "Wrong: I filled something else out that said in 12 hours. And via phone. So let’s this again. When will someone contact me about a package your delivery team delivered to the wrong house?"
+      },
+      {
+        "author": "customer",
+        "text": "They were going to “escalate” the case but I still do not have my package which is for a patient I see tomorrow because your AMZL delivery is absolute trash. Maybe read the whole thread/conversation?"
+      },
+      {
+        "author": "brand",
+        "text": "Please check the e-mail that is associated with your Amazon account. A member of the Amazon Logistics team reached out to last night at 10:09 PST. ^BV"
+      },
+      {
+        "author": "customer",
+        "text": "And like I said... can’t use that email. I can see it on my app; I can’t respond with that email. I would like the item sent again..."
+      },
+      {
+        "author": "brand",
+        "text": "Due to security, we wouldn't be able to take that request over Twitter. You can reply to the message via Message Center since you do not have access to that e-mail. Here's the link for that: ^TR"
+      }
+    ]
+  },
+  {
+    "session_no": 3,
+    "date": "2017-11-26",
+    "turns": [
+      {
+        "author": "brand",
+        "text": "I'm sorry it hasn't arrived! Typically, the cutoff time for Same-Day Delivery is noon, however, this may change depending on the product. What is the delivery date shown in the e-mail confirmation: ^SJ"
+      },
+      {
+        "author": "customer",
+        "text": "Yes, the date was confirmed today. Made the purchase at 8:17 am. Received an email after 3 saying it was delayed. Go figured. Maybe update the tracking?"
+      }
+    ]
+  }
+]

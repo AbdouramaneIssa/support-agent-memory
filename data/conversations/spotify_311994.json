@@ -1,0 +1,52 @@
+[
+  {
+    "session_no": 1,
+    "date": "2017-10-14",
+    "turns": [
+      {
+        "author": "customer",
+        "text": "Any updates this is really annoying"
+      },
+      {
+        "author": "brand",
+        "text": "Don't worry, we're still on it. Our developers are looking into this, and we'll keep everyone updated /MT"
+      }
+    ]
+  },
+  {
+    "session_no": 2,
+    "date": "2017-10-23",
+    "turns": [
+      {
+        "author": "customer",
+        "text": "FYI this hasn’t been fixed still having issue with downloaded songs being choppy it sounds like a cd with scratches what’s up 🤷🏻‍♂️#Spotify"
+      },
+      {
+        "author": "brand",
+        "text": "We understand. We’re looking into this as we tweet. Thanks for bearing with us 🙂 /JQ"
+      }
+    ]
+  },
+  {
+    "session_no": 3,
+    "date": "2017-10-24",
+    "turns": [
+      {
+        "author": "customer",
+        "text": "FYI the update you put out yesterday didn’t correct the issue 😡😡😡😡"
+      },
+      {
+        "author": "brand",
+        "text": "Sorry to hear about that. Could you try reinstalling the app? Just follow the steps at Any better? /JP"
+      },
+      {
+        "author": "customer",
+        "text": "Just tried that and still having the issue this morning"
+      },
+      {
+        "author": "brand",
+        "text": "Thanks for trying that out. Can you DM us your account's username or email address? We'll take a look backstage /JP"
+      }
+    ]
+  }
+]

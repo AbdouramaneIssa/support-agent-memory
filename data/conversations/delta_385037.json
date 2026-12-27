@@ -1,0 +1,84 @@
+[
+  {
+    "session_no": 1,
+    "date": "2017-10-15",
+    "turns": [
+      {
+        "author": "brand",
+        "text": "Hello Terje! I will be happy to look into the GUC availability for you. One moment, please. *HKS"
+      },
+      {
+        "author": "brand",
+        "text": "Thank you for your patience. Currently, we do not have GUC seats available for flight DL179 on Oct 20, 2017. *HKS"
+      },
+      {
+        "author": "customer",
+        "text": "Okay, thanks for checking :)"
+      },
+      {
+        "author": "brand",
+        "text": "My pleasure. Thank you for choosing Delta. *TMC"
+      },
+      {
+        "author": "brand",
+        "text": "Sure thing. Bear with me while I take a look. *HJB"
+      },
+      {
+        "author": "brand",
+        "text": "At this time, we do have GUC seats available for flight DL179 on Oct. 18th. *HJB"
+      }
+    ]
+  },
+  {
+    "session_no": 2,
+    "date": "2017-10-17",
+    "turns": [
+      {
+        "author": "brand",
+        "text": "Hello Terje. I'll be more than happy to look into that for you. Give me just a moment. *HPF"
+      },
+      {
+        "author": "customer",
+        "text": "Awesome, thank you! If theres Z-inventory on my KL flight from BGO to AMS I will clear on that flight as well right?"
+      },
+      {
+        "author": "brand",
+        "text": "All done! Is there anything else I can assist you with today? *HPF"
+      },
+      {
+        "author": "customer",
+        "text": "Great! Thank you! Is there inventory to clear right away both on BGO-AMS and AMS-PDX ?"
+      },
+      {
+        "author": "brand",
+        "text": "Not just yet. Once the AMS-PDX clears, you can call and check on the Z inventory for BGO-AMS. *HPF"
+      },
+      {
+        "author": "customer",
+        "text": "Got it, thank you :)"
+      },
+      {
+        "author": "brand",
+        "text": "You're most welcome. Thank you for your continued loyalty and have a great Delta Day! *HPF"
+      }
+    ]
+  },
+  {
+    "session_no": 3,
+    "date": "2017-11-15",
+    "turns": [
+      {
+        "author": "brand",
+        "text": "Hi there, I only show availability on the 5th. *HVI"
+      },
+      {
+        "author": "customer",
+        "text": "Okay thanks! I’m hoping to use two GUCs to upgrade my parents on their trip as a 60th birthday present, will I be able to use two for them?"
+      },
+      {
+        "author": "brand",
+        "text": "You are welcome! Only if you are flying with someone else on the same confirmation number. *HVI"
+      }
+    ]
+  }
+]

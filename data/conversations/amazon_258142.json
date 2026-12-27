@@ -1,0 +1,210 @@
+[
+  {
+    "session_no": 1,
+    "date": "2017-10-21",
+    "turns": [
+      {
+        "author": "brand",
+        "text": "I'm so sorry your order wasn't delivered, Jay! We'd like to look further into this with you here ^WJ"
+      },
+      {
+        "author": "customer",
+        "text": "Managed to get on live chat so should be sorted soon"
+      }
+    ]
+  },
+  {
+    "session_no": 2,
+    "date": "2017-10-24",
+    "turns": [
+      {
+        "author": "brand",
+        "text": "Hey, normally it tells you on the product details page exactly what is missing with the item. ^AS"
+      },
+      {
+        "author": "customer",
+        "text": "as you can see.. nothing should be missing"
+      },
+      {
+        "author": "customer",
+        "text": "also, I got a DM from account @ AmazoncHeIps - reported to twitter but thought i'd let you know as they are trying to scam me/fraud account"
+      },
+      {
+        "author": "brand",
+        "text": "Have you gotten in touch with us directly regarding this item Jay? ^NV"
+      },
+      {
+        "author": "customer",
+        "text": "not yet, just waiting for live chat to work out why ive been sold an unusable item falsely advertised."
+      },
+      {
+        "author": "brand",
+        "text": "Hi, Warehouse Deals should arrive as listed, sorry. You can return for full refund here: http: ^TS"
+      },
+      {
+        "author": "brand",
+        "text": "Thanks for confirming, please keep us updated. ^JJ"
+      },
+      {
+        "author": "customer",
+        "text": "also i should ask.. is it normal for it to be in a box but NO bubble wrap or any cushioning. (so its no wonder something is rattling)"
+      },
+      {
+        "author": "customer",
+        "text": "gave up. just going to return it. seeing i plugged it in and it doesnt even turn on either anyway. £116 for a useless plastic box!"
+      },
+      {
+        "author": "brand",
+        "text": "Sorry, please submit some more packaging feedback about this here: ^JJ"
+      },
+      {
+        "author": "brand",
+        "text": "What return options are you getting when going through the process? Are you using the returns centre on the website? ^JJ"
+      },
+      {
+        "author": "customer",
+        "text": "yes, it says \"drop off at pass my parcel free, or get £4.75 refund sending yourself\" it is 9KG! thats £22.90 by royal mail. I cant carry it!"
+      },
+      {
+        "author": "brand",
+        "text": "Please reach out here so we can review your options Jay ^KM"
+      },
+      {
+        "author": "customer",
+        "text": "hi, they advised to send it and after amazon receive it, Im to contact again to get postage refunded fully. sent via parcelforce as cheapest"
+      },
+      {
+        "author": "brand",
+        "text": "Ok, thanks. ^KM"
+      },
+      {
+        "author": "brand",
+        "text": "Jay, we'll make sure to get this reported on our end. Thanks for letting us know. ^EM"
+      },
+      {
+        "author": "customer",
+        "text": "No prob. Twitter support notified me there was \"no violation\" but hopefully if you claim it as company they may listen!"
+      }
+    ]
+  },
+  {
+    "session_no": 3,
+    "date": "2017-10-26",
+    "turns": [
+      {
+        "author": "customer",
+        "text": "Hi, so I sent it back with parcelforce. It got delivered 10am today (26th October) how long does it take for a refund to process?"
+      },
+      {
+        "author": "brand",
+        "text": "Thank you for the update, and your patience! ^JR"
+      },
+      {
+        "author": "customer",
+        "text": "No problem. Just expected to get an email or app notification from Amazon to let me know they processed it. Thanks for your help ☺"
+      }
+    ]
+  },
+  {
+    "session_no": 4,
+    "date": "2017-10-29",
+    "turns": [
+      {
+        "author": "brand",
+        "text": "I'm sorry for the frustration! We'd like to assist directly, please choose \"phone\" here: ^AD"
+      },
+      {
+        "author": "customer",
+        "text": "Im on live chat. ive been on it that many times this past few weeks I have it bookmarked."
+      },
+      {
+        "author": "customer",
+        "text": "how come on the delivery address the \"gate code\" section doesn't allow as many characters? My message won't fit in!"
+      },
+      {
+        "author": "brand",
+        "text": "Please let us know how things go. Thank you for the update! ^DO"
+      },
+      {
+        "author": "customer",
+        "text": "on my address, I had a note for a default \"security code\" section. but it wont fit my instructions. any way to get characters increased?"
+      },
+      {
+        "author": "customer",
+        "text": "they will request driver to re-deliver tomorrow morning instead of evening delivery (as it is needed by afternoon)"
+      },
+      {
+        "author": "brand",
+        "text": "The characters can't be increased, but you can always contact us with instructions here: ^DG"
+      },
+      {
+        "author": "customer",
+        "text": "the strange thing is they used to fit. its only in the past 2 months or so its been shorter. I can type it after its dispatched and fits 1/2"
+      },
+      {
+        "author": "customer",
+        "text": "well I was promised by customer service it would arrive this morning... it is now almost 4pm... so again seems to have failed."
+      },
+      {
+        "author": "brand",
+        "text": "Our carriers deliver until 21:00. If it doesn't arrive by this time, please contact us once more to review your options. ^CS"
+      },
+      {
+        "author": "customer",
+        "text": "its not even \"out for delivery\" yet since yesterday. just a pain that customer service said \"it will arrive early morning\""
+      },
+      {
+        "author": "customer",
+        "text": "it turned up. just thought i'd update :)"
+      },
+      {
+        "author": "brand",
+        "text": "Great news! Thanks for keeping us in the loop! ^WT"
+      }
+    ]
+  },
+  {
+    "session_no": 5,
+    "date": "2017-11-02",
+    "turns": [
+      {
+        "author": "brand",
+        "text": "I'm sorry for the wait! We're happy to review the order and any available options with you here: ^RM"
+      },
+      {
+        "author": "customer",
+        "text": "Thanks it's just a pain it's delivered to Manchester hub (5 miles down road if I recall) last night and due delivery today but says delayed"
+      },
+      {
+        "author": "brand",
+        "text": "I completely understand your frustration. Please let us know what happens, we want to make sure you receive it! ^TN"
+      }
+    ]
+  },
+  {
+    "session_no": 6,
+    "date": "2017-11-11",
+    "turns": [
+      {
+        "author": "brand",
+        "text": "How odd, I'm sorry! To confirm, did you have any parcels awaiting pick-up? Here's how to tell if the e-mail was from us: Any e-mails sent by Amazon will also appear in your Message Centre here: ^MB"
+      },
+      {
+        "author": "customer",
+        "text": "Yes the email was expected as I collected it then email came about 10 mins later. But goes to 404 page for amazon survey lol."
+      },
+      {
+        "author": "brand",
+        "text": "That is very strange! Have you tried this link on multiple devices? If so, is it acting the same way? ^LB"
+      },
+      {
+        "author": "customer",
+        "text": "So far yep. Same issue. Very odd."
+      },
+      {
+        "author": "brand",
+        "text": "Yes, very odd indeed! If you would still like to provide your feedback, please contact us by phone or chat here: I hope you have a fantastic day! ^DA"
+      }
+    ]
+  }
+]

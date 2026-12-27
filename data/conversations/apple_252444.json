@@ -1,0 +1,44 @@
+[
+  {
+    "session_no": 1,
+    "date": "2017-11-03",
+    "turns": [
+      {
+        "author": "customer",
+        "text": "No I haven’t, since YouTube is superior except for the battery drain."
+      },
+      {
+        "author": "brand",
+        "text": "For the sake of isolating, so we can offer the most relevant next steps, try from Safari, and let us know the result."
+      }
+    ]
+  },
+  {
+    "session_no": 2,
+    "date": "2017-11-06",
+    "turns": [
+      {
+        "author": "customer",
+        "text": "Tested it. Same issue. I have an iPhone 7, btw."
+      },
+      {
+        "author": "brand",
+        "text": "Thanks for trying. Let's make sure you have a backup, and the latest version installed, iOS 11.1:"
+      }
+    ]
+  },
+  {
+    "session_no": 3,
+    "date": "2017-11-08",
+    "turns": [
+      {
+        "author": "customer",
+        "text": "It’s on auto update to latest version. Phone also gets hot while using YouTube. Just sharing for data"
+      },
+      {
+        "author": "brand",
+        "text": "Are you charging your iPhone at the same time you're watching YouTube? DM us the answer and any other details to continue."
+      }
+    ]
+  }
+]

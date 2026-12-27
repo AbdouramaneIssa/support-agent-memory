@@ -1,0 +1,180 @@
+[
+  {
+    "session_no": 1,
+    "date": "2017-10-09",
+    "turns": [
+      {
+        "author": "brand",
+        "text": "Hi Larry, please give me a minute as I take a look. *HPL"
+      },
+      {
+        "author": "customer",
+        "text": "Thanks for checking, *hpl. Strange..."
+      },
+      {
+        "author": "brand",
+        "text": "Always a pleasure assisting. I'm working on having you activated at the moment. Thanks for your patience. *HPL"
+      },
+      {
+        "author": "customer",
+        "text": "You can imagine my frustration, finding out NOW that I am not even on it. This is the garbage that infuriates me. And no one cares."
+      },
+      {
+        "author": "brand",
+        "text": "You're all set! Have a great flight:-) *HPL"
+      },
+      {
+        "author": "customer",
+        "text": "Tell me why it was not on it? And now I have NO chance of upgrade?! #deltafailagain"
+      },
+      {
+        "author": "customer",
+        "text": "Booked this flight a month again, always ask to be put on upgrade list. YOU failed and you don’t care! #loyalfornothing Flt#1757"
+      }
+    ]
+  },
+  {
+    "session_no": 2,
+    "date": "2017-10-17",
+    "turns": [
+      {
+        "author": "brand",
+        "text": "Oh, My! I'm truly sorry about this, Larry. *HMB"
+      },
+      {
+        "author": "customer",
+        "text": "Who is the exec that thought this would be a good idea? Southwest does this, NOT Delta. #badidea #notcattle"
+      },
+      {
+        "author": "brand",
+        "text": "I definitely understand the frustration. I will go ahead and forward your feedback to leadership. *HMB"
+      }
+    ]
+  },
+  {
+    "session_no": 3,
+    "date": "2017-10-19",
+    "turns": [
+      {
+        "author": "brand",
+        "text": "Larry, I'm really sorry for the experience! Let me take a look at your flt. *HKM"
+      },
+      {
+        "author": "brand",
+        "text": "Thx so much for your patience. I've checked & it appear the Operations Center has reported the delay as a boarding issue. *HKM"
+      },
+      {
+        "author": "brand",
+        "text": "Also, the leadership in ATL has been notified. Be assured, there will be further investigation & internal follow up. *HKM"
+      },
+      {
+        "author": "brand",
+        "text": "We appreciate you tweeting us and letting us know where we can do better. *HKM"
+      },
+      {
+        "author": "customer",
+        "text": "That is unacceptable! That team had no idea what they were doing and only after completely boarded did they work additional rev seats! #bad"
+      },
+      {
+        "author": "brand",
+        "text": "Certainly, agree with you. Again, the leadership is aware and are digging into the issue now. *HKM"
+      },
+      {
+        "author": "brand",
+        "text": "Pls know, flt delays caused by staff handling aren't taken very lightly. It's a pretty serious issue and is addressed. *HKM"
+      }
+    ]
+  },
+  {
+    "session_no": 4,
+    "date": "2017-11-09",
+    "turns": [
+      {
+        "author": "brand",
+        "text": "Hi Larry, thanks for reaching out to us. You are still seated next to your wife on flight 1827 ATL-FLL. Seats 15D-E. *HKC"
+      },
+      {
+        "author": "customer",
+        "text": "LIGHTSEAT DELTA 1827Delta Comfort+®13D"
+      },
+      {
+        "author": "brand",
+        "text": "There was a schedule change of 45min that rearranged the seats. I apologize for the inconvenience. I have row 12 available if that is okay. *HKC"
+      },
+      {
+        "author": "customer",
+        "text": "*hkc Did you change flight equipment?"
+      },
+      {
+        "author": "brand",
+        "text": "There was an aircraft swap, yes. *HKC"
+      },
+      {
+        "author": "customer",
+        "text": "If that’s 15D/E...we are good."
+      },
+      {
+        "author": "brand",
+        "text": "That is 15D-E. I will leave it as is. It is a schedule change as well if you'd take a look at the departure time it should now be 1215p instead of 11:30a. Thanks for tweeting us today. *HKC"
+      },
+      {
+        "author": "customer",
+        "text": "*HKC, appreciate your help. R those still Econ comfort? (Aisle and next to me)You said equip changed."
+      },
+      {
+        "author": "brand",
+        "text": "Just to clarify, there was a change of departure time and an equipment swap for flight 1827. These are both categorized as schedule changes. Sorry for any confusion. *HKC"
+      },
+      {
+        "author": "customer",
+        "text": "Got it, however, YOUR notification to us says “delayed” we get a very different notification of schedule change. #weird"
+      },
+      {
+        "author": "brand",
+        "text": "That is what it states in the reservation. Generally when seating changes that are not handled by an agent they are schedule/equipment changes. I did however look at the actual flight and there is a delay and an equipment change.Which reads schedule change in the itinerary *HKC"
+      },
+      {
+        "author": "brand",
+        "text": "Again, I apologize for any confusion this may have caused. *HKC"
+      },
+      {
+        "author": "brand",
+        "text": "Wow, we do apologize for the disappointment. Thank you for sharing this with us. I will be sure to share your feedback with Leadership. *HKC"
+      }
+    ]
+  },
+  {
+    "session_no": 5,
+    "date": "2017-11-13",
+    "turns": [
+      {
+        "author": "brand",
+        "text": "We thank you for the feedback Larry and thank you for your loyalty to us. *HRO"
+      },
+      {
+        "author": "brand",
+        "text": "I am not showing a delay on DL2056. Have you spoken to the gate agent? *HDV"
+      },
+      {
+        "author": "customer",
+        "text": "And here lies the problem. Plane just arrived 5:20 pm. Boarding shows 5:08, departs at 5:48. Be realistic!!!"
+      },
+      {
+        "author": "brand",
+        "text": "Hi, Larry! I was just speaking with your wife. Thank you, both for hanging in there with us. The boarding process has started. We will have you guys on your way to FLL as quickly as possible. *HYC"
+      },
+      {
+        "author": "customer",
+        "text": "Much appreciated. The one thing we ask, and the ONEthing that costs nothing, is to be honest and open about delays, but alas, no."
+      },
+      {
+        "author": "brand",
+        "text": "I definitely understand the frustration, Larry. My sincere apologies about this. *HMB"
+      },
+      {
+        "author": "brand",
+        "text": "Please DM if there is anything we can do to assist. *HMB"
+      }
+    ]
+  }
+]

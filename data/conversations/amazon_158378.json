@@ -1,0 +1,156 @@
+[
+  {
+    "session_no": 1,
+    "date": "2017-10-04",
+    "turns": [
+      {
+        "author": "brand",
+        "text": "Hi, wenn du zum 7. Oktober deine Prime-Vorteile verlierst, kannst du sie bis einschließlich 06. Oktober nutzen. Gruß ^VM"
+      },
+      {
+        "author": "customer",
+        "text": "Okay danke dann hoffe ich mal dass bis zum 6. mein Gehalt da ist"
+      },
+      {
+        "author": "brand",
+        "text": "Ich drücke dir die Daumen. Du kannst sonst auch die Mitgliedschaft später jederzeit wieder aktivieren. Gruß ^AN"
+      },
+      {
+        "author": "customer",
+        "text": "Ja schon aber genau dieses Geld wollte ich erst mal sparen für ein neues Handy was ich mir bei euch kaufen möchte."
+      }
+    ]
+  },
+  {
+    "session_no": 2,
+    "date": "2017-10-09",
+    "turns": [
+      {
+        "author": "brand",
+        "text": "Welches Datum wurde dir denn in deiner Bestellbestätigung genannt? ^MS"
+      },
+      {
+        "author": "customer",
+        "text": "Der 10. Aber wieso zeigt die App 2 unterschiedliche Daten an ?"
+      },
+      {
+        "author": "brand",
+        "text": "Wenn der Artikel per per Premiumversand Langstrecke verschickt wurde, wird ein zusätzlicher Tag Transportzeit eingeplant."
+      },
+      {
+        "author": "brand",
+        "text": "Falls du Hilfe wegen der Sendung benötigst, sieht sich unser Kundenservice das gerne mal an: Gruß ^MH"
+      },
+      {
+        "author": "customer",
+        "text": "Ich hab in letzter Zeit ständig Probleme mit euch ... Das letzte Päckchen kam über 9 Tage später als in der Bestellbestätigung geschrieben"
+      },
+      {
+        "author": "brand",
+        "text": "Das sollte nicht sein. 😐 Bitte in solchen Fällen den Kundenservice über obigen Link informieren, damit das geprüft wird. ^VM"
+      },
+      {
+        "author": "customer",
+        "text": "Hatte ich die meinten die können mir nicht helfen ... Richtig unfreundlich und meinten dann nur ich soll selbst schauen wo das Paket bleibt"
+      },
+      {
+        "author": "brand",
+        "text": "So sollte das natürlich nicht laufen:( Melde dich bitte bei uns im Social Media Team: ^AV"
+      },
+      {
+        "author": "brand",
+        "text": "Erledigt. ^AV"
+      },
+      {
+        "author": "customer",
+        "text": "Hab euch geantwortet ich hoffe ihr könnt mir helfen"
+      }
+    ]
+  },
+  {
+    "session_no": 3,
+    "date": "2017-10-12",
+    "turns": [
+      {
+        "author": "brand",
+        "text": "Was hat denn der Kundenservice gesagt? ^BL"
+      },
+      {
+        "author": "customer",
+        "text": "Gestern morgen hat er gesagt es kommt gestern oder heute und wenn nicht soll ich mich noch mal melden ... Und dann hab ich es getan und 1/2"
+      },
+      {
+        "author": "brand",
+        "text": "Leider kann es zu solchen unvorhergesehenen Verzögerungen kommen. Spätestens morgen sollte dir aber geholfen werden können. ^KM"
+      }
+    ]
+  },
+  {
+    "session_no": 4,
+    "date": "2017-10-14",
+    "turns": [
+      {
+        "author": "brand",
+        "text": "Was sagt denn die Sendungsverfolgung? Noch unterwegs oder bereits zugestellt? Viele Grüße ^TR"
+      },
+      {
+        "author": "customer",
+        "text": "Hat sich erledigt ist eben angekommen. :)"
+      },
+      {
+        "author": "brand",
+        "text": "Das telepathische beeinflussen hat ja dann super funktioniert! :-) Dir ein schönes Wochenende! ^AK"
+      },
+      {
+        "author": "customer",
+        "text": "Schönes Wochenende hätte ich gerne hab nachher Nachtschicht ... Und hätte ich wenn ich gestern nicht wegen euch 14€ mehr aus geben müsste..."
+      }
+    ]
+  },
+  {
+    "session_no": 5,
+    "date": "2017-10-17",
+    "turns": [
+      {
+        "author": "brand",
+        "text": "Kam ein für Heute angekündigtes Paket nicht bei dir an? ^AV"
+      },
+      {
+        "author": "customer",
+        "text": "Ja letzte Woche war es auch so und nach einer Woche meintet ihr dann das mein Paket zerstört hätte ... hab nur Probleme mit euch"
+      },
+      {
+        "author": "brand",
+        "text": "Oje 😮 Melde dich bitte im Kundenservice: Via Twitter haben wir keinen Einblick in dein Kundenkonto. ^DS"
+      },
+      {
+        "author": "customer",
+        "text": "Mach ich wenn es morgen Abend nicht da ist. Ich hab ja jetzt schon 14€ für das Paket mehr zahlen müssen weil die Preise gestiegen sind..."
+      },
+      {
+        "author": "brand",
+        "text": "Lass dich da am besten dann zurückrufen, da sowas telefonisch am einfachsten geklärt werden kann. ^KM"
+      },
+      {
+        "author": "customer",
+        "text": "Der Lieferverfolgung meint dass gestern 2 mal versucht hat zuzustellen ... War aber nicht so weil ich war den ganzen Tag über da"
+      },
+      {
+        "author": "brand",
+        "text": "Unser Kundenservice ist seit 6 Uhr erreichbar - hast du dich denn schon anrufen lassen, um dein Anliegen zu lösen? Gruß ^SM"
+      },
+      {
+        "author": "customer",
+        "text": "Hab ich eben gemacht soll angeblich heute spätestens 18 Uhr da sein"
+      },
+      {
+        "author": "brand",
+        "text": "Wir drücken dir die Daumen! ^SM"
+      },
+      {
+        "author": "customer",
+        "text": "Ist gerade gekommen danke :)"
+      }
+    ]
+  }
+]

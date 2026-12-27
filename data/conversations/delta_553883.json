@@ -1,0 +1,48 @@
+[
+  {
+    "session_no": 1,
+    "date": "2017-08-30",
+    "turns": [
+      {
+        "author": "brand",
+        "text": "please feel free to fill out this this form A representative will be assign to review your concerns. *ALS"
+      },
+      {
+        "author": "customer",
+        "text": "Complaint has been submitted, I guess we will see."
+      },
+      {
+        "author": "brand",
+        "text": "Thanks, Mike! Your feedback is very much appreciated. *TJN"
+      }
+    ]
+  },
+  {
+    "session_no": 2,
+    "date": "2017-08-31",
+    "turns": [
+      {
+        "author": "customer",
+        "text": "Submitted my complaint over 24 hours ago, still no response...."
+      },
+      {
+        "author": "brand",
+        "text": "Mike, email submissions will take up to 45 business days for processing and resolution. This is due to the high volume of... 1/3"
+      }
+    ]
+  },
+  {
+    "session_no": 3,
+    "date": "2017-10-18",
+    "turns": [
+      {
+        "author": "customer",
+        "text": "Okay Delta, it's been over 45 days & still no response to my complaint. Are you going to make this right? Bet you thought I'd forget by now."
+      },
+      {
+        "author": "brand",
+        "text": "Hello, Mike. Sorry to hear that. If it has been over 45 business days, please follow and DM your email. *HVI"
+      }
+    ]
+  }
+]

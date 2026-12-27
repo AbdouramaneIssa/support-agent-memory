@@ -1,0 +1,60 @@
+[
+  {
+    "session_no": 1,
+    "date": "2017-10-14",
+    "turns": [
+      {
+        "author": "brand",
+        "text": "Hi there! Can you let us know the device, operating system, and Spotify version you're using? We'll see what we can suggest /MT"
+      },
+      {
+        "author": "customer",
+        "text": "I'm using the latest version of Spotify on iOS 11.0.3"
+      },
+      {
+        "author": "brand",
+        "text": "Thanks! To reduce the number of Suggested Tracks you get, try adding more artists into your playlists /QI"
+      }
+    ]
+  },
+  {
+    "session_no": 2,
+    "date": "2017-10-15",
+    "turns": [
+      {
+        "author": "customer",
+        "text": "Alrighty"
+      },
+      {
+        "author": "brand",
+        "text": "If you ever need help with anything else, you know where to find us /QI"
+      }
+    ]
+  },
+  {
+    "session_no": 3,
+    "date": "2017-10-20",
+    "turns": [
+      {
+        "author": "brand",
+        "text": "Hey Cooper! What device, iOS and Spotify version is this happening on? We'll look into this /SY"
+      },
+      {
+        "author": "customer",
+        "text": "I'm on an iPhone 6s running 11.0.3"
+      },
+      {
+        "author": "brand",
+        "text": "Thanks for that info. Does logging out, restarting your device, and logging back into Spotify help? Keep us in the loop /JI"
+      },
+      {
+        "author": "customer",
+        "text": "Well I tend to do that often and it never really helped me"
+      },
+      {
+        "author": "brand",
+        "text": "Okay. Can you try the steps here for us: They should help with this. Let us know how it goes /JI"
+      }
+    ]
+  }
+]

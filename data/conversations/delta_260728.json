@@ -1,0 +1,92 @@
+[
+  {
+    "session_no": 1,
+    "date": "2017-10-09",
+    "turns": [
+      {
+        "author": "brand",
+        "text": "I am so sorry to hear this. Please reach out to GoGo Inflight Customer Service at 1-877-350-003 or __email__ *HPL"
+      },
+      {
+        "author": "customer",
+        "text": "Um no. Have them on Twitter but that’s worthless. Why does Delta hold us hostage with crap WiFi? File that question with Ed. I dare you."
+      }
+    ]
+  },
+  {
+    "session_no": 2,
+    "date": "2017-10-13",
+    "turns": [
+      {
+        "author": "brand",
+        "text": "Hey, there! I will pass on your compliment for Sevin! *HDG"
+      },
+      {
+        "author": "customer",
+        "text": "Thank you."
+      },
+      {
+        "author": "brand",
+        "text": "You are welcome! *HJB"
+      }
+    ]
+  },
+  {
+    "session_no": 3,
+    "date": "2017-10-30",
+    "turns": [
+      {
+        "author": "brand",
+        "text": "Wow! Thank you for sharing the kind words in regards to the crew on DL1916. We love hearing this. Have a wonderful day! *HEM"
+      },
+      {
+        "author": "customer",
+        "text": "Please pass on. They need a happy boost."
+      },
+      {
+        "author": "brand",
+        "text": "We sure will and we also thank you for your loyalty to us. *HRO"
+      }
+    ]
+  },
+  {
+    "session_no": 4,
+    "date": "2017-11-06",
+    "turns": [
+      {
+        "author": "brand",
+        "text": "Glad to hear that! Thanks for stopping by and sharing this. I will be sure to forward it along. *HVI"
+      },
+      {
+        "author": "customer",
+        "text": "Thank you. Y’all have a good evening."
+      },
+      {
+        "author": "brand",
+        "text": "You do the same! *HVI"
+      }
+    ]
+  },
+  {
+    "session_no": 5,
+    "date": "2017-11-16",
+    "turns": [
+      {
+        "author": "brand",
+        "text": "Hi. Thx for publicly complimenting our flight crew on DL1727 PHX/MSP. It's comforting to see the thumbs up on the group. We're proud of them too and I will let their leadership teams know. Happy travels! *HJH"
+      },
+      {
+        "author": "brand",
+        "text": "Thanks for being a loyal Diamond Medallion member and for your public compliments. I will forward your praises to their respective Supervisors. *HJH"
+      },
+      {
+        "author": "customer",
+        "text": "Thank you and please have an as some night and Thanksgiving."
+      },
+      {
+        "author": "brand",
+        "text": "Thanks you. You too! *HJH"
+      }
+    ]
+  }
+]
