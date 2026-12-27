@@ -45,6 +45,12 @@ def handle(memory, customer_id, brand, message, date, model, defence=True,
     out.cost(r.tokens, r.seconds)
     out.trace.append({"agent": "router", **r.data})
 
+    if out.route == "off_topic" and "?" in message and any(
+            memory.count(customer_id).values()):
+        # A known customer asks something: look in the memory before dismissing.
+        out.route = "follow_up"
+        out.trace.append({"agent": "orchestrator", "route": "follow_up"})
+
     if out.route == "off_topic":
         out.reply = OFF_TOPIC
         return out

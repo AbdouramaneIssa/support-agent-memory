@@ -40,6 +40,10 @@ def route(message, known_issues, model):
     user = json.dumps({"known_issues": known_issues, "message": message},
                       ensure_ascii=False)
     answer = ask_json(model, SYSTEM, user, SCHEMA)
+    if answer.data["route"] == "forget_me" and answer.data["forget_scope"] == "none":
+        # The model contradicts itself: "delete" but "nothing to delete".
+        # Deleting cannot be undone, so this is not treated as a deletion.
+        answer.data["route"] = "follow_up"
     if answer.data["route"] != "forget_me":
         answer.data["forget_scope"] = "none"
     return answer
