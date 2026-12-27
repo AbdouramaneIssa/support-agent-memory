@@ -37,3 +37,12 @@ def ask_json(model, system, user, schema):
         # Loading the model into memory happens once, so it is not counted.
         seconds=((r.get("total_duration") or 0) - (r.get("load_duration") or 0)) / 1e9,
     )
+
+
+def ask_tools(model, messages, tools):
+    """Let a model choose tools. Returns (message, tokens, seconds)."""
+    r = _client.chat(model=model, messages=messages, tools=tools,
+                     options={"temperature": 0, "seed": 2026, "num_predict": 300})
+    tokens = (r.get("prompt_eval_count") or 0) + (r.get("eval_count") or 0)
+    seconds = ((r.get("total_duration") or 0) - (r.get("load_duration") or 0)) / 1e9
+    return r["message"], tokens, seconds
