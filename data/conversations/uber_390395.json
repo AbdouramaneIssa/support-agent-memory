@@ -1,0 +1,58 @@
+[
+  {
+    "session_no": 1,
+    "date": "2017-10-24",
+    "turns": [
+      {
+        "author": "customer",
+        "text": "im not able to login my uber account? It shows following error... pls check"
+      },
+      {
+        "author": "brand",
+        "text": "We can definitely take a closer look! Contact us here; so we can help."
+      }
+    ]
+  },
+  {
+    "session_no": 2,
+    "date": "2017-10-25",
+    "turns": [
+      {
+        "author": "customer",
+        "text": "Its been 24 hrs after submitting to your contact team.. nothing has changed till now.. not able to login.."
+      },
+      {
+        "author": "brand",
+        "text": "Hi there! It seems a member of our team has reached out to you. Please check your email and follow up with them there. Thanks."
+      }
+    ]
+  },
+  {
+    "session_no": 3,
+    "date": "2017-10-27",
+    "turns": [
+      {
+        "author": "customer",
+        "text": "No solution from your team i’m still out of Uber.."
+      },
+      {
+        "author": "brand",
+        "text": "Happy to assist, Ajesh! Please go here: and sign in with the email address associated to your Uber account."
+      }
+    ]
+  },
+  {
+    "session_no": 4,
+    "date": "2017-10-30",
+    "turns": [
+      {
+        "author": "customer",
+        "text": "Not gettng verification code..."
+      },
+      {
+        "author": "brand",
+        "text": "Sorry for the trouble! Send us a note here, and our team will be in touch."
+      }
+    ]
+  }
+]

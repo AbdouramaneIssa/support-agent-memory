@@ -1,0 +1,58 @@
+[
+  {
+    "session_no": 1,
+    "date": "2017-10-29",
+    "turns": [
+      {
+        "author": "customer",
+        "text": "I can’t download app from the on my mac ; can you help? Would love if you fix it for me! Thank you!"
+      },
+      {
+        "author": "brand",
+        "text": "We're happy to help. Please tell us what sort of issue you experience in the process."
+      }
+    ]
+  },
+  {
+    "session_no": 2,
+    "date": "2017-10-31",
+    "turns": [
+      {
+        "author": "customer",
+        "text": "Am I the only one? Or others on the iOS are also experiencing wired missing of outgoing numbers? Strange & so andriod like? ?"
+      },
+      {
+        "author": "brand",
+        "text": "We'd like to help. Please let us know more about this issue so that we can better understand the circumstances."
+      }
+    ]
+  },
+  {
+    "session_no": 3,
+    "date": "2017-11-03",
+    "turns": [
+      {
+        "author": "customer",
+        "text": "to Indian users;Old apple products aren't working ..ok, but we're busy in selling iPhoneX so..WAIT! #crazy!"
+      },
+      {
+        "author": "brand",
+        "text": "Please join us in DM to take a closer look at your case, and determine the best steps to continue support."
+      }
+    ]
+  },
+  {
+    "session_no": 4,
+    "date": "2017-11-30",
+    "turns": [
+      {
+        "author": "customer",
+        "text": "#FaceID works seamlessly when it works, though, it takes 1.5 secs & a swipe more than finger print scanner but the real problem is that is works only 80% of the times, even lesser when in well lit outdoors! you didn’t perfect it, so unlike you! #iPhoneX"
+      },
+      {
+        "author": "brand",
+        "text": "Thanks for reaching out. That’s not the experience we want you to have with your new iPhone X. Could you let us know more details via a DM? We’ll keep moving forward from there."
+      }
+    ]
+  }
+]

@@ -1,0 +1,194 @@
+[
+  {
+    "session_no": 1,
+    "date": "2017-10-05",
+    "turns": [
+      {
+        "author": "customer",
+        "text": "Need to know if you received my message today"
+      },
+      {
+        "author": "brand",
+        "text": "Hi, Joe! We can see that you were able to connect with a member of our team within in-app support. Please refer to our response in-app."
+      }
+    ]
+  },
+  {
+    "session_no": 2,
+    "date": "2017-10-14",
+    "turns": [
+      {
+        "author": "customer",
+        "text": "you informed me i had 50 trips left for gas card before thurs and fri. 10/12, 10/13 40 on friday alone"
+      },
+      {
+        "author": "brand",
+        "text": "Hi Joe - please DM us with a few more details regarding your inquiry so we can follow up on this!"
+      },
+      {
+        "author": "customer",
+        "text": "I want to get a gas credit card For running 100 trips in a month the present count you show is 29 short. Thats wrong!!!! Just recently you"
+      },
+      {
+        "author": "customer",
+        "text": "Showed 29 needed. Wrong!!!"
+      },
+      {
+        "author": "brand",
+        "text": "We followed up with you via DM."
+      },
+      {
+        "author": "customer",
+        "text": "Whats a dm?"
+      },
+      {
+        "author": "brand",
+        "text": "We've sent you a DM."
+      },
+      {
+        "author": "customer",
+        "text": "I count 82 on my earnings report"
+      }
+    ]
+  },
+  {
+    "session_no": 3,
+    "date": "2017-11-19",
+    "turns": [
+      {
+        "author": "customer",
+        "text": "I changed my debit card this am. Now you won't quick pay??????!!!!!"
+      },
+      {
+        "author": "brand",
+        "text": "We're here to help! Send us a note via so our team can assist."
+      },
+      {
+        "author": "customer",
+        "text": "my money!!!!!"
+      },
+      {
+        "author": "brand",
+        "text": "We see that you've reached out directly to our support team via in-app, and we will continue communications there moving forward."
+      },
+      {
+        "author": "customer",
+        "text": "Dam it you .... up my instant pay!!!!! FIX IT!!!!"
+      },
+      {
+        "author": "customer",
+        "text": "I have sent multiple tweets emails ECT. 4845777192"
+      },
+      {
+        "author": "brand",
+        "text": "We see you've been in touch, Joe. Our team is looking into this and will be following up momentarily. Thanks for your continued patience and cooperation."
+      },
+      {
+        "author": "customer",
+        "text": "Thank you very much"
+      },
+      {
+        "author": "customer",
+        "text": "Momentarily???how about a bit of professionalism and show a sense of urgency. It's still not fixed. You have my phone number or are you folks shy?"
+      },
+      {
+        "author": "brand",
+        "text": "We respond to inquiries in the order they're received, a member of our team will be with you as soon as possible."
+      },
+      {
+        "author": "customer",
+        "text": "No worry the restaurant owner here has agreed to Bill you directly. It's been over 2 hours now. Thank you for your 180 days of improvement"
+      },
+      {
+        "author": "customer",
+        "text": "so now you morons won't let me sign in at all. Filing begins tomorrow"
+      },
+      {
+        "author": "brand",
+        "text": "Hey, Joe. It look's like we've been in touch via in-app support. In an effort to enhance your support experience, and to avoid further confusion we'll be following up any further questions or concerns you may have through in-app support. Thank you so much your patience."
+      },
+      {
+        "author": "customer",
+        "text": "CALL ME!!!!!"
+      },
+      {
+        "author": "brand",
+        "text": "We don't provide phone support for these issues, we'll continue working with you in app. Please respond to our most recent message there. Thanks!"
+      },
+      {
+        "author": "customer",
+        "text": "if I Work today can I get instantly paid as usual or is my account suspended?"
+      },
+      {
+        "author": "brand",
+        "text": "Happy to follow up, Joe. Please visit for more information."
+      },
+      {
+        "author": "customer",
+        "text": "Please look at my specific account not generic instructions. I have had my payments depositEd immediately for months. Suddenly yesterday I changed my debit card and you froze my money. No creditable explanation given. Now my uber account shows 0 balance and my bank accounts 0"
+      },
+      {
+        "author": "customer",
+        "text": "If I Work today will I be able to transfer immediately or will they end up like my $19.00 from yesterday?? In limbo?"
+      },
+      {
+        "author": "brand",
+        "text": "It seems a member of our team has reached out to you. Please check your email and follow up with them there."
+      },
+      {
+        "author": "customer",
+        "text": "No one has emailed me"
+      },
+      {
+        "author": "customer",
+        "text": "Will I get paid today or not. And please deposit my $19.00 in my account that u have done for 2 months. My cash aCc says 0 bal. My bank says no transfers made for $19.00"
+      },
+      {
+        "author": "brand",
+        "text": "Hi, Joe. All updates will be via through your support message that can be viewed via 'Help' in your app or via your account email. We appreciate your patience and understanding thus far."
+      },
+      {
+        "author": "customer",
+        "text": "still no email or in app correspondence. What's going on???????"
+      },
+      {
+        "author": "brand",
+        "text": "We've been in touch via in app. Please check your 'Help' tab and inbox for a response."
+      },
+      {
+        "author": "customer",
+        "text": "Nothing in my app 'help' invox"
+      },
+      {
+        "author": "brand",
+        "text": "Hi, Joe! We've reached out to you via the email linked to your Uber account which you can respond to directly for further details as we'll be streamlining all communication through the support function. We recommend checking your spam/junk to be sure this was not received there."
+      },
+      {
+        "author": "brand",
+        "text": "Please remove personal information from public view and we'll follow up about this via DM. Thanks!"
+      },
+      {
+        "author": "customer",
+        "text": "r u people going to support me or NOT?? Still nothing from \"YOUR TEAM\""
+      },
+      {
+        "author": "brand",
+        "text": "Thank you for reaching back out. A member of our team has followed up with your in-app support inquiry appropriately. In order to preserve communication, please follow up directly to the support inquiry via the \"Help\" section of your app with any additional questions or concerns."
+      }
+    ]
+  },
+  {
+    "session_no": 4,
+    "date": "2017-11-23",
+    "turns": [
+      {
+        "author": "customer",
+        "text": "online in reading. No rides for awhile"
+      },
+      {
+        "author": "brand",
+        "text": "Let's look into that! Send us a note at so our team can connect."
+      }
+    ]
+  }
+]

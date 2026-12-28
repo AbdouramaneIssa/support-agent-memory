@@ -1,0 +1,48 @@
+[
+  {
+    "session_no": 1,
+    "date": "2017-10-20",
+    "turns": [
+      {
+        "author": "customer",
+        "text": "Thank you for another great flight. Love a flight team that lands smoothly in SNA #smoothflight #TravelHappy #lifeoftravel"
+      },
+      {
+        "author": "brand",
+        "text": "Thanks for the compliment, Lisa. Great pic! It was our pleasure to have you on-board. *TLT"
+      }
+    ]
+  },
+  {
+    "session_no": 2,
+    "date": "2017-11-04",
+    "turns": [
+      {
+        "author": "customer",
+        "text": "Beautiful view for an early AM flight. thank you for the upgrade and great gate agents #moon #timetohittheroad #travelpic"
+      },
+      {
+        "author": "brand",
+        "text": "Lisa, so nice to have you on board Lisa. Sit back, relax and enjoy your flight:-) *HPL"
+      },
+      {
+        "author": "brand",
+        "text": "It's also great to hear about the service your received from the gate agent. I will be sure to send some kudos on your behalf. *HPL"
+      }
+    ]
+  },
+  {
+    "session_no": 3,
+    "date": "2017-11-16",
+    "turns": [
+      {
+        "author": "customer",
+        "text": "Up early and ready for a great day of travel . Let’s make it happen #earlyflight #needmorecoffee #travel"
+      },
+      {
+        "author": "brand",
+        "text": "It's always nice to have you on board today. Enjoy your flight:-) *HPL"
+      }
+    ]
+  }
+]

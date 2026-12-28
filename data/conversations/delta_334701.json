@@ -1,0 +1,92 @@
+[
+  {
+    "session_no": 1,
+    "date": "2017-10-20",
+    "turns": [
+      {
+        "author": "customer",
+        "text": ". doing his fantastic stand up comedy routine prior to take off"
+      },
+      {
+        "author": "brand",
+        "text": "Have a great flt! *HKM"
+      },
+      {
+        "author": "brand",
+        "text": "Dr. Kevin, we're happy to have you onboard with us today! We agree that we have the greatest crew members and staff in the industry! *HKM"
+      }
+    ]
+  },
+  {
+    "session_no": 2,
+    "date": "2017-11-07",
+    "turns": [
+      {
+        "author": "customer",
+        "text": "I just met at the club at RDU. He's headed to #NYC today! He said that is on the GOOD list"
+      },
+      {
+        "author": "brand",
+        "text": "That is so cool! Hi Santa!! *TAA"
+      }
+    ]
+  },
+  {
+    "session_no": 3,
+    "date": "2017-11-10",
+    "turns": [
+      {
+        "author": "customer",
+        "text": "Thanks to for the fantastic service this week! 4 cities in 3 days and almost home!! has me hopping!!!"
+      },
+      {
+        "author": "brand",
+        "text": "Hi Dr. Campbell, it's a pleasure to have you flying with us today! :-) Thank you for the kind words. Sounds like another satisfied customer! Thank you for your loyalty. Enjoy your weekend. *HML"
+      },
+      {
+        "author": "customer",
+        "text": "See you next week!"
+      },
+      {
+        "author": "brand",
+        "text": "Looking forward to having you aboard! :-) *HML"
+      }
+    ]
+  },
+  {
+    "session_no": 4,
+    "date": "2017-11-16",
+    "turns": [
+      {
+        "author": "customer",
+        "text": "Great crew on my #Indy flight! #brrrr"
+      },
+      {
+        "author": "brand",
+        "text": "Wow! Thanks for sharing this and have a great day. Yes, looks chilly. :) *HRO"
+      }
+    ]
+  },
+  {
+    "session_no": 5,
+    "date": "2017-11-21",
+    "turns": [
+      {
+        "author": "customer",
+        "text": "Last flights before the holiday today. Thanks for making my quick biz trip possible on such a busy week! enjoying a little pre flight coffee at #DFW #SkyClub"
+      },
+      {
+        "author": "brand",
+        "text": "We appreciate your loyalty Dr. Kevin! Enjoy your flt and have a happy holiday! *HKM"
+      },
+      {
+        "author": "customer",
+        "text": "Sunrise thx to for getting me home for the holiday"
+      },
+      {
+        "author": "brand",
+        "text": "Always a pleasure to have you with us! 😄 *HKM"
+      }
+    ]
+  }
+]

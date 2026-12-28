@@ -4,6 +4,10 @@
     "date": "2017-11-05",
     "turns": [
       {
+        "author": "customer",
+        "text": "do you guys have a Trap / Bass Playlist? I need it in my life currently. 🔥"
+      },
+      {
         "author": "brand",
         "text": "Hey there! Is this is what you're looking for: /NQ"
       },
@@ -25,6 +29,10 @@
     "session_no": 2,
     "date": "2017-11-14",
     "turns": [
+      {
+        "author": "customer",
+        "text": "how Can I determine how many songs I’ve saved in my library over the years, I wanna know my total record 😂"
+      },
       {
         "author": "brand",
         "text": "Hey Chris! We're here to help. Could you let us know what device you're using? We'll see what we can suggest /JT"
@@ -57,8 +65,12 @@
   },
   {
     "session_no": 3,
-    "date": "2017-11-29",
+    "date": "2017-11-28",
     "turns": [
+      {
+        "author": "customer",
+        "text": "the PlayStation Spotify app was t working correctly for me these past few hours, it sounded like my songs were cutting off, was it due to my WiFi connection or? If there’s an update for it, where do I go?"
+      },
       {
         "author": "brand",
         "text": "Hey Chris! Everything should be running smoothly now. Let us know if this is still happening /GS"

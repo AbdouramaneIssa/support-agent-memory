@@ -1,0 +1,48 @@
+[
+  {
+    "session_no": 1,
+    "date": "2017-10-16",
+    "turns": [
+      {
+        "author": "customer",
+        "text": "why does it take a hour and some to prepare a 10 piece nugget meal especially when you literally live around the corner?"
+      },
+      {
+        "author": "brand",
+        "text": "Sorry to hear about the trouble! Please visit"
+      }
+    ]
+  },
+  {
+    "session_no": 2,
+    "date": "2017-10-22",
+    "turns": [
+      {
+        "author": "customer",
+        "text": "tell your drivers to get frustrated @ and not the passenger when giving incorrect directions"
+      },
+      {
+        "author": "brand",
+        "text": "Sorry to hear about this experience! Please reach out here so we can help:"
+      },
+      {
+        "author": "customer",
+        "text": "thank you"
+      }
+    ]
+  },
+  {
+    "session_no": 3,
+    "date": "2017-11-08",
+    "turns": [
+      {
+        "author": "customer",
+        "text": "i'm already missing my #RidePass so please let me know when y'all doing it again, asap!"
+      },
+      {
+        "author": "brand",
+        "text": "Sorry to hear that you missed out! They'll go on sale again next month, so keep an eye out for your opportunity to purchase."
+      }
+    ]
+  }
+]

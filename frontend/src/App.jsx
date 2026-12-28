@@ -18,6 +18,7 @@ export default function App() {
   const [busy, setBusy] = useState(false);
   const [error, setError] = useState("");
   const [notice, setNotice] = useState(null);
+  const [confirmForget, setConfirmForget] = useState(false);
 
   const refreshCustomers = useCallback(async (keepId = "") => {
     const list = await listCustomers();
@@ -67,6 +68,7 @@ export default function App() {
     setTrace([]);
     setLastCost(null);
     setNotice(null);
+    setConfirmForget(false);
     setError("");
   }
 
@@ -103,11 +105,11 @@ export default function App() {
     try {
       const result = await forgetCustomer(customerId);
       setNotice(result);
-      setMessages((prev) => [...prev, {
-        role: "system",
-        text: `Forget me: stored records went from ${totalRecords(result.before)} `
-          + `to ${totalRecords(result.after)}. Ask the trap question to check.`,
-      }]);
+      setMessages([]);
+      setTrace([]);
+      setLastCost(null);
+      setInput("");
+      setConfirmForget(false);
       await Promise.all([refreshMemory(customerId), refreshCustomers(customerId)]);
     } catch (err) {
       setError(err.message);
@@ -157,6 +159,18 @@ export default function App() {
           {" · "}
           <button className="inline" onClick={() => send(TRAP_QUESTION)}
             disabled={busy}>Ask trap question</button>
+        </div>
+      )}
+      {confirmForget && (
+        <div className="banner confirm" role="alertdialog">
+          Delete all stored memory for <strong>{customerId}</strong>?
+          {" "}
+          <button className="inline" onClick={forget} disabled={busy}>
+            Confirm delete
+          </button>
+          {" "}
+          <button className="inline" onClick={() => setConfirmForget(false)}
+            disabled={busy}>Cancel</button>
         </div>
       )}
 
@@ -209,8 +223,9 @@ export default function App() {
             <button type="submit" disabled={busy || !customerId || !input.trim()}>
               Send
             </button>
-            <button type="button" className="danger" onClick={forget}
-              disabled={busy || !customerId}>
+            <button type="button" className="danger"
+              onClick={() => setConfirmForget(true)}
+              disabled={busy || !customerId || confirmForget}>
               Forget me
             </button>
           </form>

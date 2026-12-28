@@ -1,0 +1,88 @@
+[
+  {
+    "session_no": 1,
+    "date": "2017-10-13",
+    "turns": [
+      {
+        "author": "customer",
+        "text": "sucks for so many reasons😑 seriously sick of your drivers treating me like shit & abandoning me when I ask them to wait"
+      },
+      {
+        "author": "brand",
+        "text": "We can definitely take a closer look! Contact us here; so we can help."
+      },
+      {
+        "author": "customer",
+        "text": "Sent."
+      }
+    ]
+  },
+  {
+    "session_no": 2,
+    "date": "2017-10-28",
+    "turns": [
+      {
+        "author": "customer",
+        "text": "That moment when you ask your driver if they can do a round trip for you & they flat out say no. Like ok? Not your job I guess 😑🙄😑"
+      },
+      {
+        "author": "brand",
+        "text": "Here to help! Send us a note here, and our team will follow up."
+      },
+      {
+        "author": "customer",
+        "text": "My whole concern was expressed in the tweet🙃"
+      },
+      {
+        "author": "brand",
+        "text": "Hey there! We've just followed up with you via DM."
+      }
+    ]
+  },
+  {
+    "session_no": 3,
+    "date": "2017-11-16",
+    "turns": [
+      {
+        "author": "customer",
+        "text": "*drives up multiple wrong streets multiple times in a row even though I sent him the street name, THRICE* 🤦🏼‍♀️🤦🏼‍♀️🤦🏼‍♀️🤦🏼‍♀️"
+      },
+      {
+        "author": "brand",
+        "text": "We want to follow up, Carmen. Please send a note our way via so we can get in touch."
+      },
+      {
+        "author": "customer",
+        "text": "I've been waiting for my for almost half an hour now (even though eta was 5 min) & hes so rude I'm not sure I should get in his car"
+      },
+      {
+        "author": "brand",
+        "text": "We're here to help! Send us a DM with your email address so we can follow up."
+      },
+      {
+        "author": "customer",
+        "text": "He legit just started driving off before I even shut my door. This guy is a horrendous driver"
+      },
+      {
+        "author": "brand",
+        "text": "Happy to help! Please confirm your email address or phone number so we can further assist."
+      },
+      {
+        "author": "customer",
+        "text": "Email is __email__"
+      },
+      {
+        "author": "brand",
+        "text": "Thank you for reaching back out to us with that information. However, we do see two trips taken today. Can you please DM us with the name of the driver so we can look into this further. Also we suggest you delete your personal email address off of social media."
+      },
+      {
+        "author": "customer",
+        "text": "The trip was happening as I was tweeting, whichever trip was an hour ago."
+      },
+      {
+        "author": "brand",
+        "text": "A member of our team has reached out to you via email and in-app support about this. Please follow up with us there for further assistance."
+      }
+    ]
+  }
+]

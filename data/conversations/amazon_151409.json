@@ -1,0 +1,78 @@
+[
+  {
+    "session_no": 1,
+    "date": "2017-10-02",
+    "turns": [
+      {
+        "author": "customer",
+        "text": "Why subtitles are available only for S01E01 of This is Us, but not for the rest of the episodes?"
+      },
+      {
+        "author": "brand",
+        "text": "Could you please help us with the exact title name you're referring to ? ^MM"
+      },
+      {
+        "author": "customer",
+        "text": "This Is US"
+      },
+      {
+        "author": "brand",
+        "text": "Thank you for flagging this, we'll have this reviewed by the concerned team internally. ^MA"
+      }
+    ]
+  },
+  {
+    "session_no": 2,
+    "date": "2017-11-05",
+    "turns": [
+      {
+        "author": "customer",
+        "text": "Pantry Order # 402-1566817-1105905 packing was improper. Cooking oil was leaking out of the bottle and spilled into the box ☹️"
+      },
+      {
+        "author": "brand",
+        "text": "Please don't provide your order details, we consider it to be personal information. Our page is visible to the public. 2/2 ^RI"
+      },
+      {
+        "author": "brand",
+        "text": "Sorry for the hassle. Kindly report this to our support team here: so that we can do the needful.1/2 ^RI"
+      }
+    ]
+  },
+  {
+    "session_no": 3,
+    "date": "2017-11-07",
+    "turns": [
+      {
+        "author": "customer",
+        "text": "Done. Filled one online feedback form and shared the photos. Please do the needful."
+      },
+      {
+        "author": "brand",
+        "text": "We are confident, our support team will do the needful. Do keep us posted for further support. ^CB"
+      }
+    ]
+  },
+  {
+    "session_no": 4,
+    "date": "2017-11-12",
+    "turns": [
+      {
+        "author": "customer",
+        "text": "What is the action taken on my complaint regarding poor packaging?"
+      },
+      {
+        "author": "brand",
+        "text": "Once the details are shared, our team would send a reply in 12 hours to your registered email address. Request you to check the correspondence here : ^PR"
+      },
+      {
+        "author": "customer",
+        "text": "In the message centre, I see all the messages but I don't see any message pertaining to the delivery feedback which I had left for that Order"
+      },
+      {
+        "author": "brand",
+        "text": "Apologies for the delay in the response. Kindly fill in your details here: and we'll look into it for you. ^PB"
+      }
+    ]
+  }
+]

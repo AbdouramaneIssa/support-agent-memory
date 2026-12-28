@@ -1,0 +1,84 @@
+[
+  {
+    "session_no": 1,
+    "date": "2017-10-09",
+    "turns": [
+      {
+        "author": "customer",
+        "text": "Hi since ios11 I experience many connection problems with #CarPlay...☹️"
+      },
+      {
+        "author": "brand",
+        "text": "We know how important it is that CarPlay works for you. Try the steps at and let us know what happens."
+      }
+    ]
+  },
+  {
+    "session_no": 2,
+    "date": "2017-10-18",
+    "turns": [
+      {
+        "author": "customer",
+        "text": "#Calendar app is very very slow and buggy with #ios11 on an #ipadair2 will you fix this soon ? Thank you"
+      },
+      {
+        "author": "brand",
+        "text": "That's not the experience we want you to have with your iPad. Is this happening with iOS 11.0.3?"
+      },
+      {
+        "author": "customer",
+        "text": "Yes it is the latest update. Calendar app has become very jerky! Sometime it stays empty until I zoom in or out !! 😠"
+      }
+    ]
+  },
+  {
+    "session_no": 3,
+    "date": "2017-10-22",
+    "turns": [
+      {
+        "author": "customer",
+        "text": "Enormous #lags with #calendar app on #ipadair2 with #ios11.0.3 😡😡😡😡"
+      },
+      {
+        "author": "brand",
+        "text": "We want to get this right for you. Please meet us in DM, and we'll continue there."
+      }
+    ]
+  },
+  {
+    "session_no": 4,
+    "date": "2017-11-07",
+    "turns": [
+      {
+        "author": "customer",
+        "text": "#notifications in #ios11.1 are not displayed correctly"
+      },
+      {
+        "author": "brand",
+        "text": "Hey there, thanks for bringing this to our attention. Does this occur with all notifications or only notifications from this app?"
+      },
+      {
+        "author": "customer",
+        "text": "Also with WhatsApp"
+      },
+      {
+        "author": "brand",
+        "text": "Thanks. Send us a DM to continue."
+      }
+    ]
+  },
+  {
+    "session_no": 5,
+    "date": "2017-11-17",
+    "turns": [
+      {
+        "author": "customer",
+        "text": "iOS calendar app still slow buggy and laggy under iOS 11.2 on iPad air2 !!! Really pissed off now"
+      },
+      {
+        "author": "brand",
+        "text": "Let's take a look at this together. Did it start slowing down when you installed the beta or before that? Let us know in DM and we'll get started."
+      }
+    ]
+  }
+]

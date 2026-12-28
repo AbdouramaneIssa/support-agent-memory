@@ -1,0 +1,60 @@
+[
+  {
+    "session_no": 1,
+    "date": "2017-09-23",
+    "turns": [
+      {
+        "author": "customer",
+        "text": "why your amazon.in FBA policies of weight handling fees are so unethical?xplain"
+      },
+      {
+        "author": "brand",
+        "text": "we'll get back with further assistance. [2/2] ^SK"
+      }
+    ]
+  },
+  {
+    "session_no": 2,
+    "date": "2017-09-25",
+    "turns": [
+      {
+        "author": "customer",
+        "text": "awaiting"
+      },
+      {
+        "author": "brand",
+        "text": "Please respond to the latest correspondence you received from us and we'll get back to you. Appreciate your cooperation. ^MA"
+      },
+      {
+        "author": "customer",
+        "text": "which correspondence? we have not received anything"
+      },
+      {
+        "author": "brand",
+        "text": "Hi, could you let us know if you've sent us your details via link mentioned earlier? ^AK"
+      }
+    ]
+  },
+  {
+    "session_no": 3,
+    "date": "2017-10-13",
+    "turns": [
+      {
+        "author": "customer",
+        "text": "yes"
+      },
+      {
+        "author": "brand",
+        "text": "If you've shared your details, you should have received an email correspondence from our side. Kindly revert to the same.^AU"
+      },
+      {
+        "author": "customer",
+        "text": "received but th issue remain same and open."
+      },
+      {
+        "author": "brand",
+        "text": "Apologies. Our team is working on this. Please give it some time and it'll be sorted. ^SK"
+      }
+    ]
+  }
+]

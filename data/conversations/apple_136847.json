@@ -1,0 +1,52 @@
+[
+  {
+    "session_no": 1,
+    "date": "2017-10-17",
+    "turns": [
+      {
+        "author": "customer",
+        "text": "Hi. I recently acquired an Android, but wanna access my iCloud mail ( .com) through it in addiction to my Mac. How can I do?"
+      },
+      {
+        "author": "brand",
+        "text": "Thanks for reaching out. You can follow these steps to set up iCloud Mail on your Android device:"
+      }
+    ]
+  },
+  {
+    "session_no": 2,
+    "date": "2017-10-21",
+    "turns": [
+      {
+        "author": "customer",
+        "text": "Is there a trick to know where is the landscape appearing right now on my Apple TV?"
+      },
+      {
+        "author": "brand",
+        "text": "We've got your back. Reach out to our Apple TV team for support here:"
+      }
+    ]
+  },
+  {
+    "session_no": 3,
+    "date": "2017-11-29",
+    "turns": [
+      {
+        "author": "customer",
+        "text": "Hey! I don't see anymore the link to create an app-specific passcode... Where is this now?! =("
+      },
+      {
+        "author": "brand",
+        "text": "We can help. Have you tried the steps found here:"
+      },
+      {
+        "author": "customer",
+        "text": "Oh, sorry, I didn't saw the necessity of two-factor authentication. Thanks! =)"
+      },
+      {
+        "author": "brand",
+        "text": "You're welcome. We hope you have a great day."
+      }
+    ]
+  }
+]

@@ -1,0 +1,132 @@
+[
+  {
+    "session_no": 1,
+    "date": "2017-10-04",
+    "turns": [
+      {
+        "author": "customer",
+        "text": "this plane is kinda dirty :/ that’s just one piece of trash out of at least 3-4 in my row. DL0884 MSP>SAN 17D."
+      },
+      {
+        "author": "brand",
+        "text": "Oh no! So sorry for that. Could you provide your confirmation number via DM so I can assist? *TDL"
+      }
+    ]
+  },
+  {
+    "session_no": 2,
+    "date": "2017-10-08",
+    "turns": [
+      {
+        "author": "customer",
+        "text": "what’s up with DL5787 SAN>LAX. No gate agent and no plane. App says ontime and we are supposed to start boarding at 1:02PM."
+      },
+      {
+        "author": "brand",
+        "text": "Hi, Andrew, the flight is still scheduled to leave out on time. We'll have someone there soon and have you on your way. Thanks. *TMB"
+      },
+      {
+        "author": "customer",
+        "text": "Not sure how that’ll work, still no plane. I’ll keep my fingers crossed :) thank you!"
+      },
+      {
+        "author": "brand",
+        "text": "You're welcome, let us know if you need any rebooking assistance. Thanks. *TMB"
+      }
+    ]
+  },
+  {
+    "session_no": 3,
+    "date": "2017-10-10",
+    "turns": [
+      {
+        "author": "customer",
+        "text": "you have a winner at LAX! Yadira L is amazing! She helped me out of a tough spot due to a delay and got me re-booked. She's #Awesome"
+      },
+      {
+        "author": "brand",
+        "text": "Way to go, Yadira! We'll be sure she is recognized for a job well done. Thanks for flying with us, Andrew! *AJZ"
+      }
+    ]
+  },
+  {
+    "session_no": 4,
+    "date": "2017-10-24",
+    "turns": [
+      {
+        "author": "customer",
+        "text": "Just a little bit further!!! #medallonstatus #platinum @ Budapest, Hungary"
+      },
+      {
+        "author": "brand",
+        "text": "Hello, Andrew! Good for you! Keep flying! You can do it! *TCC"
+      }
+    ]
+  },
+  {
+    "session_no": 5,
+    "date": "2017-10-27",
+    "turns": [
+      {
+        "author": "customer",
+        "text": "Boarding flight 135 to DTW. Almost home. @ Amsterdam Airport Schiphol"
+      },
+      {
+        "author": "brand",
+        "text": "Good morning Andrew, thanks so much for sharing. ❤ *HSD"
+      },
+      {
+        "author": "customer",
+        "text": "I am gonna miss my flight because of the lines in customs. There has got to be a better way to deal with this."
+      },
+      {
+        "author": "brand",
+        "text": "I hope you make it Andrew! If you don't pls DM your confirmation and I'd be happy to help you with rebooking. *TJE"
+      },
+      {
+        "author": "customer",
+        "text": "Made my flight, but not without a good amount of running and several false starts at TSAPreCheck due to a bad print on a boarding pass. :("
+      },
+      {
+        "author": "brand",
+        "text": "Well, I'm glad you made it. Now you can sit back, relax, and enjoy the pot pie. 😊 *TJE"
+      }
+    ]
+  },
+  {
+    "session_no": 6,
+    "date": "2017-11-08",
+    "turns": [
+      {
+        "author": "customer",
+        "text": "Feels good to hear the argent say “we appreciate your platinum status...”"
+      },
+      {
+        "author": "brand",
+        "text": "We certainly thank you for the feedback as well as your loyalty to us. *HRO"
+      }
+    ]
+  },
+  {
+    "session_no": 7,
+    "date": "2017-11-13",
+    "turns": [
+      {
+        "author": "customer",
+        "text": "and , why on a Monday morning after a 3day wknd is the TSA line this long? If I miss my flight, who can manager call about poor planning!!!!"
+      },
+      {
+        "author": "brand",
+        "text": "Hi Andrew, I'm very sorry to see the TSA Security check line is so long. No one likes to start their day like that. Unfortunately, we do not have a way to expedite their lines. Pls, reach out to us if you have a problem making your flight and need rebooking. *TJW"
+      },
+      {
+        "author": "customer",
+        "text": "I would suggest you partner better with TSA. This is ridiculous and effects all of your passengers flying out of B. While it’s TSAs job I’m your customer and I expect you to manange it better."
+      },
+      {
+        "author": "brand",
+        "text": "Thank you for your suggestion. I will forward this along to our leadership team. *TBW"
+      }
+    ]
+  }
+]

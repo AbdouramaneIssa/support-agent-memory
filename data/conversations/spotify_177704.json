@@ -1,0 +1,78 @@
+[
+  {
+    "session_no": 1,
+    "date": "2017-10-05",
+    "turns": [
+      {
+        "author": "customer",
+        "text": "I keep getting the following error on my #hpelitex3 #windowsmobile10 device. Any ideas? I just moved over from #groovemusic"
+      },
+      {
+        "author": "brand",
+        "text": "Hey Maourice! Just to check, was the migration successful? What Spotify version are you using? We'll see what we can suggest /JE"
+      },
+      {
+        "author": "customer",
+        "text": "Yep! app version number is 5.2.4.0 and Windows Mobile 10.0.15252.0 running on a #hpelitex3"
+      },
+      {
+        "author": "brand",
+        "text": "Thanks for the info. Can you try reinstalling the app and see if it makes a difference? Keep us posted /LM"
+      },
+      {
+        "author": "customer",
+        "text": "Tried that, didn't seem to help. The problem seems to happen when resuming the App after being away from it and another App has used sound."
+      },
+      {
+        "author": "brand",
+        "text": "Hmm, can you try using a different Windows 10 phone and see if the issue persists? Keep us posted /LM"
+      }
+    ]
+  },
+  {
+    "session_no": 2,
+    "date": "2017-10-10",
+    "turns": [
+      {
+        "author": "customer",
+        "text": "I tried it on my #lumia650 and it still does the same thing randomly."
+      },
+      {
+        "author": "brand",
+        "text": "Will it be possible if you can log in to a non-Windows 10 device? Give us a shout if you get the same error /SJ"
+      }
+    ]
+  },
+  {
+    "session_no": 3,
+    "date": "2017-10-17",
+    "turns": [
+      {
+        "author": "customer",
+        "text": "Tried, does not happen on your desktop app, android or iOS."
+      },
+      {
+        "author": "brand",
+        "text": "Got it. Could you send us a DM with your account's email address or username? We'll take a closer look /AY"
+      }
+    ]
+  },
+  {
+    "session_no": 4,
+    "date": "2017-10-20",
+    "turns": [
+      {
+        "author": "customer",
+        "text": "1/2 Thanks for the help. I hope patches the windows 10 mobile app to resolve these bugs."
+      },
+      {
+        "author": "customer",
+        "text": "2/2 I realize the application is in maintenance mode which means no new features, but it should mean bug fixes for paying customers."
+      },
+      {
+        "author": "brand",
+        "text": "Thanks for the feedback – we appreciate it! We’ll get this passed onto the right team. Let us know if there’s anything else /CO"
+      }
+    ]
+  }
+]

@@ -1,0 +1,84 @@
+[
+  {
+    "session_no": 1,
+    "date": "2017-10-25",
+    "turns": [
+      {
+        "author": "customer",
+        "text": "> , when will you fix iCloud Tabs problem with other devices?! Not seeing my iPhone (iOS11) on my Mac Pro 10.11 or iPad iOS10."
+      },
+      {
+        "author": "brand",
+        "text": "Hi there. We're here for you. Please take a look at this article and let us know if it helps:"
+      },
+      {
+        "author": "customer",
+        "text": "Hi! Nope. Everything was working properly prior to my iPhone iOS11 update. Now, it stopped. All is configured right, no workaround works."
+      },
+      {
+        "author": "customer",
+        "text": "It seems to be a common problem with iOS11 and other devices with OSs “older” than the latest. Forums are packed with people having it."
+      },
+      {
+        "author": "brand",
+        "text": "Got it. Let’s continue to look into this in DM:"
+      }
+    ]
+  },
+  {
+    "session_no": 2,
+    "date": "2017-11-03",
+    "turns": [
+      {
+        "author": "customer",
+        "text": "Hey, , I still have 1.55 GB free, and I keep getting this super annoying notification every day! What can I do to stop it?"
+      },
+      {
+        "author": "brand",
+        "text": "It would be best to clear some space on the device to stop the storage alert. DM if you would like help with making room."
+      },
+      {
+        "author": "customer",
+        "text": "That’s the point: I don’t want and need to. 1.5 Gb free is more than enough for me. Isn’t there any other way of stopping this alert?!?!?"
+      },
+      {
+        "author": "customer",
+        "text": "This is like spamming your service around, without the opt out option! My iCloud is almost full, and I don’t wanna buy extra space."
+      },
+      {
+        "author": "brand",
+        "text": "You wouldn't need to buy more storage. Clear space on iPhone for app updates or other content you may add such as notes or memos."
+      },
+      {
+        "author": "customer",
+        "text": "I wouldn’t need to buy more space? How? My iCloud is almost full with iPhone/iPad backups, and iCloud Photo Library uses iCloud space."
+      },
+      {
+        "author": "brand",
+        "text": "Let us look into this together. Join us in DM so we can better assist you:"
+      }
+    ]
+  },
+  {
+    "session_no": 3,
+    "date": "2017-11-11",
+    "turns": [
+      {
+        "author": "customer",
+        "text": "Hey, , my Touch ID stopped working after 11.1 on 6s. I have already re-scanned my fingertips, it adds them, but it never works for normal use (unlocking, inside apps, etc...). What’s happened? Too many bugs!"
+      },
+      {
+        "author": "brand",
+        "text": "We'd be happy to assist. If you're still using that older software version on your device, we'd first recommend getting it up to date in Settings > General > Software Update. Just let us know if the issue continues after updating it."
+      },
+      {
+        "author": "customer",
+        "text": "Yes, the same. After installing 11.1.1, still the same."
+      },
+      {
+        "author": "brand",
+        "text": "OK, we'll be happy to further investigate that issue. Send us a DM to get started."
+      }
+    ]
+  }
+]

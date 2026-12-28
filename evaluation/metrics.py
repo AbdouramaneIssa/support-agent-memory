@@ -29,16 +29,23 @@ def mean_ci(values, z=1.96):
 
 
 def summarise(rows):
-    """rows: list of scored evaluation records. Returns a report dict."""
+    """rows: list of scored evaluation records. Returns a report dict keyed by system:model."""
     out = {}
     by_system = {}
     for r in rows:
-        by_system.setdefault(r["system"], []).append(r)
-    for system, items in sorted(by_system.items()):
+        key = f"{r['system']}:{r.get('model', '')}"
+        by_system.setdefault(key, []).append(r)
+    for key, items in sorted(by_system.items()):
         correct = sum(1 for r in items if r["correct"])
         lo, hi = wilson(correct, len(items))
         t_mean, t_lo, t_hi = mean_ci([r["tokens"] for r in items])
         s_mean, s_lo, s_hi = mean_ci([r["seconds"] for r in items])
+        ingest = [r["ingest_tokens"] for r in items if "ingest_tokens" in r]
+        ingest_seconds = [r["ingest_seconds"] for r in items
+                          if "ingest_seconds" in r]
+        i_mean, i_lo, i_hi = mean_ci(ingest)
+        is_mean, is_lo, is_hi = mean_ci(ingest_seconds)
+        handoffs = sum(1 for r in items if r.get("handoff"))
         errors = Counter(r["error"] for r in items if r["error"])
         by_cat = {}
         for cat in sorted({r["category"] for r in items}):
@@ -47,11 +54,14 @@ def summarise(rows):
             clo, chi = wilson(c, len(sub))
             by_cat[cat] = {"n": len(sub), "correct": c, "accuracy": c / len(sub),
                            "ci95": [clo, chi]}
-        out[system] = {
+        out[key] = {
             "n": len(items), "correct": correct,
             "accuracy": correct / len(items), "ci95": [lo, hi],
+            "handoffs": {"n": handoffs, "rate": handoffs / len(items)},
             "tokens": {"mean": t_mean, "ci95": [t_lo, t_hi]},
             "seconds": {"mean": s_mean, "ci95": [s_lo, s_hi]},
+            "ingest_tokens": {"mean": i_mean, "ci95": [i_lo, i_hi]},
+            "ingest_seconds": {"mean": is_mean, "ci95": [is_lo, is_hi]},
             "errors": {k: {"count": v, "label": ERROR_LABELS.get(k, k)}
                        for k, v in errors.most_common()},
             "by_category": by_cat,

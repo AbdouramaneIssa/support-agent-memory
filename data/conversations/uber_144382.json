@@ -1,0 +1,110 @@
+[
+  {
+    "session_no": 1,
+    "date": "2017-11-22",
+    "turns": [
+      {
+        "author": "customer",
+        "text": "recently i share my referring code with two of my friends and they use it by taking a ride instantly. Even one of their ride was with me. But I didn’t get any promo for referring them. I suppose to have 4 promos for that. Can u plz tell why I didn’t get it?"
+      },
+      {
+        "author": "brand",
+        "text": "We can definitely take a closer look! Contact us here; so we can help."
+      },
+      {
+        "author": "customer",
+        "text": "It’s asking for my friend email id that I don’t know what can i do know???"
+      },
+      {
+        "author": "brand",
+        "text": "We see your outreach and a member of our team will be following up via email as soon as possible. We appreciate your patience."
+      }
+    ]
+  },
+  {
+    "session_no": 2,
+    "date": "2017-11-24",
+    "turns": [
+      {
+        "author": "customer",
+        "text": "I still didn’t get any mail regarding this issue...."
+      },
+      {
+        "author": "brand",
+        "text": "Hi there! It appears that our team has followed up with you via email regarding this matter. If you have further questions or concerns, please reply to the email thread. We apologize for any inconvenience this may be causing you and appreciate your continued patience."
+      },
+      {
+        "author": "customer",
+        "text": "Sorry I didn’t get any mail...however they reply me with this...but can you please explain me about the second screenshot???"
+      },
+      {
+        "author": "brand",
+        "text": "We'd be happy to help! Once your friends who you invited start taking trips that promo will be applied to your account. You should receive a message once the promo has been applied and you'd be able to view it through the payment section of"
+      },
+      {
+        "author": "customer",
+        "text": "One of my friend took a trip with that code already and i was with her. Why don’t you check her account and see who gave her promo code. Please check my first tweet regarding this issue."
+      },
+      {
+        "author": "customer",
+        "text": "And btw if that is so than why you reply me with this message"
+      },
+      {
+        "author": "brand",
+        "text": "Hi, Siam. Please follow up with us via in app messaging and we can continue to review this promotion matter with you further."
+      },
+      {
+        "author": "customer",
+        "text": "Done again please check now"
+      },
+      {
+        "author": "brand",
+        "text": "Hello there! We're currently reviewing your email and will be in touch shortly. We appreciate your patience!"
+      },
+      {
+        "author": "customer",
+        "text": "Seriously man now your saying 25 tk....i m really confused about your referring service..."
+      },
+      {
+        "author": "brand",
+        "text": "We definitely understand the frustration here, Siam. We will continue to work through this via in-app moving forward. Please respond to the thread with any clarifying questions you may have. Have an amazing rest of your day!"
+      }
+    ]
+  },
+  {
+    "session_no": 3,
+    "date": "2017-11-27",
+    "turns": [
+      {
+        "author": "customer",
+        "text": "Bro I still didn’t get my promo for referring....."
+      },
+      {
+        "author": "brand",
+        "text": "It seems a member of our team has reached out to you. Please check your email and follow up with them there."
+      },
+      {
+        "author": "customer",
+        "text": "Yes and i have posted what they told me and that makes me confused... in same query they reply me with two different amounts of money.....just tell me how your referring systems work in Bangladesh.."
+      },
+      {
+        "author": "brand",
+        "text": "Sorry to hear about the troubles, Siam. We have escalated your inquiry to the appropriate team who will be following up as soon as possible."
+      }
+    ]
+  },
+  {
+    "session_no": 4,
+    "date": "2017-11-28",
+    "turns": [
+      {
+        "author": "brand",
+        "text": "Thank you for reaching back out. We just followed up via your in-app support inquiry. Please check your messages in the \"Help\" section of your app for further assistance."
+      },
+      {
+        "author": "customer",
+        "text": "Thank you for your reply...the issue is solved....:)"
+      }
+    ]
+  }
+]

@@ -4,6 +4,10 @@
     "date": "2017-11-06",
     "turns": [
       {
+        "author": "customer",
+        "text": "MAGDADALAWANG ORAS NA PO"
+      },
+      {
         "author": "brand",
         "text": "Hey! We’ll have it available to you as soon as it’s available to us. More info here: Anything else, let us know /NY"
       },
@@ -22,6 +26,10 @@
     "date": "2017-11-13",
     "turns": [
       {
+        "author": "customer",
+        "text": "1-1=0 Nothing Without You please 🙏"
+      },
+      {
         "author": "brand",
         "text": "Hey! We'd love to have it on Spotify too. Rest assured, we'll make it available to you as soon as licensing allows /AY"
       },
@@ -39,6 +47,10 @@
     "session_no": 3,
     "date": "2017-11-19",
     "turns": [
+      {
+        "author": "customer",
+        "text": "CORRECT ARTIST LINK:"
+      },
       {
         "author": "brand",
         "text": "Hi there! We'll get this reported. Great detective work! /JF"

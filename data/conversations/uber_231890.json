@@ -1,0 +1,126 @@
+[
+  {
+    "session_no": 1,
+    "date": "2017-11-06",
+    "turns": [
+      {
+        "author": "customer",
+        "text": "Now I’m on hold with them for 15+ minutes"
+      },
+      {
+        "author": "brand",
+        "text": "Thank you for reaching out! In order to further assist you, we'll need you to send us a note at"
+      },
+      {
+        "author": "customer",
+        "text": "I did. No help! I also tried calling and the rep said that her supervisor would call me back in 15 minutes. It has now been almost an hour!!"
+      },
+      {
+        "author": "brand",
+        "text": "We're here to help! We just sent you a DM."
+      },
+      {
+        "author": "customer",
+        "text": "I spoke with someone again. This time for over 15 min. Another complete disappointment. My wife is home sick and hungry because of this!!!!"
+      },
+      {
+        "author": "brand",
+        "text": "Hi there! It seems a member of our team has reached out to you. Please check your email and follow up with them there."
+      },
+      {
+        "author": "customer",
+        "text": "This was a lie. No email was sent. And the person I spoke with did not call back as promised!!! Complete bs, garbage service!!"
+      },
+      {
+        "author": "brand",
+        "text": "Here to help, Mike. We can confirm that a member of our team has followed up via in-app support. Please follow up through that thread."
+      }
+    ]
+  },
+  {
+    "session_no": 2,
+    "date": "2017-11-08",
+    "turns": [
+      {
+        "author": "customer",
+        "text": "This is ANOTHER lie. I have now been told that I will be contacted for follow up four separate times from but they have NOT."
+      },
+      {
+        "author": "customer",
+        "text": "You have my number, email, Twitter. No follow through yet and it has been two days. Just broken promises."
+      },
+      {
+        "author": "brand",
+        "text": "Go ahead and check your app! We've reached out to you via in-app support which you can respond to directly for further details."
+      },
+      {
+        "author": "customer",
+        "text": "Nothing in the app! Screenshots for proof. This is the worst."
+      },
+      {
+        "author": "customer",
+        "text": "And here’s the last DM sent. Another broken promise with no follow up."
+      },
+      {
+        "author": "brand",
+        "text": "We've followed up via email."
+      },
+      {
+        "author": "customer",
+        "text": "No you did not. That is another lie. None of my inboxes have anything from Uber. I checked not only the one associated with my account but my others as well. WHY DO YOU KEEP LYING?!?! Just own up to your errors and please make it right!"
+      },
+      {
+        "author": "brand",
+        "text": "Hey, Mike. It appears you originally reached out through in app support. You should be able to see our responses there."
+      },
+      {
+        "author": "customer",
+        "text": "I don’t know what the F you are talking about. Nothing in the app. It’s like everything I’m being told is a lie here."
+      },
+      {
+        "author": "brand",
+        "text": "Hi, Mike! Our team has reached back out to you via in-app which you can respond to directly from your app or email linked to your account."
+      },
+      {
+        "author": "customer",
+        "text": "I just checked both again and have no messages at all. What is wrong with your system that makes you so clueless as to what is actually happening? #uberlie #uberscam #uberfail"
+      },
+      {
+        "author": "brand",
+        "text": "Mike - we understand your concern and have replied to your inquiry. You can see this by checking your email inbox, or Help tab of the app."
+      },
+      {
+        "author": "customer",
+        "text": "You keep saying the same thing and it’s not true. I’m tired of going in circles over this. You need to make this right. You left my sick wife hungry at home all day, waiting for a confirmed delivery that never came. #UberEATS #uberfail #uberscam"
+      }
+    ]
+  },
+  {
+    "session_no": 3,
+    "date": "2017-11-22",
+    "turns": [
+      {
+        "author": "customer",
+        "text": ". This is my wife. She was home sick and went hungry ALL DAY because you failed to fulfill your promise to deliver on my order. I tried to contact support via email, Twitter, phone, in-app. And got nothing but broken promises. #uberscam #uberfail"
+      },
+      {
+        "author": "brand",
+        "text": "We're sorry to hear this was your experience. Contact us via and we'll be in touch."
+      }
+    ]
+  },
+  {
+    "session_no": 4,
+    "date": "2017-12-01",
+    "turns": [
+      {
+        "author": "customer",
+        "text": "I did and got nothing. Total disappointment."
+      },
+      {
+        "author": "brand",
+        "text": "We're here to help. Please DM us the email address used to contact support and we'll take a look."
+      }
+    ]
+  }
+]

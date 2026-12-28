@@ -1,0 +1,96 @@
+[
+  {
+    "session_no": 1,
+    "date": "2017-10-13",
+    "turns": [
+      {
+        "author": "customer",
+        "text": "Hey any cbace you can speed up delivery of Number: 405-2934461-1903547"
+      },
+      {
+        "author": "brand",
+        "text": "Also, please don't provide your order details, we consider it personal information. Our Twitter page is public. [2/2] ^SK"
+      },
+      {
+        "author": "brand",
+        "text": "Request you to connect with our support team here: and we'll be glad to help.[1/2] ^SK"
+      }
+    ]
+  },
+  {
+    "session_no": 2,
+    "date": "2017-11-17",
+    "turns": [
+      {
+        "author": "customer",
+        "text": "ETA is 18th for my order on and seller still didn't ship the order though he provided fake AWB number for the order. Nice way to fool customers."
+      },
+      {
+        "author": "brand",
+        "text": "I'm sorry about that. Have you reported this to our support team here: for assistance? ^GD"
+      },
+      {
+        "author": "customer",
+        "text": "No, because they will ask me to wait for another 48 hours for resolution and by then seller will ship the order."
+      },
+      {
+        "author": "brand",
+        "text": "Request you to please reach out to our support team so that we can assist you.^GD"
+      },
+      {
+        "author": "customer",
+        "text": "No, leave it. Your sellers are pathetic"
+      },
+      {
+        "author": "brand",
+        "text": "I understand your concern, I've noted your comments and will be sure to forward your feedback internally. However, Kindly get in touch with our support team here: so that we can assist you accordingly. ^MN"
+      }
+    ]
+  },
+  {
+    "session_no": 3,
+    "date": "2017-11-20",
+    "turns": [
+      {
+        "author": "customer",
+        "text": "Okay this is not expected from you guys!"
+      },
+      {
+        "author": "brand",
+        "text": "I apologize for the delay, Chirag. May I know If you've reported this to our support team here: ^NK"
+      },
+      {
+        "author": "customer",
+        "text": "No, I didn't because the item is in transit and most probably will be delivered to me tomorrow. in case I report you guys there is nothing that you can do. You always keep asking to wait for 24/48/72 hours nothing else."
+      },
+      {
+        "author": "brand",
+        "text": "I appreciate your patience, Chirag. I'd still insist you check the latest tracking with our support team. ^JC"
+      },
+      {
+        "author": "customer",
+        "text": "I have awb number so i can track myself, Thanks anyway"
+      },
+      {
+        "author": "brand",
+        "text": "I'd like to help you with the query regarding the delivery of the order. Please fill in your details using the link: and I'll get in touch with you soon. ^AK"
+      },
+      {
+        "author": "customer",
+        "text": "No. You can ignore me anyway"
+      },
+      {
+        "author": "brand",
+        "text": "I get you being upset. We would really like to help you. Please share your details via link provided earlier so that we can have a look into your concern. Appreciate your understanding. ^HS"
+      },
+      {
+        "author": "customer",
+        "text": "NO NO NOO! my order is in my city and i am 100% sure it will be delivered tomorrow."
+      },
+      {
+        "author": "brand",
+        "text": "In case, you want us to assist you on this issue, we've already provided the secured link earlier and you can share the details using the link. ^RI"
+      }
+    ]
+  }
+]

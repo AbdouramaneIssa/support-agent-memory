@@ -1,0 +1,44 @@
+[
+  {
+    "session_no": 1,
+    "date": "2017-11-11",
+    "turns": [
+      {
+        "author": "customer",
+        "text": "bring back the OG one 😤"
+      },
+      {
+        "author": "brand",
+        "text": "Hey! Can you tell us what you're looking for exactly? We'll see how we can help /CO"
+      }
+    ]
+  },
+  {
+    "session_no": 2,
+    "date": "2017-11-12",
+    "turns": [
+      {
+        "author": "customer",
+        "text": "the original ‘these girls’ by was taken off of spotify and replaced with this one and i want the original one back"
+      },
+      {
+        "author": "brand",
+        "text": "Hey! Can you send us the Song Link? Just tap the three dots > Share > Copy Link /DF"
+      }
+    ]
+  },
+  {
+    "session_no": 3,
+    "date": "2017-11-23",
+    "turns": [
+      {
+        "author": "customer",
+        "text": "put the new wdw ep on spotify come on"
+      },
+      {
+        "author": "brand",
+        "text": "Hey there! Can you DM us your account's email address? We'll take a look /RB"
+      }
+    ]
+  }
+]

@@ -1,8 +1,12 @@
 [
   {
     "session_no": 1,
-    "date": "2017-10-16",
+    "date": "2017-10-15",
     "turns": [
+      {
+        "author": "customer",
+        "text": "Of my last 8 legs on flights, 7 have been delayed a total of 12 hours. Just unacceptable. Never again with this airline."
+      },
       {
         "author": "brand",
         "text": "Sorry to hear this, Andrew. I'd be curious to know why the delays. Weather? Air Traffic? Maintenance? Various factors come to mind. *TSE"
@@ -26,8 +30,16 @@
     "date": "2017-10-17",
     "turns": [
       {
+        "author": "customer",
+        "text": ". Have a scheduled Award trip to SFO/Napa this weekend. Obviously those places are an inferno. Can my miles be refunded?"
+      },
+      {
         "author": "brand",
         "text": "Hello there, Andrew. I'll be happy to look into this for you. Can you please share your confirmation number via DM? *HMB"
+      },
+      {
+        "author": "customer",
+        "text": "Bay Area in state of emergency and feels it prudent to charge $300 to reschedule trip there. Awful, awful airline."
       },
       {
         "author": "brand",

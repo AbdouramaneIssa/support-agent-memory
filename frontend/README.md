@@ -25,8 +25,9 @@ Vite proxies `/api` to `http://127.0.0.1:8000`. To point at another API, set
 2. Send a follow-up; the Memory panel shows current facts, replaced facts and
    claimed vs confirmed status, and the Agent trace shows router, tool calls,
    Checker verdict, tokens and seconds.
-3. Click **Forget me**: the banner shows stored records falling to 0, the
-   customer disappears from `/customers`, and **Ask trap question** sends a
-   live question to prove nothing is remembered.
+3. Click **Forget me** and confirm in the banner: the chat and agent trace are
+   cleared, the banner shows stored records falling to 0, the customer
+   disappears from `/customers`, and **Ask trap question** sends a live
+   question to prove nothing is remembered.
 
 `npm test` runs the formatting helper tests with Node's built-in test runner.

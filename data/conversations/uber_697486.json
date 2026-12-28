@@ -1,0 +1,48 @@
+[
+  {
+    "session_no": 1,
+    "date": "2017-11-14",
+    "turns": [
+      {
+        "author": "customer",
+        "text": "Hey ... One of your drivers in a new silver Mercedes followed my friend in Hollywood last night. Possible plate number: 7ZHJ231. Please follow up."
+      },
+      {
+        "author": "brand",
+        "text": "We appreciate you bringing this to our attention, Michelle! Please have your friend reach out to us directly here: so we can follow up with her immediately. If you have any additional questions or concerns, feel free to let us know."
+      },
+      {
+        "author": "customer",
+        "text": "Thank you very much, she'll be in touch shortly."
+      }
+    ]
+  },
+  {
+    "session_no": 2,
+    "date": "2017-11-17",
+    "turns": [
+      {
+        "author": "customer",
+        "text": "Hi again. My friend is having difficulty filling a complaint online. Is there a number she can call directly?"
+      },
+      {
+        "author": "brand",
+        "text": "Due to our privacy policy we're not able to address these concerns over social. Please have the account holder (or the person you're writing in for) contact us at so we can assist them further. Please let us know if you have any other questions."
+      }
+    ]
+  },
+  {
+    "session_no": 3,
+    "date": "2017-11-29",
+    "turns": [
+      {
+        "author": "customer",
+        "text": "Hi again, . Re: this incident - my friend contacted Uber Support, they ignored her complaint, she followed up and they said they never received it, and that they don't respond after 7 days. She has sent you another email."
+      },
+      {
+        "author": "brand",
+        "text": "Thank you for sending in this feedback, Michelle! As previously mentioned, we'll be following up with the account holder directly via in-app due to our privacy policy"
+      }
+    ]
+  }
+]

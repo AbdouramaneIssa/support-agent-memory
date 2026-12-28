@@ -1,0 +1,84 @@
+[
+  {
+    "session_no": 1,
+    "date": "2017-11-04",
+    "turns": [
+      {
+        "author": "customer",
+        "text": "Super Prime lohnt ja total wenn man sofort lieferbare Dinge Donnerstag früh bestellt und sie bis Geburtstag heute nicht da sind"
+      },
+      {
+        "author": "brand",
+        "text": "Das ist ärgerlich :( Welches Lieferdatum wurde dir denn in der Bestell und Versandbestätigung zugesagt? Gruß ^MI"
+      },
+      {
+        "author": "customer",
+        "text": "Heute. Sonst hätte ich es Donnerstag mit Same Day gleich zu mir kommen lassen"
+      },
+      {
+        "author": "customer",
+        "text": "Aber DHL ist hier heute, schon durch"
+      },
+      {
+        "author": "brand",
+        "text": "Danke für die Rückmeldung! Gerne können die Kollegen genauer prüfen, was mit der Sendung los ist: ^SI"
+      }
+    ]
+  },
+  {
+    "session_no": 2,
+    "date": "2017-11-25",
+    "turns": [
+      {
+        "author": "customer",
+        "text": "Die Verpackung findet ihr angemessen? für 2 Gürtel?!"
+      },
+      {
+        "author": "brand",
+        "text": "Nee wirklich nicht! Das sollte nicht passieren! Bist du so gut und gibst uns dein Feedback zur Verpackung hier: Danke und Gruß ^AK"
+      }
+    ]
+  },
+  {
+    "session_no": 3,
+    "date": "2017-12-01",
+    "turns": [
+      {
+        "author": "customer",
+        "text": "Und wenn ich bei \"falls nicht anwesend dann an Ort xy abgeben\" auswähle heißt das es soll tatsächlich ohne Klingelversuch einfach abgestellt werden? Ist irgendwie doof so wenn ich da bin."
+      },
+      {
+        "author": "brand",
+        "text": "Die Lieferpräferenzen sollen nur berücksichtigt werden, wenn du nicht anzutreffen bist. Mehr Informationen dazu findest du auch hier: ^BB"
+      },
+      {
+        "author": "customer",
+        "text": "hm scheint der DHL Bote nun schon zum 2. Mal nicht so zu sehen. Und ich war beide Mal extra da"
+      },
+      {
+        "author": "brand",
+        "text": "So soll das natürlich nicht laufen. Hast du dich deswegen schon beschwert? Manchmal hilft ein kurzes Gespräch mit dem lieben Postboten. 😉 ^BB"
+      },
+      {
+        "author": "customer",
+        "text": "Der Postbote ist sogar lieb (zumindest der der da war bevor ich den Eintrag machte), aber um mit ihm zu sprechen müsste ich ja erst mal mitkriegen dass er da ist ;) (keine Sicht auf Straße)"
+      },
+      {
+        "author": "brand",
+        "text": "Alternativ kannst du auch direkt bei DHL einen Ablagevertrag machen. Liebe Grüße ^TA"
+      },
+      {
+        "author": "customer",
+        "text": "oh nein das lieber nicht. Dazu ist der Flur dann auch nicht der tollste Ort. Aber besser als wenn das Paket zur mit Rollstuhl nicht erreichbaren Postfiliale geht da niemand es holen kann. Da die DHL Zeit hier entweder 10-11 (meist nicht da) oder 16-17 uhr ist (da)"
+      },
+      {
+        "author": "customer",
+        "text": "dachte ich das wäre eine gute Lösung um es zu kriegen wenn er spät ist und ich da bin und falls er früh da ist halt hoffen das es nicht wegkommt."
+      },
+      {
+        "author": "brand",
+        "text": "Alternativ kannst du die Präferenz auch kurzzeitig entfernen und dann erneut hinterlegen, sobald du mit dem Fahrer gesprochen hast. ^BB"
+      }
+    ]
+  }
+]

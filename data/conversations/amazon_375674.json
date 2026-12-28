@@ -1,0 +1,100 @@
+[
+  {
+    "session_no": 1,
+    "date": "2017-10-23",
+    "turns": [
+      {
+        "author": "customer",
+        "text": "Order id 407-1361514-9950739 Why I pay more for your mistake. First fake reason for cancellation. And now one more"
+      },
+      {
+        "author": "brand",
+        "text": "Sorry to know that your order is canceled. Please connect with us here: we'll look into it. ^NR 1/2"
+      },
+      {
+        "author": "brand",
+        "text": "Please don't provide your order details, we consider it personal info. Our Twitter page is visible to public. ^NR 2/2"
+      },
+      {
+        "author": "customer",
+        "text": "I want same product with same price. If it got damaged before reaching to me why I pay more for that. First u say I cancelled and now damage"
+      },
+      {
+        "author": "customer",
+        "text": "16/10 was delivery date. Many fake reasons given for not delivering product and now this stupid reason."
+      },
+      {
+        "author": "brand",
+        "text": "I get your concern and I'm sorry about this. However, we can't reinstate a canceled order. [1/2] ^HA"
+      },
+      {
+        "author": "brand",
+        "text": "I have shared your feedback with the concerned team for review. [2/2] ^HA"
+      },
+      {
+        "author": "customer",
+        "text": "When I had ordered it was in offer, which is not now. So why I pay more for your mistake."
+      },
+      {
+        "author": "brand",
+        "text": "I understand your concern. We'll consider this as feedback and will work on it for improvements. ^SM"
+      }
+    ]
+  },
+  {
+    "session_no": 2,
+    "date": "2017-10-26",
+    "turns": [
+      {
+        "author": "customer",
+        "text": "Again same with order id 07-9320621-6513117. What are you doing or concern with..."
+      },
+      {
+        "author": "brand",
+        "text": "Sorry to know about the delivery issue. I'd like to have a closer look at the issue. Please share your details (1/2) ^KA"
+      },
+      {
+        "author": "brand",
+        "text": "here: and I'll reach out. (2/2) ^KA"
+      },
+      {
+        "author": "brand",
+        "text": "Please don't provide your order details, we consider it to be personal information. Our page is visible to the public. ^KA"
+      }
+    ]
+  },
+  {
+    "session_no": 3,
+    "date": "2017-10-28",
+    "turns": [
+      {
+        "author": "customer",
+        "text": "products are still not reached. And again cancelled. How many times it get damaged or technical mistaked"
+      },
+      {
+        "author": "brand",
+        "text": "I'm sorry to know the package has again been returned. Please provide your details through the link 1/2 ^SH"
+      },
+      {
+        "author": "brand",
+        "text": "provided above and we'll get back to you on this. 2/2 ^SH"
+      },
+      {
+        "author": "customer",
+        "text": "How many times I talk to customer service or tweet ..."
+      },
+      {
+        "author": "brand",
+        "text": "We haven't received your details yet, can you please share your details here: (1/2) ^SI"
+      },
+      {
+        "author": "brand",
+        "text": "We'll get back to you soon. (2/2) ^SI"
+      },
+      {
+        "author": "customer",
+        "text": "Sorry, but thanks a lot for your best service. But there are many apps who delivers here and don't have such issues....🙏🙏🙏🙏"
+      }
+    ]
+  }
+]

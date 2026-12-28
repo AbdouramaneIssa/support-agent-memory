@@ -1,0 +1,64 @@
+[
+  {
+    "session_no": 1,
+    "date": "2017-10-06",
+    "turns": [
+      {
+        "author": "customer",
+        "text": "can you list the skills for echo available in India. I would like to buy one, but will like to know its true worth."
+      },
+      {
+        "author": "brand",
+        "text": "We understand your concern. Please refer here: for more info. ^SV"
+      }
+    ]
+  },
+  {
+    "session_no": 2,
+    "date": "2017-10-09",
+    "turns": [
+      {
+        "author": "customer",
+        "text": "Where’s the continue watching section in the iOS #prime video app? And #Firetv stick? Tired of forgetting what I was watching"
+      },
+      {
+        "author": "brand",
+        "text": "The content you were watching previously is automatically displayed on the home page of the app as soon as you open it. (1/2)^AP"
+      },
+      {
+        "author": "brand",
+        "text": "Kindly check. Do keep us posted. (2/2)^AP"
+      },
+      {
+        "author": "customer",
+        "text": "It's not happening on iOS app. 1. Play movie. 2. Scrub to the middle, watch a min. 3. Completely close app and reopen. 4. Its not in home."
+      },
+      {
+        "author": "brand",
+        "text": "Could you please uninstall and reinstall the app? Please do keep us posted. ^HN"
+      },
+      {
+        "author": "customer",
+        "text": "Did it, still just get the partly watched movie to recommended movies list. Does not give me any section for continue watching or similar"
+      },
+      {
+        "author": "brand",
+        "text": "Currently, don't have a particular section. However, you can find the movies or series in watch next section. ^SH"
+      }
+    ]
+  },
+  {
+    "session_no": 3,
+    "date": "2017-11-04",
+    "turns": [
+      {
+        "author": "customer",
+        "text": "how do I play my playlist on Saavn from my echo"
+      },
+      {
+        "author": "brand",
+        "text": "We'll be happy to assist you, kindly connect with us here: ^SG"
+      }
+    ]
+  }
+]

@@ -1,0 +1,68 @@
+[
+  {
+    "session_no": 1,
+    "date": "2017-10-23",
+    "turns": [
+      {
+        "author": "customer",
+        "text": "unable to download app updates via WiFi without enabling VPN. Tried restart and other troubleshooting steps to no avail. :("
+      },
+      {
+        "author": "brand",
+        "text": "Thanks for reaching out to us. We'd like to help you and look into this further. Please DM us to continue working on this."
+      },
+      {
+        "author": "customer",
+        "text": "DM sent."
+      }
+    ]
+  },
+  {
+    "session_no": 2,
+    "date": "2017-10-27",
+    "turns": [
+      {
+        "author": "customer",
+        "text": "is there any way to upgrade from SD to HD movies/TV shows?"
+      },
+      {
+        "author": "brand",
+        "text": "We're here to help. Check out this link:"
+      },
+      {
+        "author": "customer",
+        "text": "Doesn’t help. Since ‘upgrading’ the cloud login never shown in iTunes."
+      },
+      {
+        "author": "brand",
+        "text": "Which device are you using? DM us your response and we'll continue there."
+      }
+    ]
+  },
+  {
+    "session_no": 3,
+    "date": "2017-11-07",
+    "turns": [
+      {
+        "author": "customer",
+        "text": "absolutely ridiculous trying to set up new iPhone/update to 11.1. Getting 'Unable to Verify Update' error all the time. 😡"
+      },
+      {
+        "author": "brand",
+        "text": "Thank you for reaching out. So we can best isolate the cause, are you updating via Wi-Fi or iTunes?"
+      },
+      {
+        "author": "customer",
+        "text": "I’ve tried Wi-Fi twice (once trying to move my things over; once as a new device). Trying iTunes method now. Not a great first experience."
+      },
+      {
+        "author": "customer",
+        "text": "I've managed to update via iTunes, though that wasn't ideal. Hopefully the iCloud restore will go smoothly now. 🤞"
+      },
+      {
+        "author": "brand",
+        "text": "Keep us posted. If you are still experiencing issues send us a DM and we will dig deeper with you."
+      }
+    ]
+  }
+]

@@ -1,0 +1,44 @@
+[
+  {
+    "session_no": 1,
+    "date": "2017-10-16",
+    "turns": [
+      {
+        "author": "customer",
+        "text": "Question tho: why are drivers always with their family. the car is loaded up like y'all headed to the beach"
+      },
+      {
+        "author": "brand",
+        "text": "Let's look further into this, Andrew! Please reach out to us here: so we can follow up."
+      }
+    ]
+  },
+  {
+    "session_no": 2,
+    "date": "2017-11-08",
+    "turns": [
+      {
+        "author": "customer",
+        "text": "Why does my driver have the AC on when it’s 55F outside"
+      },
+      {
+        "author": "brand",
+        "text": "Here to help! Please send us a note at and we'll be happy to look into this for you."
+      }
+    ]
+  },
+  {
+    "session_no": 3,
+    "date": "2017-11-10",
+    "turns": [
+      {
+        "author": "customer",
+        "text": "When the driver is reckless behind the wheel"
+      },
+      {
+        "author": "brand",
+        "text": "We're here to help. Send us a note at so our team can connect."
+      }
+    ]
+  }
+]

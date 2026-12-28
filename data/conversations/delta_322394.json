@@ -1,0 +1,94 @@
+[
+  {
+    "session_no": 1,
+    "date": "2017-10-20",
+    "turns": [
+      {
+        "author": "customer",
+        "text": "I'm at Sky Club in Salt Lake City, UT"
+      },
+      {
+        "author": "brand",
+        "text": "Hi Devin, hope you're enjoying your visit to the SkyClub. *HPL"
+      },
+      {
+        "author": "customer",
+        "text": "Always do! Next stops today #SEA and #HKG!"
+      },
+      {
+        "author": "brand",
+        "text": "Way-To-Go Devin~ *ALS"
+      }
+    ]
+  },
+  {
+    "session_no": 2,
+    "date": "2017-10-30",
+    "turns": [
+      {
+        "author": "customer",
+        "text": "Alright! Let's see what my millionth mile feels like #DL128 #PEK #SEA #UpgradeGods #BEKIND"
+      },
+      {
+        "author": "brand",
+        "text": "Awesome! Congrats on a million miles. *HCA"
+      },
+      {
+        "author": "customer",
+        "text": "Best Sky Club in the system! Only thing missing is a SkyDeck #maybetheroof? (at SkyClub A-B in SeaTac, WA)"
+      },
+      {
+        "author": "brand",
+        "text": "Keep climbing! *ALS"
+      }
+    ]
+  },
+  {
+    "session_no": 3,
+    "date": "2017-11-02",
+    "turns": [
+      {
+        "author": "customer",
+        "text": ". some days u truly rock! Never been happier 2 b ur customer than I am today; truly u have shown me #respect & earned my #loyalty"
+      },
+      {
+        "author": "brand",
+        "text": "Hi Devin, Thank you for your kind words. Only the best for our Medallions. We appreciate your loyalty. 🙏 #PorscheTransfer #SkyTeam *HCK"
+      }
+    ]
+  },
+  {
+    "session_no": 4,
+    "date": "2017-11-08",
+    "turns": [
+      {
+        "author": "customer",
+        "text": "need help. Am on DL4299 SEA SMF. looks like my bag was sent on an earlier flight. (See attached). Can someone contact Baggage Svcs in SMF and have them put the bag in the office. Will pick up when I️ arrive on DL4299"
+      },
+      {
+        "author": "brand",
+        "text": "...directives via twitter. *HDV 2/2"
+      },
+      {
+        "author": "brand",
+        "text": "Once you reach SMF, you would speak with our Baggage Office for directives regarding your bag. We are unable to provide those... 1/2"
+      },
+      {
+        "author": "customer",
+        "text": "Even if my bag was put on a plane I️ am not physically flying aboard??"
+      },
+      {
+        "author": "brand",
+        "text": "If the bag is not picked up it will be sent The Baggage Office. Pls see them when you arrive. Thank you. *HRO"
+      },
+      {
+        "author": "customer",
+        "text": "Not the answer I’m lookin for. Total lack of consideration. Will follow up post flight."
+      },
+      {
+        "author": "customer",
+        "text": "Please log this conversation"
+      }
+    ]
+  }
+]

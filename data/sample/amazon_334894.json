@@ -1,0 +1,68 @@
+[
+  {
+    "session_no": 1,
+    "date": "2017-10-14",
+    "turns": [
+      {
+        "author": "customer",
+        "text": "2/2 i will not be charged at all come next month right?"
+      },
+      {
+        "author": "brand",
+        "text": "We appreciate you reaching out. Info on canceling your Prime trial can be found here: ^GG"
+      },
+      {
+        "author": "customer",
+        "text": "Once i go through end membership i will not be charged November 12th? Correct?"
+      },
+      {
+        "author": "brand",
+        "text": "Correct. If you end the membership you will not be charged a membership fee on the 12th. ^SB"
+      },
+      {
+        "author": "customer",
+        "text": "is it possible to pay for Prime monthly"
+      },
+      {
+        "author": "brand",
+        "text": "Hi Mario, it is indeed! Please check details here: ^AT"
+      }
+    ]
+  },
+  {
+    "session_no": 2,
+    "date": "2017-10-15",
+    "turns": [
+      {
+        "author": "customer",
+        "text": "Yay my Amazon order is out for delivery."
+      },
+      {
+        "author": "brand",
+        "text": "Hooray! 😁 Let us know when your order arrives! ^AB"
+      }
+    ]
+  },
+  {
+    "session_no": 3,
+    "date": "2017-11-13",
+    "turns": [
+      {
+        "author": "customer",
+        "text": "your website says my package is arriving today by 8, but the tracking info don't say it's out for delivery.. Which is more accurate. I choose 2 day shipping."
+      },
+      {
+        "author": "brand",
+        "text": "Which carrier is delivering your package: ^NC"
+      },
+      {
+        "author": "customer",
+        "text": "USPS"
+      },
+      {
+        "author": "brand",
+        "text": "At your earliest convenience, reach us directly and we'll contact the carrier for you to see what's going on. You can request a callback here: ^NC"
+      }
+    ]
+  }
+]

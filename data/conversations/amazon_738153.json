@@ -1,0 +1,52 @@
+[
+  {
+    "session_no": 1,
+    "date": "2017-11-17",
+    "turns": [
+      {
+        "author": "customer",
+        "text": "Pedí un libro de texto hace 21 días a con el pedido exprés y aquí me veís, a seis días del examen y sin saber cuándo me va a llegar."
+      },
+      {
+        "author": "brand",
+        "text": "Lamento este inconveniente. ¿Podrías informarme cuál era la fecha estimada de entrega brindad en el email de confirmación de tu pedido? ^AZ"
+      }
+    ]
+  },
+  {
+    "session_no": 2,
+    "date": "2017-11-18",
+    "turns": [
+      {
+        "author": "customer",
+        "text": "No encuentro la opción de hacer una reclamación en vuestra página web."
+      },
+      {
+        "author": "brand",
+        "text": "Hola, sin brindarnos los datos de tu cuenta, ¿podrías indicarnos más información de lo ocurrido? ^KA"
+      },
+      {
+        "author": "customer",
+        "text": "Pedí un libro de texto con envío exprés el 28 de octubre y ni siquiera tengo una fecha estimada"
+      },
+      {
+        "author": "brand",
+        "text": "¿Este pedido es vendido directamente por Amazon o por un vendedor externo? ^JL"
+      }
+    ]
+  },
+  {
+    "session_no": 3,
+    "date": "2017-11-21",
+    "turns": [
+      {
+        "author": "customer",
+        "text": "Vendido por Amazon"
+      },
+      {
+        "author": "brand",
+        "text": "Vale, te recomiendo entonces contactar con nuestro Soporte al cliente para brindarte más información sobre tu pedido: ^DQ"
+      }
+    ]
+  }
+]

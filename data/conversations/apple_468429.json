@@ -1,0 +1,44 @@
+[
+  {
+    "session_no": 1,
+    "date": "2017-11-03",
+    "turns": [
+      {
+        "author": "customer",
+        "text": "since getting the update my phone keeps switching itself on silent randomly... how does this get fixed?"
+      },
+      {
+        "author": "brand",
+        "text": "Thanks for that info. That's not an expected feature for sure, but we can help. Which iPhone & iOS version do you have?"
+      }
+    ]
+  },
+  {
+    "session_no": 2,
+    "date": "2017-11-13",
+    "turns": [
+      {
+        "author": "customer",
+        "text": "I have the most recent iOS update and an IPhone 6 and now on top of that the time and info never shows on my home screen"
+      },
+      {
+        "author": "brand",
+        "text": "We want to help you figure this out. How long has this been going on? What steps have you tried to resolve this?"
+      }
+    ]
+  },
+  {
+    "session_no": 3,
+    "date": "2017-11-19",
+    "turns": [
+      {
+        "author": "customer",
+        "text": "For 3 weeks and now when I change ringer volume the display panel with volume levels doesn’t come up!"
+      },
+      {
+        "author": "brand",
+        "text": "What steps have you tried to resolve this?"
+      }
+    ]
+  }
+]

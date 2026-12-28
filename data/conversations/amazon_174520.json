@@ -1,0 +1,104 @@
+[
+  {
+    "session_no": 1,
+    "date": "2017-10-05",
+    "turns": [
+      {
+        "author": "customer",
+        "text": "how do I start using this? I have an Echo Dot"
+      },
+      {
+        "author": "brand",
+        "text": "You can check here: for the guide to use Echo Dot. ^SG"
+      },
+      {
+        "author": "customer",
+        "text": "Not able to find any link to download the app, please help!!"
+      },
+      {
+        "author": "customer",
+        "text": "I am supposed to download Alexa, right? Is it available on the android store?"
+      },
+      {
+        "author": "brand",
+        "text": "All you need to do is follow the steps on the link and download the app. (1/2) ^CB"
+      },
+      {
+        "author": "customer",
+        "text": "Got it!!"
+      },
+      {
+        "author": "brand",
+        "text": "What is the exact issue your facing while downloading the same. (2/2) ^CB"
+      },
+      {
+        "author": "customer",
+        "text": "It's working, thanks!"
+      },
+      {
+        "author": "customer",
+        "text": "No problem now, using it. It's really awesome!"
+      },
+      {
+        "author": "brand",
+        "text": "No problem Anindita. We hope to see you soon. :) ^PB"
+      },
+      {
+        "author": "customer",
+        "text": "My kids are loving it as well! When are you launching music?"
+      },
+      {
+        "author": "brand",
+        "text": "We haven't made any announcement yet. Please stay tuned for the update. ^HN"
+      }
+    ]
+  },
+  {
+    "session_no": 2,
+    "date": "2017-11-02",
+    "turns": [
+      {
+        "author": "customer",
+        "text": "yay! My #Alexa Echo is here! started using it yesterday; My kids love it as well and woke up to Alexa in the morning :)"
+      },
+      {
+        "author": "brand",
+        "text": "Glad to know you're enjoying your new Alexa. Have you asked her about jokes yet? ^AR"
+      },
+      {
+        "author": "customer",
+        "text": "My children have. They are also kicked to see that she knew #HarryPotter spells!"
+      },
+      {
+        "author": "brand",
+        "text": "She is indeed intelligent. I'm sure you will love the new member in the house. ^CB"
+      },
+      {
+        "author": "customer",
+        "text": "When is Prime Music being launched in India?"
+      },
+      {
+        "author": "brand",
+        "text": "We don't have any announcement yet. Kindly stay tuned to our website for the update. ^MN"
+      }
+    ]
+  },
+  {
+    "session_no": 3,
+    "date": "2017-11-21",
+    "turns": [
+      {
+        "author": "brand",
+        "text": "Apologies for the delay in getting back to you. Could you please confirm, if the issue with your Alexa is resolved? Do keep us posted. ^SV"
+      },
+      {
+        "author": "customer",
+        "text": "Yes it's working fine, thanks!"
+      },
+      {
+        "author": "brand",
+        "text": "You're welcome. Keep us posted for any further assistance. ^SD"
+      }
+    ]
+  }
+]

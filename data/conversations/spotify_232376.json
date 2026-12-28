@@ -1,0 +1,44 @@
+[
+  {
+    "session_no": 1,
+    "date": "2017-10-09",
+    "turns": [
+      {
+        "author": "customer",
+        "text": "is there any discount if you buy the family plan by the year instead of month?"
+      },
+      {
+        "author": "brand",
+        "text": "Hey Chuck! At this time, Premium for Family is only available as a monthly subscription. Let us know if you need anything else 🙂 /VK"
+      }
+    ]
+  },
+  {
+    "session_no": 2,
+    "date": "2017-11-21",
+    "turns": [
+      {
+        "author": "customer",
+        "text": "as a new member to Spotify premium I can get in on this 3 months for $1 deal?"
+      },
+      {
+        "author": "brand",
+        "text": "Hey Chuck! Could you DM us your account's email address or username? We'll check things out /AY"
+      }
+    ]
+  },
+  {
+    "session_no": 3,
+    "date": "2017-12-01",
+    "turns": [
+      {
+        "author": "customer",
+        "text": "is it possible to put accounts on like a vacation hold? I just had surgery and will be on short term disability for 2 months with limited surplus money."
+      },
+      {
+        "author": "brand",
+        "text": "Hey Chuck! We don't currently have a vacation hold option, but we'll make sure to pass on the idea. In the meantime, you can cancel your subscription at then resubscribe when you're ready. Hope this helps /DI"
+      }
+    ]
+  }
+]

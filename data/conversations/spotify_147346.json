@@ -1,0 +1,58 @@
+[
+  {
+    "session_no": 1,
+    "date": "2017-10-14",
+    "turns": [
+      {
+        "author": "customer",
+        "text": "hi guys, just wanted to know how availability of certain albums on certain regions is determined. Is it the label or you?"
+      },
+      {
+        "author": "brand",
+        "text": "Hey! We have some info about content here: Let us know if you have other questions /MG"
+      }
+    ]
+  },
+  {
+    "session_no": 2,
+    "date": "2017-10-30",
+    "turns": [
+      {
+        "author": "customer",
+        "text": "Fifth time this year. Paying customers shouldn't be constantly worried that their dl'ed music is just gonna disappear without any warning."
+      },
+      {
+        "author": "brand",
+        "text": "Hey, sorry to hear that! Can you DM us your account's username or email address? We'll take a look under the hood /JS"
+      }
+    ]
+  },
+  {
+    "session_no": 3,
+    "date": "2017-11-06",
+    "turns": [
+      {
+        "author": "customer",
+        "text": "What's the point of even paying for Premium if music is not going to be readily available for offline listening?"
+      },
+      {
+        "author": "brand",
+        "text": "Hey. Sorry to hear this has happened again. Our tech team are still on the case as we speak. We'll pass on an update once we have one /K"
+      }
+    ]
+  },
+  {
+    "session_no": 4,
+    "date": "2017-11-24",
+    "turns": [
+      {
+        "author": "customer",
+        "text": "3rd time in less than a month. This time it wasn't just the albums that were deleted, but also the multiple playlists I had. No update, no offline mode. Why am I even paying for \"premium\" if the service is anything but that?"
+      },
+      {
+        "author": "brand",
+        "text": "Hey Fernando! Sorry to hear that. Check out the steps under “Downloads unexpectedly removed” at Let us know how it goes. In the meantime, the tech team are still taking a closer look at this for you /K"
+      }
+    ]
+  }
+]

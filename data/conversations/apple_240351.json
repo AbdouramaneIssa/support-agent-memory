@@ -1,0 +1,58 @@
+[
+  {
+    "session_no": 1,
+    "date": "2017-11-03",
+    "turns": [
+      {
+        "author": "customer",
+        "text": "Would we do this prior to contacting our current carrier to activate the new device?"
+      },
+      {
+        "author": "brand",
+        "text": "Excellent question! You'll be able to activate your device after Automatic Setup:"
+      }
+    ]
+  },
+  {
+    "session_no": 2,
+    "date": "2017-11-05",
+    "turns": [
+      {
+        "author": "customer",
+        "text": "I have the new iPhone X and it appears sound is only coming out of one of the speakers at the bottom. Any tips?"
+      },
+      {
+        "author": "brand",
+        "text": "We're happy to help. Tell us more about this in DM."
+      }
+    ]
+  },
+  {
+    "session_no": 3,
+    "date": "2017-11-07",
+    "turns": [
+      {
+        "author": "customer",
+        "text": "I deleted both and reinstalled and now they are working with “hey Siri”"
+      },
+      {
+        "author": "brand",
+        "text": "Excellent. We're glad to hear it's been sorted out."
+      }
+    ]
+  },
+  {
+    "session_no": 4,
+    "date": "2017-12-02",
+    "turns": [
+      {
+        "author": "customer",
+        "text": "I really hope the next iOS updates allows parents to approve apps with Face ID."
+      },
+      {
+        "author": "brand",
+        "text": "We always welcome feedback on our products and software, and you can leave that feedback here:"
+      }
+    ]
+  }
+]

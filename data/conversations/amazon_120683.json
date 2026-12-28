@@ -1,0 +1,48 @@
+[
+  {
+    "session_no": 1,
+    "date": "2017-10-10",
+    "turns": [
+      {
+        "author": "customer",
+        "text": "delivery went live in my area Saturday. 7 orders MIA and counting and it’s only Monday. Will be cancelling orders and prime tomorrow. I’m not going to pay to beta test their AMZL service."
+      },
+      {
+        "author": "brand",
+        "text": "Oh no! We'd like to take a closer look into this with you! Please provides your details here: ^HC"
+      }
+    ]
+  },
+  {
+    "session_no": 2,
+    "date": "2017-10-13",
+    "turns": [
+      {
+        "author": "customer",
+        "text": "Remember when having prime meant free two day deliveries? Yea I remember. Too bad it's not the case anymore. 1 week with #AMZL delivering in my area and I just turned off auto-renewal on my prime after 7 years. 3 late packages this week alone."
+      },
+      {
+        "author": "brand",
+        "text": "We'd like to get this escalated to Amazon Logistics! Send us your order details using the link: ^GL"
+      },
+      {
+        "author": "customer",
+        "text": "You mean the same form you asked me to fill out last time and no one ever contacted me? Yea, OK."
+      }
+    ]
+  },
+  {
+    "session_no": 3,
+    "date": "2017-11-01",
+    "turns": [
+      {
+        "author": "customer",
+        "text": "Hey if you are going to drop wiper blades from S&S maybe make sure the ones you suggest as a replacement fit my vehicle?"
+      },
+      {
+        "author": "brand",
+        "text": "Sorry about this. Thanks for the feedback. ^KM"
+      }
+    ]
+  }
+]

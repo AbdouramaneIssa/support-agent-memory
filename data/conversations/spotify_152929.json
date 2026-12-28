@@ -1,0 +1,82 @@
+[
+  {
+    "session_no": 1,
+    "date": "2017-10-07",
+    "turns": [
+      {
+        "author": "customer",
+        "text": "Hi I'm having some issues with my account. Can I dm you to explain further. Thanks."
+      },
+      {
+        "author": "brand",
+        "text": "Hey, we'd love to help. Fire away! /KM"
+      }
+    ]
+  },
+  {
+    "session_no": 2,
+    "date": "2017-10-13",
+    "turns": [
+      {
+        "author": "customer",
+        "text": "Try to fix something that wasn't broke smh. Mines even worse.. It just crashes when I try sharing smh."
+      },
+      {
+        "author": "brand",
+        "text": "Hey! Don't worry, we're on it. Our developers are looking into this, and we'll keep everyone updated /TB"
+      },
+      {
+        "author": "customer",
+        "text": "Tried **. At least my student discount still works lol so I won't be leaving just yet 😂"
+      },
+      {
+        "author": "brand",
+        "text": "We hear you. Thanks for bearing with us. Keep an eye out, hopefully we'll have a fix soon! /TB"
+      }
+    ]
+  },
+  {
+    "session_no": 3,
+    "date": "2017-10-16",
+    "turns": [
+      {
+        "author": "customer",
+        "text": "Still can't share songs . Getting a bit ridiculous now."
+      },
+      {
+        "author": "brand",
+        "text": "We understand your frustration. We’re looking into this as we tweet. Thanks for your patience /JX"
+      }
+    ]
+  },
+  {
+    "session_no": 4,
+    "date": "2017-10-19",
+    "turns": [
+      {
+        "author": "customer",
+        "text": "Still not fixed the sharing function on androids/Pixels 🙃"
+      },
+      {
+        "author": "brand",
+        "text": "Can you let us know your exact Spotify version? We'll see what we can suggest /JP"
+      },
+      {
+        "author": "customer",
+        "text": "The latest version.. You've seen this complaint several times surely. Also it's been here for over a week."
+      },
+      {
+        "author": "brand",
+        "text": "We understand. Not to worry, we'll give out tech folks a nudge about this /JP"
+      },
+      {
+        "author": "customer",
+        "text": "if the share function on android isn't fixed by Monday, Im gonna need a refund cause I'll be going back to Tidal 😌"
+      },
+      {
+        "author": "brand",
+        "text": "Hey, thanks for the report. Our tech folks are investigating this as we speak. We appreciate your patience /MQ"
+      }
+    ]
+  }
+]

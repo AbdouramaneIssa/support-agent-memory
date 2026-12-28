@@ -4,6 +4,10 @@
     "date": "2017-10-07",
     "turns": [
       {
+        "author": "customer",
+        "text": "Dear please remove the 2005 album from this list. That's not"
+      },
+      {
         "author": "brand",
         "text": "Hi there. Thanks for letting us know. We'll get this reported. Great detective work! /QI"
       },

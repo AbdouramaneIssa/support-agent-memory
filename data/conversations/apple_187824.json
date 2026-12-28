@@ -1,0 +1,44 @@
+[
+  {
+    "session_no": 1,
+    "date": "2017-10-06",
+    "turns": [
+      {
+        "author": "customer",
+        "text": "#iMessages became unstable, iMessages just don’t go through in first attempt. And it’s happening frequently after recent update 11.0.2"
+      },
+      {
+        "author": "brand",
+        "text": "We rely on our text messages, too, so let's team up in DM and work together to get this resolved."
+      }
+    ]
+  },
+  {
+    "session_no": 2,
+    "date": "2017-10-10",
+    "turns": [
+      {
+        "author": "customer",
+        "text": "Thank you With #iOS11 & 11.0.2 update, #iMessage app has become totally unreliable. iMessage delivery failed or delayed"
+      },
+      {
+        "author": "brand",
+        "text": "Thanks for reaching out. DM which iPhone you are using to get started."
+      }
+    ]
+  },
+  {
+    "session_no": 3,
+    "date": "2017-11-29",
+    "turns": [
+      {
+        "author": "customer",
+        "text": "Removed with help of How can it still send me repeated notifications? #privacy #macOS"
+      },
+      {
+        "author": "brand",
+        "text": "We'd like to see what's going on with your notification. DM us and we'll get started."
+      }
+    ]
+  }
+]

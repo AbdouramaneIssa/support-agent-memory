@@ -1,0 +1,56 @@
+[
+  {
+    "session_no": 1,
+    "date": "2017-06-06",
+    "turns": [
+      {
+        "author": "customer",
+        "text": "How do I fix this? They all have different names."
+      },
+      {
+        "author": "brand",
+        "text": "Hey Jacob! Can you let us know what device you're trying to connect with your FireTVs? Could you also send the OS and Spotify version? /JP"
+      }
+    ]
+  },
+  {
+    "session_no": 2,
+    "date": "2017-06-07",
+    "turns": [
+      {
+        "author": "customer",
+        "text": "Spotify version 8.4.3.844 iPhone 6 iOS 9.3.3"
+      },
+      {
+        "author": "brand",
+        "text": "Thanks! Just to check, how many Fire TVs do you have? Right now, it's not possible to change the name of your device on Spotify Connect /GU"
+      }
+    ]
+  },
+  {
+    "session_no": 3,
+    "date": "2017-10-07",
+    "turns": [
+      {
+        "author": "customer",
+        "text": "4 Fire TVs."
+      },
+      {
+        "author": "brand",
+        "text": "1: Hi again! We're afraid that it isn't possible to change the names of the devices that appear on your Available Devices."
+      },
+      {
+        "author": "brand",
+        "text": "2: For now, check out the official idea and add your vote to let our devs know it's something you'd like to see: /MU"
+      },
+      {
+        "author": "customer",
+        "text": "All our Fire TVs have unique names, but just show up the same. My sibling also has this problem on her iPhone. This is a weird glitch. Thx."
+      },
+      {
+        "author": "brand",
+        "text": "We understand. Currently, it only displays the make and model of the device. Don't worry, we'll make sure your feedback is passed on /MU"
+      }
+    ]
+  }
+]

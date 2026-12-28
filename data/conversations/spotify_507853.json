@@ -1,6 +1,42 @@
 [
   {
     "session_no": 1,
+    "date": "2017-11-06",
+    "turns": [
+      {
+        "author": "customer",
+        "text": "daniel will ur company ever fix my Spotify problem or do u just not care bc ur rich enough?"
+      },
+      {
+        "author": "brand",
+        "text": "1: Hey. Our tech team are still looking into your issue as we speak. We appreciate this isn't ideal."
+      },
+      {
+        "author": "brand",
+        "text": "2: Hopefully we'll have an update for you soon /K"
+      }
+    ]
+  },
+  {
+    "session_no": 2,
+    "date": "2017-11-11",
+    "turns": [
+      {
+        "author": "customer",
+        "text": "Are you waiting until the two year anniversary? It won't be long."
+      },
+      {
+        "author": "customer",
+        "text": "Maybe if they had done anything to fix the problem I've been reporting for a year and a half."
+      },
+      {
+        "author": "brand",
+        "text": "Hey! The devs have been hard at work and have tweaked some things backstage. Have you had any recent issues with your tunes desyncing? /J"
+      }
+    ]
+  },
+  {
+    "session_no": 3,
     "date": "2017-11-14",
     "turns": [
       {
@@ -14,7 +50,7 @@
     ]
   },
   {
-    "session_no": 2,
+    "session_no": 4,
     "date": "2017-11-16",
     "turns": [
       {
@@ -28,7 +64,7 @@
     ]
   },
   {
-    "session_no": 3,
+    "session_no": 5,
     "date": "2017-11-19",
     "turns": [
       {
@@ -42,7 +78,7 @@
     ]
   },
   {
-    "session_no": 4,
+    "session_no": 6,
     "date": "2017-11-28",
     "turns": [
       {

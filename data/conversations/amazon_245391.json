@@ -1,0 +1,68 @@
+[
+  {
+    "session_no": 1,
+    "date": "2017-10-13",
+    "turns": [
+      {
+        "author": "customer",
+        "text": "I can’t find a solid answer. Will #Alexa’s hub work with #Lightify?"
+      },
+      {
+        "author": "brand",
+        "text": "We're happy to help! Just to clarify, is there a certain model or product you wanted to check compatibility with? ^BH"
+      },
+      {
+        "author": "customer",
+        "text": "I have several of these:"
+      },
+      {
+        "author": "brand",
+        "text": "I reviewed the compatible devices, and it looks like this is the one that's compatible: ^JM"
+      },
+      {
+        "author": "customer",
+        "text": "This is good news. Thank you."
+      },
+      {
+        "author": "brand",
+        "text": "You're welcome! Let us know if you have any other questions. ^MB"
+      }
+    ]
+  },
+  {
+    "session_no": 2,
+    "date": "2017-10-14",
+    "turns": [
+      {
+        "author": "customer",
+        "text": "how is mine delayed, but I can order another for delivery today? Should I cancel and rebuy?"
+      },
+      {
+        "author": "brand",
+        "text": "The most accurate delivery date would be at checkout. Have you placed it in your cart & added shipping address yet, Nolan? ^FR"
+      },
+      {
+        "author": "customer",
+        "text": "Yes... but that’s not the point. My frustration is that my original order had one day and didn’t get delivered in one day. Thank you"
+      }
+    ]
+  },
+  {
+    "session_no": 3,
+    "date": "2017-11-21",
+    "turns": [
+      {
+        "author": "customer",
+        "text": "Did just discontinue station streaming on ? My usual “play smooth jazz everywhere” lead to “I couldn’t find any smooth jazz songs”. WHYYY"
+      },
+      {
+        "author": "brand",
+        "text": "That's odd! Try phrasing it, \"[Wake word], play the station Smooth Jazz\" and keep us posted! ^MV"
+      },
+      {
+        "author": "customer",
+        "text": "Nah I say the same thing every day, a few times a day. Tried it with hip hop too. Same answer. Then, suddenly, while saying the same thing, it just worked. Somebody on an update team somewhere was slippin 😉 thanks for the reply!"
+      }
+    ]
+  }
+]

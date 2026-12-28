@@ -1,0 +1,52 @@
+[
+  {
+    "session_no": 1,
+    "date": "2017-10-05",
+    "turns": [
+      {
+        "author": "customer",
+        "text": "Hey . What have you done to my iPad? Upgraded just now and it's running so slow. This isn't like you. Poor show #bug #fixes #please"
+      },
+      {
+        "author": "brand",
+        "text": "Hey there. We're here for you. Tell us which iOS version you're running under Settings > General > About, in DM."
+      }
+    ]
+  },
+  {
+    "session_no": 2,
+    "date": "2017-10-15",
+    "turns": [
+      {
+        "author": "customer",
+        "text": "How come I can’t choose a personal photo as a Wallpaper on my new 7+? Thanks 🤔"
+      },
+      {
+        "author": "brand",
+        "text": "You can see how to change your wallpaper here:"
+      },
+      {
+        "author": "customer",
+        "text": "Camera Roll etc isn’t showing. The was the point in me asking the question."
+      },
+      {
+        "author": "brand",
+        "text": "Thanks for clarifying. Let's look into this further together. Send us a DM, and we'll go from there."
+      }
+    ]
+  },
+  {
+    "session_no": 3,
+    "date": "2017-11-29",
+    "turns": [
+      {
+        "author": "customer",
+        "text": "Why does my Wifi & Bluetooth switch itself on by itself? It's wasting my battery unnecessarily."
+      },
+      {
+        "author": "brand",
+        "text": "Great question! If you're turning off Wi-Fi & Bluetooth using the Control Center, this will only disconnect any current networks/devices. To disable these settings, you can do this in Settings > Bluetooth and Settings > Wi-Fi. For more details:"
+      }
+    ]
+  }
+]

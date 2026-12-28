@@ -1,0 +1,44 @@
+[
+  {
+    "session_no": 1,
+    "date": "2017-11-16",
+    "turns": [
+      {
+        "author": "customer",
+        "text": "I have been sitting in a \"surge area\" for an hour without a single ride!"
+      },
+      {
+        "author": "brand",
+        "text": "Here to help! Send us a note here; and our team will be able to assist!"
+      }
+    ]
+  },
+  {
+    "session_no": 2,
+    "date": "2017-11-29",
+    "turns": [
+      {
+        "author": "customer",
+        "text": "I tried to give you all the info on the accident last night but it says it can't submit."
+      },
+      {
+        "author": "brand",
+        "text": "Oh no! Thanks for bringing this to our attention. Go ahead and DM us for a follow-up so we can look into this further."
+      }
+    ]
+  },
+  {
+    "session_no": 3,
+    "date": "2017-12-01",
+    "turns": [
+      {
+        "author": "customer",
+        "text": "I am missing whole rides!"
+      },
+      {
+        "author": "brand",
+        "text": "So sorry for the trouble! Our team is aware of the issue, and we're working to get back up and running as quickly as possible."
+      }
+    ]
+  }
+]

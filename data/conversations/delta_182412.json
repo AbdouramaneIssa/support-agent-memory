@@ -4,6 +4,10 @@
     "date": "2017-10-07",
     "turns": [
       {
+        "author": "customer",
+        "text": "why don’t I have seats assigned in my booking from Edinburgh to JFK. Please can you help"
+      },
+      {
         "author": "brand",
         "text": "Hi, Shona! I'd be happy to take a look into this for you. Could you please share your conf. nbr for review? *AFN"
       },
@@ -17,6 +21,10 @@
     "session_no": 2,
     "date": "2017-10-14",
     "turns": [
+      {
+        "author": "customer",
+        "text": "if I contact US reservations from UK will I be able to purchase delta comfort on virgin codeshare flight thanks ."
+      },
       {
         "author": "brand",
         "text": "Hello, if you're on a Delta codeshare operated by Virgin they will not have Comfort+ available. *CAC"
@@ -43,6 +51,10 @@
     "session_no": 3,
     "date": "2017-10-20",
     "turns": [
+      {
+        "author": "customer",
+        "text": "please can you provide number I need to call to book delta comfort on flight to nyc from uk thank u"
+      },
       {
         "author": "brand",
         "text": "Sure, our reservations number is 1-800-221-1212. They will be able to help. *TBW"
@@ -72,6 +84,10 @@
         "text": "You're welcome. *TMB"
       },
       {
+        "author": "customer",
+        "text": "pretty disappointed that I have been misled into thinking I can purchase economy comfort on a codeshare when apparently I can’t."
+      },
+      {
         "author": "brand",
         "text": "I apologize for the miscommunication. Thank for your feedback, as we want all of our customers to have the best possible experience. *TMB"
       },
@@ -93,6 +109,10 @@
     "session_no": 4,
     "date": "2017-10-29",
     "turns": [
+      {
+        "author": "customer",
+        "text": "very unhappy you have changed seat allocation after special request and receipt of confirmation without any explanation"
+      },
       {
         "author": "brand",
         "text": "We apologize for any inconvenience. For assistance, please follow/DM your confirmation number. *AMV"

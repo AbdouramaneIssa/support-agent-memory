@@ -140,12 +140,26 @@ def main():
     brand = brand[brand["customer"].notna() & brand["customer"].str.isdigit()]
     brand["brand_handle"] = brand["author_id"]
 
-    # Every customer tweet is assigned to the brand it replied to.
+    # Every customer tweet is assigned to the brand it replied to, or to the
+    # brand whose reply answers it (a thread's first tweet has no parent).
     brand_by_tweet = dict(zip(brand["tweet_id"].tolist(),
                               brand["brand_handle"].tolist()))
+    answered_by = {
+        int(tid): handle
+        for tid, handle in zip(brand["parent"].tolist(),
+                               brand["brand_handle"].tolist())
+        if pd.notna(tid)
+    }
     customer = df[inbound & df["author_id"].str.isdigit()].copy()
-    customer = customer[customer["author_id"].isin(set(brand["customer"]))]
-    customer["brand_handle"] = customer["parent"].map(brand_by_tweet)
+    customer = customer[
+        customer["author_id"].isin(set(brand["customer"]))
+        & (customer["tweet_id"].isin(answered_by)
+           | customer["parent"].map(brand_by_tweet).notna())
+    ]
+    customer["brand_handle"] = (
+        customer["parent"].map(brand_by_tweet)
+        .fillna(customer["tweet_id"].map(answered_by))
+    )
 
     # Count all customers with 3+ sessions, across every brand in the dataset.
     all_turns = defaultdict(list)
@@ -194,6 +208,9 @@ def main():
     sample_dir = root / "sample"
     conv_dir.mkdir(parents=True, exist_ok=True)
     sample_dir.mkdir(parents=True, exist_ok=True)
+    for folder in (conv_dir, sample_dir):
+        for old in folder.glob("*.json"):
+            old.unlink()
 
     selected, sample = [], []
     per_handle = Counter()

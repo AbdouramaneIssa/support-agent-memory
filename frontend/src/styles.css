@@ -33,10 +33,13 @@ body { margin: 0; }
 }
 .banner.bad { background: #fee2e2; color: #991b1b; }
 .banner.good { background: #dcfce7; color: #166534; }
+.banner.confirm { background: #fef3c7; color: #92400e; }
 button.inline {
   border: 0; background: #166534; color: #fff; padding: 4px 10px;
   border-radius: 5px; cursor: pointer; font-size: 12px;
 }
+.banner.confirm button.inline { background: #b45309; }
+.banner.confirm button.inline + button.inline { margin-left: 6px; background: #475569; }
 
 .panels {
   flex: 1; display: grid; grid-template-columns: 1.25fr 1fr 1fr;

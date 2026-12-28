@@ -1,0 +1,58 @@
+[
+  {
+    "session_no": 1,
+    "date": "2017-10-06",
+    "turns": [
+      {
+        "author": "customer",
+        "text": "Yay, finally got my Daily mixes. I thought there was supposed to be six, though, only have two."
+      },
+      {
+        "author": "brand",
+        "text": "Hey Josh! The amount of mixes you’re served up depends on the amount and diversity of your listening history. Hope this clears things up /JP"
+      }
+    ]
+  },
+  {
+    "session_no": 2,
+    "date": "2017-11-01",
+    "turns": [
+      {
+        "author": "customer",
+        "text": "I’ve just been googling individual track names on Google to get the Open Spotify link. Albums are pretty easy in the client."
+      },
+      {
+        "author": "brand",
+        "text": "Hey Josh! We're speaking with our developers to see if we can find a shortcut for you. Can you DM us your account's email? /J"
+      }
+    ]
+  },
+  {
+    "session_no": 3,
+    "date": "2017-11-08",
+    "turns": [
+      {
+        "author": "customer",
+        "text": "When you listen to songs on radio such as a song radio, does it count toward getting a new daily mix?"
+      },
+      {
+        "author": "brand",
+        "text": "Hey Josh! Listening to Radio stations would also count toward how your Daily Mixes are made. Let us know if you have any other questions /JL"
+      }
+    ]
+  },
+  {
+    "session_no": 4,
+    "date": "2017-11-16",
+    "turns": [
+      {
+        "author": "customer",
+        "text": "Wow, so I found Patrick Feeney’s “Step it Out” on Spotify, but I don’t get it. Is it region locked? I used to be able to play it, but it won’t come up on his artist page. Yet, I googled and got this. Apple Music still has it."
+      },
+      {
+        "author": "brand",
+        "text": "Hey! Sometimes content gets temporarily removed because of licensing changes. Hopefully we'll have it available again soon! /DF"
+      }
+    ]
+  }
+]
