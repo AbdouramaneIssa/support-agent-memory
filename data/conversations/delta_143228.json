@@ -1,0 +1,84 @@
+[
+  {
+    "session_no": 1,
+    "date": "2017-10-10",
+    "turns": [
+      {
+        "author": "customer",
+        "text": "Hey is the site down?"
+      },
+      {
+        "author": "brand",
+        "text": "Hi, was down for a few minutes but is functioning now. *ALY"
+      }
+    ]
+  },
+  {
+    "session_no": 2,
+    "date": "2017-10-24",
+    "turns": [
+      {
+        "author": "customer",
+        "text": "Well came through at the end. Not only did I get the same upgrades but the flight attendant loaned me an..."
+      },
+      {
+        "author": "brand",
+        "text": "Glad to hear! Enjoy! *HVI"
+      }
+    ]
+  },
+  {
+    "session_no": 3,
+    "date": "2017-11-23",
+    "turns": [
+      {
+        "author": "customer",
+        "text": "My first #thanksGiving in the sky. Hoping my flight fam serves turkey. #brisbaneBound #soThankful for upgrades ;)"
+      },
+      {
+        "author": "brand",
+        "text": "Hi, Roger. Congrats on the upgrade and Happy Travels to Australia. *HJH"
+      },
+      {
+        "author": "customer",
+        "text": "Thanks for all you do *HJH"
+      },
+      {
+        "author": "customer",
+        "text": "Hey my flight got delayed so they put me on a diff flight and now they put me back. In the mix I lost my aisle seat (headed to Australia) can we talk?"
+      },
+      {
+        "author": "brand",
+        "text": "Hello, sorry to hear that. I do not see an aisle available, my apologies. *HVI"
+      },
+      {
+        "author": "customer",
+        "text": "I’m platinum and a bigger guy so if there’s any magic would appreciate it. :)"
+      },
+      {
+        "author": "brand",
+        "text": "There are no more blocked seats to unblock :/ Please see a gate agent upon arrival at the gate. *HVI"
+      },
+      {
+        "author": "customer",
+        "text": "No worries. Thanks!!!"
+      },
+      {
+        "author": "brand",
+        "text": "You are very welcome! *HVI"
+      },
+      {
+        "author": "customer",
+        "text": "Second busted suitcase this year. I’m starting to take this personal, ;)"
+      },
+      {
+        "author": "brand",
+        "text": "We don't mean it, we promise! We'll get it taken care of if you can show the damage to an airport bag agent, or write Baggage about it at *HWG"
+      },
+      {
+        "author": "customer",
+        "text": "I’ll see if I can find one in Brisbane. Y’all are the best :)"
+      }
+    ]
+  }
+]

@@ -1,0 +1,48 @@
+[
+  {
+    "session_no": 1,
+    "date": "2017-10-17",
+    "turns": [
+      {
+        "author": "customer",
+        "text": "Simply ❤ . Ordered a product 2 days ago, & i needed it anyhw by tmrw.I don't live in a metro city too, bt amazon delivered it 2Day"
+      },
+      {
+        "author": "brand",
+        "text": "We try our best to make you guys happy! Hope everything you ordered works out for ya! ^PS"
+      }
+    ]
+  },
+  {
+    "session_no": 2,
+    "date": "2017-10-19",
+    "turns": [
+      {
+        "author": "customer",
+        "text": "A fake handle is trying to cheat customers using name. Do something."
+      },
+      {
+        "author": "brand",
+        "text": "That's odd, Umar. Could you please click on the home page of the account and check if there's a verified tick mark? ^MO"
+      }
+    ]
+  },
+  {
+    "session_no": 3,
+    "date": "2017-11-08",
+    "turns": [
+      {
+        "author": "customer",
+        "text": "I requested for a exchange of a pair of shoes i received on Nov 6. The pick up date provided to me was 7th of Nov by 18:00 hrs. But even today it hasn't been picked up. Why so mchh of delay ? Order id - 405-8809089-7059507"
+      },
+      {
+        "author": "brand",
+        "text": "Apologies for the delay in the pick up of your order. However, twitter being a public platform we do not have (1/2) ^SI"
+      },
+      {
+        "author": "brand",
+        "text": "access to your order details. Please fill this form: and we'll get back to you soon. (2/2) ^SI"
+      }
+    ]
+  }
+]

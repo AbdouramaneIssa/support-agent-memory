@@ -1,0 +1,64 @@
+[
+  {
+    "session_no": 1,
+    "date": "2017-11-04",
+    "turns": [
+      {
+        "author": "customer",
+        "text": "help"
+      },
+      {
+        "author": "brand",
+        "text": "We're here to help! Send us a DM with your email address and more specific details so we can follow up."
+      },
+      {
+        "author": "customer",
+        "text": "Hello, my name is wrong in Uber's driver registration and I can not change editing my profile, who can solve this problem?"
+      },
+      {
+        "author": "customer",
+        "text": "my email __email__"
+      },
+      {
+        "author": "customer",
+        "text": "__email__"
+      },
+      {
+        "author": "brand",
+        "text": "Here to help! Send us a note here and our team will be in touch."
+      }
+    ]
+  },
+  {
+    "session_no": 2,
+    "date": "2017-11-16",
+    "turns": [
+      {
+        "author": "customer",
+        "text": "Hello, I did not receive my payment about the last week yet. Who can check this form me?Thanks."
+      },
+      {
+        "author": "brand",
+        "text": "Here to help! Send us a note at so our team can connect."
+      },
+      {
+        "author": "customer",
+        "text": "Note sent. Thanks."
+      }
+    ]
+  },
+  {
+    "session_no": 3,
+    "date": "2017-11-28",
+    "turns": [
+      {
+        "author": "customer",
+        "text": "Hi, I was indicated by a friend to drive and I made my register using his code DOEPBK, now I am over 100 drives and he did not receive any value as a gift. Who can check this issue? My email is __email__"
+      },
+      {
+        "author": "brand",
+        "text": "According to our privacy policy, we will have to speak directly to the account holder. Please have them contact us via so our team can assist you!"
+      }
+    ]
+  }
+]

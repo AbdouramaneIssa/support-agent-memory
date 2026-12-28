@@ -1,0 +1,56 @@
+[
+  {
+    "session_no": 1,
+    "date": "2017-10-22",
+    "turns": [
+      {
+        "author": "customer",
+        "text": "your customer services is pathetic & no contact centre but still they r earnings money from us. Our government is sleeping"
+      },
+      {
+        "author": "brand",
+        "text": "We're here to help! Please send us a DM with your email address and additional details of your concern. Thanks!"
+      },
+      {
+        "author": "customer",
+        "text": "__email__"
+      },
+      {
+        "author": "customer",
+        "text": "8800790777"
+      },
+      {
+        "author": "brand",
+        "text": "Thanks for getting back to us with that info. We're not seeing any recent outreach from you. Could you DM us with more details?"
+      }
+    ]
+  },
+  {
+    "session_no": 2,
+    "date": "2017-10-29",
+    "turns": [
+      {
+        "author": "customer",
+        "text": "they are making money from our country but they are not having sny customer contact centre."
+      },
+      {
+        "author": "brand",
+        "text": "Hello Amit, our team is currently reviewing your email and will follow up. Thanks!"
+      }
+    ]
+  },
+  {
+    "session_no": 3,
+    "date": "2017-10-30",
+    "turns": [
+      {
+        "author": "customer",
+        "text": "U r not understand customer problem and concern busy only earning money from customer #wrostservicesuber"
+      },
+      {
+        "author": "brand",
+        "text": "We appreciate your patience while we look into this, Amit. Please keep an eye on your support thread, as we'll be in touch shortly."
+      }
+    ]
+  }
+]

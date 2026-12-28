@@ -1,0 +1,52 @@
+[
+  {
+    "session_no": 1,
+    "date": "2017-10-05",
+    "turns": [
+      {
+        "author": "customer",
+        "text": "hi I can't add payment to my account my card and phone bill is not working just has a error message can u pls help"
+      },
+      {
+        "author": "brand",
+        "text": "Hey! We just replied to your DM with more info. We'll carry on helping out backstage /CB"
+      }
+    ]
+  },
+  {
+    "session_no": 2,
+    "date": "2017-11-09",
+    "turns": [
+      {
+        "author": "customer",
+        "text": "hi I can't upgrade to premium with my card keeps saying I have reached my limit.. I've even tried to use a Different card still not working can you please help me"
+      },
+      {
+        "author": "brand",
+        "text": "Hi there! Can you DM us your account's email address and a screenshot of any error messages you're seeing? We'll take a look /RB"
+      },
+      {
+        "author": "customer",
+        "text": "I need a refund please I only just upgraded to premium u said u was gonna take out a temp charge.. U took out 10pound can I have my money back please. I just cancelled it"
+      },
+      {
+        "author": "brand",
+        "text": "We've just replied to your DM. We'll continue helping you there /CX"
+      }
+    ]
+  },
+  {
+    "session_no": 3,
+    "date": "2017-11-26",
+    "turns": [
+      {
+        "author": "customer",
+        "text": "hi am having problems with upgrading to premium.. I was on trail for 7days its over now I've tried to upgrade keeps saying card failed.. Do we now have to pay straight away when upgrading??"
+      },
+      {
+        "author": "brand",
+        "text": "Hey Francesca! Can you DM us your account's email address or username? We'll check things backstage /KM"
+      }
+    ]
+  }
+]

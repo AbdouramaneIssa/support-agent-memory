@@ -1,0 +1,84 @@
+[
+  {
+    "session_no": 1,
+    "date": "2017-11-01",
+    "turns": [
+      {
+        "author": "customer",
+        "text": "It's now 9:38pm the next day and still nothing. No calls, no emails, not a single thing 🙃🙃🙃"
+      },
+      {
+        "author": "brand",
+        "text": "I'm sorry you still haven't received the order. Was there any update on the tracking here: ^LA"
+      },
+      {
+        "author": "customer",
+        "text": "It says it's at the warehouse now, but I got a notice stating they would attempt another delivery"
+      },
+      {
+        "author": "customer",
+        "text": "And there was no indication that they had re-attempted delivery"
+      },
+      {
+        "author": "brand",
+        "text": "Who is the courier shown on the tracking info? Have you contacted the courier? ^LJ"
+      },
+      {
+        "author": "customer",
+        "text": "Intelcom Express. I couldn't contact them last night since I got home after their operating hours. Sent them an email this morning"
+      },
+      {
+        "author": "brand",
+        "text": "Please let us know if you do not receive your order, or an update, today so we may contact the carrier on your behalf. ^WM"
+      }
+    ]
+  },
+  {
+    "session_no": 2,
+    "date": "2017-11-19",
+    "turns": [
+      {
+        "author": "customer",
+        "text": "Delivery person tried to come into my building so he buzzed my unit, but when I answered they hang up? Then I get a notification from saying there was an attempted delivery and that they missed me 🙄🙄🙄"
+      },
+      {
+        "author": "brand",
+        "text": "Oh goodness! I'm sorry for the troubles with your delivery. Have you been provided a date for a re-delivery? ^AB"
+      },
+      {
+        "author": "customer",
+        "text": "No they left a notice telling me to pick it up at the post office."
+      },
+      {
+        "author": "customer",
+        "text": "What I don't understand is the delivery guy was still able to get inside the building and open my mailbox to leave the delivery notice. He knows what unit the package is going to, so why not try a delivery right to the door?"
+      },
+      {
+        "author": "brand",
+        "text": "I'm sorry we've let you down. We'd like to help in any way we can. Could you let us know the carrier for this order? Please check here: ^FD"
+      },
+      {
+        "author": "customer",
+        "text": "Canada Post"
+      },
+      {
+        "author": "brand",
+        "text": "Please reach out to us via phone or chat so we can take carrier feedback on your behalf and review our available options: ^WT"
+      }
+    ]
+  },
+  {
+    "session_no": 3,
+    "date": "2017-11-21",
+    "turns": [
+      {
+        "author": "customer",
+        "text": "The app shows that my package was delivered yesterday, yet here I am without said package."
+      },
+      {
+        "author": "brand",
+        "text": "We'd like a chance to look into this with you and go over our options! Please reach out to us by phone or chat here: ^WT"
+      }
+    ]
+  }
+]

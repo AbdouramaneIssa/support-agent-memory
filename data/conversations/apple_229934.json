@@ -1,0 +1,44 @@
+[
+  {
+    "session_no": 1,
+    "date": "2017-10-06",
+    "turns": [
+      {
+        "author": "customer",
+        "text": "iOS 11.0.2 doesn't fix anything. Battery life is still bad and my phone has slowed down quite a bit."
+      },
+      {
+        "author": "brand",
+        "text": "We can help with battery life. Could you Direct Message us and let us know what country you're located in?"
+      }
+    ]
+  },
+  {
+    "session_no": 2,
+    "date": "2017-11-10",
+    "turns": [
+      {
+        "author": "customer",
+        "text": "Apple Music lags a lot on my iPhone 7 running iOS 11.1.1. Already did a factory reset but the issue still persists. I have around 1600 songs in my playlist."
+      },
+      {
+        "author": "brand",
+        "text": "That's not the ideal experience when you're trying to listen to music. Let's chat over in Direct Message and we'll see what's causing it to lag."
+      }
+    ]
+  },
+  {
+    "session_no": 3,
+    "date": "2017-12-01",
+    "turns": [
+      {
+        "author": "customer",
+        "text": "Does it work in India?"
+      },
+      {
+        "author": "brand",
+        "text": "Thanks for your question! Apple Pay is not available in India. You can find more information about availability here:"
+      }
+    ]
+  }
+]

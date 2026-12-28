@@ -1,0 +1,76 @@
+[
+  {
+    "session_no": 1,
+    "date": "2017-10-31",
+    "turns": [
+      {
+        "author": "customer",
+        "text": "I am having trouble changing my password! There is an unknown email address on my account! Please help!!"
+      },
+      {
+        "author": "brand",
+        "text": "Hey! Sorry to hear that. Could you DM us your username or email address? We'll check things out backstage /Q"
+      }
+    ]
+  },
+  {
+    "session_no": 2,
+    "date": "2017-11-03",
+    "turns": [
+      {
+        "author": "customer",
+        "text": "Someone has hacked my account and I STILL have not heard a response from you guys!!!!!! It's been over a week."
+      },
+      {
+        "author": "brand",
+        "text": "Hey there, help's here! Can you DM us your account's email address? We'll take a look backstage /CG"
+      }
+    ]
+  },
+  {
+    "session_no": 3,
+    "date": "2017-11-20",
+    "turns": [
+      {
+        "author": "customer",
+        "text": "Still having issues with songs stopping after a few seconds of playing. This has been an issue for over a month on my android phone. Please advise!"
+      },
+      {
+        "author": "brand",
+        "text": "Hey Owen, that doesn't sound right! Can you let us know the device, Android, and Spotify version you're using? We'll see what we can suggest /JE"
+      },
+      {
+        "author": "customer",
+        "text": "Thanks. It's a Samsung galaxy S6. Spotify is the most recent version"
+      },
+      {
+        "author": "brand",
+        "text": "Got it. Does logging out, restarting your phone, then logging back in help at all? /JE"
+      },
+      {
+        "author": "customer",
+        "text": "I know and I've uninstalled and reinstalled Spotify twice and nothing has solved the problem"
+      },
+      {
+        "author": "brand",
+        "text": "Hmm. Is this happening over WiFi, mobile data, or offline mode? We'll dig deeper 🔍 /JE"
+      },
+      {
+        "author": "customer",
+        "text": "It's over both Wi-Fi and mobile data and I 50g unlimited."
+      },
+      {
+        "author": "brand",
+        "text": "Thanks! Just to check, have you tried restarting your WiFi router or mobile data? Fingers crossed that'll do the trick /JE"
+      },
+      {
+        "author": "customer",
+        "text": "Yes I've tried that as well and it still does not work"
+      },
+      {
+        "author": "brand",
+        "text": "Alright. Could you drop us a DM? Let's carry on there /JE"
+      }
+    ]
+  }
+]

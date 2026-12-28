@@ -1,0 +1,44 @@
+[
+  {
+    "session_no": 1,
+    "date": "2017-10-20",
+    "turns": [
+      {
+        "author": "customer",
+        "text": "This time tomorrow I'll be on a 🛫 on the way to Louisville ! Short flight only 45min"
+      },
+      {
+        "author": "brand",
+        "text": "See you soon. ✈ *AMC"
+      }
+    ]
+  },
+  {
+    "session_no": 2,
+    "date": "2017-10-21",
+    "turns": [
+      {
+        "author": "customer",
+        "text": "And again had a great flight on tonight good to be back in Louisville for the weekend"
+      },
+      {
+        "author": "brand",
+        "text": "Enjoy your weekend and thanks for allowing us to be your ride in the sky! 😄 *TSE"
+      }
+    ]
+  },
+  {
+    "session_no": 3,
+    "date": "2017-10-22",
+    "turns": [
+      {
+        "author": "customer",
+        "text": "My flight on tomorrow takes off at 550 back home to Detroit area hope it's as nice as the one down here was ! 🛫"
+      },
+      {
+        "author": "brand",
+        "text": "We hope you have a wonderful flight, Eric. Thanks for trusting us. 😊 *AMV"
+      }
+    ]
+  }
+]

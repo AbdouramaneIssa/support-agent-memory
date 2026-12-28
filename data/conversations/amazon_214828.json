@@ -1,0 +1,48 @@
+[
+  {
+    "session_no": 1,
+    "date": "2017-10-10",
+    "turns": [
+      {
+        "author": "customer",
+        "text": "I return my order but no delivery boy come to take the order from me. My Amazon email I'd is __email__"
+      },
+      {
+        "author": "brand",
+        "text": "Sorry for the delay. Have you reported this to our support here: They'll assist you with this. ^ST"
+      },
+      {
+        "author": "brand",
+        "text": "Also, please don't provide your order details, as we consider it to be personal info. Our Twitter page is public. ^ST"
+      }
+    ]
+  },
+  {
+    "session_no": 2,
+    "date": "2017-10-14",
+    "turns": [
+      {
+        "author": "customer",
+        "text": "don accepted from Amazon it's 6 to 7 days I do a return request but not Currier boy come to take the product I want my refund"
+      },
+      {
+        "author": "brand",
+        "text": "I'm sorry about the pending pick up, did you have a word with our support team? ^MJ"
+      }
+    ]
+  },
+  {
+    "session_no": 3,
+    "date": "2017-10-18",
+    "turns": [
+      {
+        "author": "customer",
+        "text": "cannot accept this kind of Shit from Amazon I am blocked to receive call from our costumer service 😡"
+      },
+      {
+        "author": "brand",
+        "text": "We've responded to your query here: ^HA"
+      }
+    ]
+  }
+]

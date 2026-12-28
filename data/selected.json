@@ -1,0 +1,902 @@
+[
+  {
+    "customer_id": "amazon_323898",
+    "brand": "Amazon",
+    "sessions": 3,
+    "turns": 19,
+    "first_date": "2017-10-13",
+    "last_date": "2017-11-20",
+    "file": "data/conversations/amazon_323898.json"
+  },
+  {
+    "customer_id": "amazon_334894",
+    "brand": "Amazon",
+    "sessions": 3,
+    "turns": 12,
+    "first_date": "2017-10-14",
+    "last_date": "2017-11-13",
+    "file": "data/conversations/amazon_334894.json"
+  },
+  {
+    "customer_id": "amazon_163159",
+    "brand": "Amazon",
+    "sessions": 3,
+    "turns": 26,
+    "first_date": "2017-10-04",
+    "last_date": "2017-11-21",
+    "file": "data/conversations/amazon_163159.json"
+  },
+  {
+    "customer_id": "amazon_151409",
+    "brand": "Amazon",
+    "sessions": 4,
+    "turns": 13,
+    "first_date": "2017-10-02",
+    "last_date": "2017-11-12",
+    "file": "data/conversations/amazon_151409.json"
+  },
+  {
+    "customer_id": "amazon_375674",
+    "brand": "Amazon",
+    "sessions": 3,
+    "turns": 20,
+    "first_date": "2017-10-23",
+    "last_date": "2017-10-28",
+    "file": "data/conversations/amazon_375674.json"
+  },
+  {
+    "customer_id": "amazon_454317",
+    "brand": "Amazon",
+    "sessions": 5,
+    "turns": 43,
+    "first_date": "2017-10-29",
+    "last_date": "2017-11-20",
+    "file": "data/conversations/amazon_454317.json"
+  },
+  {
+    "customer_id": "amazon_191968",
+    "brand": "Amazon",
+    "sessions": 5,
+    "turns": 16,
+    "first_date": "2017-10-07",
+    "last_date": "2017-11-15",
+    "file": "data/conversations/amazon_191968.json"
+  },
+  {
+    "customer_id": "amazon_180621",
+    "brand": "Amazon",
+    "sessions": 3,
+    "turns": 11,
+    "first_date": "2017-10-06",
+    "last_date": "2017-11-04",
+    "file": "data/conversations/amazon_180621.json"
+  },
+  {
+    "customer_id": "amazon_354934",
+    "brand": "Amazon",
+    "sessions": 3,
+    "turns": 16,
+    "first_date": "2017-11-13",
+    "last_date": "2017-11-27",
+    "file": "data/conversations/amazon_354934.json"
+  },
+  {
+    "customer_id": "amazon_232611",
+    "brand": "Amazon",
+    "sessions": 3,
+    "turns": 16,
+    "first_date": "2017-11-04",
+    "last_date": "2017-12-01",
+    "file": "data/conversations/amazon_232611.json"
+  },
+  {
+    "customer_id": "amazon_119617",
+    "brand": "Amazon",
+    "sessions": 3,
+    "turns": 16,
+    "first_date": "2017-11-01",
+    "last_date": "2017-11-21",
+    "file": "data/conversations/amazon_119617.json"
+  },
+  {
+    "customer_id": "amazon_738153",
+    "brand": "Amazon",
+    "sessions": 3,
+    "turns": 8,
+    "first_date": "2017-11-17",
+    "last_date": "2017-11-21",
+    "file": "data/conversations/amazon_738153.json"
+  },
+  {
+    "customer_id": "amazon_146434",
+    "brand": "Amazon",
+    "sessions": 3,
+    "turns": 12,
+    "first_date": "2017-10-09",
+    "last_date": "2017-11-26",
+    "file": "data/conversations/amazon_146434.json"
+  },
+  {
+    "customer_id": "amazon_320042",
+    "brand": "Amazon",
+    "sessions": 3,
+    "turns": 10,
+    "first_date": "2017-09-23",
+    "last_date": "2017-10-13",
+    "file": "data/conversations/amazon_320042.json"
+  },
+  {
+    "customer_id": "amazon_151574",
+    "brand": "Amazon",
+    "sessions": 3,
+    "turns": 12,
+    "first_date": "2017-11-24",
+    "last_date": "2017-12-01",
+    "file": "data/conversations/amazon_151574.json"
+  },
+  {
+    "customer_id": "amazon_120683",
+    "brand": "Amazon",
+    "sessions": 3,
+    "turns": 7,
+    "first_date": "2017-10-10",
+    "last_date": "2017-11-01",
+    "file": "data/conversations/amazon_120683.json"
+  },
+  {
+    "customer_id": "amazon_447816",
+    "brand": "Amazon",
+    "sessions": 3,
+    "turns": 7,
+    "first_date": "2017-10-17",
+    "last_date": "2017-11-08",
+    "file": "data/conversations/amazon_447816.json"
+  },
+  {
+    "customer_id": "amazon_214828",
+    "brand": "Amazon",
+    "sessions": 3,
+    "turns": 7,
+    "first_date": "2017-10-10",
+    "last_date": "2017-10-18",
+    "file": "data/conversations/amazon_214828.json"
+  },
+  {
+    "customer_id": "amazon_174520",
+    "brand": "Amazon",
+    "sessions": 3,
+    "turns": 21,
+    "first_date": "2017-10-05",
+    "last_date": "2017-11-21",
+    "file": "data/conversations/amazon_174520.json"
+  },
+  {
+    "customer_id": "amazon_245391",
+    "brand": "Amazon",
+    "sessions": 3,
+    "turns": 12,
+    "first_date": "2017-10-13",
+    "last_date": "2017-11-21",
+    "file": "data/conversations/amazon_245391.json"
+  },
+  {
+    "customer_id": "apple_240351",
+    "brand": "Apple",
+    "sessions": 4,
+    "turns": 8,
+    "first_date": "2017-11-03",
+    "last_date": "2017-12-02",
+    "file": "data/conversations/apple_240351.json"
+  },
+  {
+    "customer_id": "apple_433377",
+    "brand": "Apple",
+    "sessions": 3,
+    "turns": 12,
+    "first_date": "2017-10-23",
+    "last_date": "2017-11-07",
+    "file": "data/conversations/apple_433377.json"
+  },
+  {
+    "customer_id": "apple_211524",
+    "brand": "Apple",
+    "sessions": 3,
+    "turns": 8,
+    "first_date": "2017-10-05",
+    "last_date": "2017-11-29",
+    "file": "data/conversations/apple_211524.json"
+  },
+  {
+    "customer_id": "apple_133586",
+    "brand": "Apple",
+    "sessions": 3,
+    "turns": 8,
+    "first_date": "2017-10-06",
+    "last_date": "2017-11-27",
+    "file": "data/conversations/apple_133586.json"
+  },
+  {
+    "customer_id": "apple_517083",
+    "brand": "Apple",
+    "sessions": 3,
+    "turns": 8,
+    "first_date": "2017-11-06",
+    "last_date": "2017-11-09",
+    "file": "data/conversations/apple_517083.json"
+  },
+  {
+    "customer_id": "apple_229934",
+    "brand": "Apple",
+    "sessions": 3,
+    "turns": 6,
+    "first_date": "2017-10-06",
+    "last_date": "2017-12-01",
+    "file": "data/conversations/apple_229934.json"
+  },
+  {
+    "customer_id": "apple_173606",
+    "brand": "Apple",
+    "sessions": 4,
+    "turns": 12,
+    "first_date": "2017-09-27",
+    "last_date": "2017-11-08",
+    "file": "data/conversations/apple_173606.json"
+  },
+  {
+    "customer_id": "apple_235820",
+    "brand": "Apple",
+    "sessions": 4,
+    "turns": 8,
+    "first_date": "2017-11-03",
+    "last_date": "2017-12-01",
+    "file": "data/conversations/apple_235820.json"
+  },
+  {
+    "customer_id": "apple_407911",
+    "brand": "Apple",
+    "sessions": 3,
+    "turns": 16,
+    "first_date": "2017-10-25",
+    "last_date": "2017-11-11",
+    "file": "data/conversations/apple_407911.json"
+  },
+  {
+    "customer_id": "apple_136847",
+    "brand": "Apple",
+    "sessions": 3,
+    "turns": 8,
+    "first_date": "2017-10-17",
+    "last_date": "2017-11-29",
+    "file": "data/conversations/apple_136847.json"
+  },
+  {
+    "customer_id": "apple_207664",
+    "brand": "Apple",
+    "sessions": 5,
+    "turns": 13,
+    "first_date": "2017-10-09",
+    "last_date": "2017-11-17",
+    "file": "data/conversations/apple_207664.json"
+  },
+  {
+    "customer_id": "apple_311212",
+    "brand": "Apple",
+    "sessions": 3,
+    "turns": 16,
+    "first_date": "2017-10-12",
+    "last_date": "2017-11-08",
+    "file": "data/conversations/apple_311212.json"
+  },
+  {
+    "customer_id": "apple_192864",
+    "brand": "Apple",
+    "sessions": 7,
+    "turns": 16,
+    "first_date": "2017-10-04",
+    "last_date": "2017-11-23",
+    "file": "data/conversations/apple_192864.json"
+  },
+  {
+    "customer_id": "apple_468429",
+    "brand": "Apple",
+    "sessions": 3,
+    "turns": 6,
+    "first_date": "2017-11-03",
+    "last_date": "2017-11-19",
+    "file": "data/conversations/apple_468429.json"
+  },
+  {
+    "customer_id": "apple_204092",
+    "brand": "Apple",
+    "sessions": 3,
+    "turns": 10,
+    "first_date": "2017-10-08",
+    "last_date": "2017-12-03",
+    "file": "data/conversations/apple_204092.json"
+  },
+  {
+    "customer_id": "apple_187824",
+    "brand": "Apple",
+    "sessions": 3,
+    "turns": 6,
+    "first_date": "2017-10-06",
+    "last_date": "2017-11-29",
+    "file": "data/conversations/apple_187824.json"
+  },
+  {
+    "customer_id": "apple_150219",
+    "brand": "Apple",
+    "sessions": 3,
+    "turns": 9,
+    "first_date": "2017-11-07",
+    "last_date": "2017-11-24",
+    "file": "data/conversations/apple_150219.json"
+  },
+  {
+    "customer_id": "apple_137646",
+    "brand": "Apple",
+    "sessions": 4,
+    "turns": 8,
+    "first_date": "2017-10-29",
+    "last_date": "2017-11-30",
+    "file": "data/conversations/apple_137646.json"
+  },
+  {
+    "customer_id": "apple_207484",
+    "brand": "Apple",
+    "sessions": 3,
+    "turns": 8,
+    "first_date": "2017-10-19",
+    "last_date": "2017-11-04",
+    "file": "data/conversations/apple_207484.json"
+  },
+  {
+    "customer_id": "apple_125169",
+    "brand": "Apple",
+    "sessions": 3,
+    "turns": 7,
+    "first_date": "2017-10-06",
+    "last_date": "2017-11-06",
+    "file": "data/conversations/apple_125169.json"
+  },
+  {
+    "customer_id": "uber_159581",
+    "brand": "Uber",
+    "sessions": 3,
+    "turns": 11,
+    "first_date": "2017-10-09",
+    "last_date": "2017-12-03",
+    "file": "data/conversations/uber_159581.json"
+  },
+  {
+    "customer_id": "uber_284340",
+    "brand": "Uber",
+    "sessions": 4,
+    "turns": 42,
+    "first_date": "2017-10-05",
+    "last_date": "2017-11-23",
+    "file": "data/conversations/uber_284340.json"
+  },
+  {
+    "customer_id": "uber_697486",
+    "brand": "Uber",
+    "sessions": 3,
+    "turns": 7,
+    "first_date": "2017-11-14",
+    "last_date": "2017-11-29",
+    "file": "data/conversations/uber_697486.json"
+  },
+  {
+    "customer_id": "uber_477162",
+    "brand": "Uber",
+    "sessions": 3,
+    "turns": 11,
+    "first_date": "2017-11-04",
+    "last_date": "2017-11-28",
+    "file": "data/conversations/uber_477162.json"
+  },
+  {
+    "customer_id": "uber_354616",
+    "brand": "Uber",
+    "sessions": 3,
+    "turns": 9,
+    "first_date": "2017-10-22",
+    "last_date": "2017-10-30",
+    "file": "data/conversations/uber_354616.json"
+  },
+  {
+    "customer_id": "uber_687978",
+    "brand": "Uber",
+    "sessions": 4,
+    "turns": 12,
+    "first_date": "2017-11-14",
+    "last_date": "2017-11-28",
+    "file": "data/conversations/uber_687978.json"
+  },
+  {
+    "customer_id": "uber_166610",
+    "brand": "Uber",
+    "sessions": 3,
+    "turns": 7,
+    "first_date": "2017-10-16",
+    "last_date": "2017-11-08",
+    "file": "data/conversations/uber_166610.json"
+  },
+  {
+    "customer_id": "uber_449412",
+    "brand": "Uber",
+    "sessions": 3,
+    "turns": 6,
+    "first_date": "2017-10-16",
+    "last_date": "2017-11-10",
+    "file": "data/conversations/uber_449412.json"
+  },
+  {
+    "customer_id": "uber_206984",
+    "brand": "Uber",
+    "sessions": 3,
+    "turns": 11,
+    "first_date": "2017-09-07",
+    "last_date": "2017-10-12",
+    "file": "data/conversations/uber_206984.json"
+  },
+  {
+    "customer_id": "uber_348341",
+    "brand": "Uber",
+    "sessions": 3,
+    "turns": 8,
+    "first_date": "2017-10-13",
+    "last_date": "2017-11-11",
+    "file": "data/conversations/uber_348341.json"
+  },
+  {
+    "customer_id": "uber_369345",
+    "brand": "Uber",
+    "sessions": 3,
+    "turns": 8,
+    "first_date": "2017-10-23",
+    "last_date": "2017-11-16",
+    "file": "data/conversations/uber_369345.json"
+  },
+  {
+    "customer_id": "uber_571772",
+    "brand": "Uber",
+    "sessions": 3,
+    "turns": 6,
+    "first_date": "2017-11-16",
+    "last_date": "2017-12-01",
+    "file": "data/conversations/uber_571772.json"
+  },
+  {
+    "customer_id": "uber_175973",
+    "brand": "Uber",
+    "sessions": 3,
+    "turns": 8,
+    "first_date": "2017-10-12",
+    "last_date": "2017-11-08",
+    "file": "data/conversations/uber_175973.json"
+  },
+  {
+    "customer_id": "uber_231890",
+    "brand": "Uber",
+    "sessions": 4,
+    "turns": 25,
+    "first_date": "2017-11-06",
+    "last_date": "2017-12-01",
+    "file": "data/conversations/uber_231890.json"
+  },
+  {
+    "customer_id": "uber_342792",
+    "brand": "Uber",
+    "sessions": 3,
+    "turns": 17,
+    "first_date": "2017-10-13",
+    "last_date": "2017-11-16",
+    "file": "data/conversations/uber_342792.json"
+  },
+  {
+    "customer_id": "uber_144382",
+    "brand": "Uber",
+    "sessions": 4,
+    "turns": 21,
+    "first_date": "2017-11-22",
+    "last_date": "2017-11-28",
+    "file": "data/conversations/uber_144382.json"
+  },
+  {
+    "customer_id": "uber_390395",
+    "brand": "Uber",
+    "sessions": 4,
+    "turns": 8,
+    "first_date": "2017-10-24",
+    "last_date": "2017-10-30",
+    "file": "data/conversations/uber_390395.json"
+  },
+  {
+    "customer_id": "uber_370240",
+    "brand": "Uber",
+    "sessions": 3,
+    "turns": 8,
+    "first_date": "2017-10-15",
+    "last_date": "2017-11-16",
+    "file": "data/conversations/uber_370240.json"
+  },
+  {
+    "customer_id": "uber_263671",
+    "brand": "Uber",
+    "sessions": 3,
+    "turns": 15,
+    "first_date": "2017-10-17",
+    "last_date": "2017-11-15",
+    "file": "data/conversations/uber_263671.json"
+  },
+  {
+    "customer_id": "uber_191228",
+    "brand": "Uber",
+    "sessions": 3,
+    "turns": 6,
+    "first_date": "2017-10-05",
+    "last_date": "2017-10-09",
+    "file": "data/conversations/uber_191228.json"
+  },
+  {
+    "customer_id": "spotify_587970",
+    "brand": "Spotify",
+    "sessions": 4,
+    "turns": 8,
+    "first_date": "2017-10-06",
+    "last_date": "2017-11-16",
+    "file": "data/conversations/spotify_587970.json"
+  },
+  {
+    "customer_id": "spotify_301345",
+    "brand": "Spotify",
+    "sessions": 3,
+    "turns": 9,
+    "first_date": "2017-06-06",
+    "last_date": "2017-10-07",
+    "file": "data/conversations/spotify_301345.json"
+  },
+  {
+    "customer_id": "spotify_145028",
+    "brand": "Spotify",
+    "sessions": 3,
+    "turns": 17,
+    "first_date": "2017-10-09",
+    "last_date": "2017-10-16",
+    "file": "data/conversations/spotify_145028.json"
+  },
+  {
+    "customer_id": "spotify_629760",
+    "brand": "Spotify",
+    "sessions": 3,
+    "turns": 6,
+    "first_date": "2017-09-08",
+    "last_date": "2017-11-22",
+    "file": "data/conversations/spotify_629760.json"
+  },
+  {
+    "customer_id": "spotify_177704",
+    "brand": "Spotify",
+    "sessions": 4,
+    "turns": 13,
+    "first_date": "2017-10-05",
+    "last_date": "2017-10-20",
+    "file": "data/conversations/spotify_177704.json"
+  },
+  {
+    "customer_id": "spotify_156312",
+    "brand": "Spotify",
+    "sessions": 3,
+    "turns": 7,
+    "first_date": "2017-11-17",
+    "last_date": "2017-11-24",
+    "file": "data/conversations/spotify_156312.json"
+  },
+  {
+    "customer_id": "spotify_507557",
+    "brand": "Spotify",
+    "sessions": 3,
+    "turns": 12,
+    "first_date": "2017-11-06",
+    "last_date": "2017-11-19",
+    "file": "data/conversations/spotify_507557.json"
+  },
+  {
+    "customer_id": "spotify_472000",
+    "brand": "Spotify",
+    "sessions": 3,
+    "turns": 14,
+    "first_date": "2017-10-31",
+    "last_date": "2017-11-20",
+    "file": "data/conversations/spotify_472000.json"
+  },
+  {
+    "customer_id": "spotify_507853",
+    "brand": "Spotify",
+    "sessions": 6,
+    "turns": 14,
+    "first_date": "2017-11-06",
+    "last_date": "2017-11-28",
+    "file": "data/conversations/spotify_507853.json"
+  },
+  {
+    "customer_id": "spotify_232376",
+    "brand": "Spotify",
+    "sessions": 3,
+    "turns": 6,
+    "first_date": "2017-10-09",
+    "last_date": "2017-12-01",
+    "file": "data/conversations/spotify_232376.json"
+  },
+  {
+    "customer_id": "spotify_147346",
+    "brand": "Spotify",
+    "sessions": 4,
+    "turns": 8,
+    "first_date": "2017-10-14",
+    "last_date": "2017-11-24",
+    "file": "data/conversations/spotify_147346.json"
+  },
+  {
+    "customer_id": "spotify_117529",
+    "brand": "Spotify",
+    "sessions": 3,
+    "turns": 6,
+    "first_date": "2017-10-29",
+    "last_date": "2017-11-05",
+    "file": "data/conversations/spotify_117529.json"
+  },
+  {
+    "customer_id": "spotify_316439",
+    "brand": "Spotify",
+    "sessions": 3,
+    "turns": 17,
+    "first_date": "2017-11-05",
+    "last_date": "2017-11-28",
+    "file": "data/conversations/spotify_316439.json"
+  },
+  {
+    "customer_id": "spotify_387828",
+    "brand": "Spotify",
+    "sessions": 3,
+    "turns": 6,
+    "first_date": "2017-10-25",
+    "last_date": "2017-11-02",
+    "file": "data/conversations/spotify_387828.json"
+  },
+  {
+    "customer_id": "spotify_152929",
+    "brand": "Spotify",
+    "sessions": 4,
+    "turns": 14,
+    "first_date": "2017-10-07",
+    "last_date": "2017-10-19",
+    "file": "data/conversations/spotify_152929.json"
+  },
+  {
+    "customer_id": "spotify_332808",
+    "brand": "Spotify",
+    "sessions": 3,
+    "turns": 8,
+    "first_date": "2017-10-16",
+    "last_date": "2017-10-23",
+    "file": "data/conversations/spotify_332808.json"
+  },
+  {
+    "customer_id": "spotify_292361",
+    "brand": "Spotify",
+    "sessions": 3,
+    "turns": 6,
+    "first_date": "2017-11-04",
+    "last_date": "2017-11-17",
+    "file": "data/conversations/spotify_292361.json"
+  },
+  {
+    "customer_id": "spotify_278581",
+    "brand": "Spotify",
+    "sessions": 3,
+    "turns": 6,
+    "first_date": "2017-11-11",
+    "last_date": "2017-11-23",
+    "file": "data/conversations/spotify_278581.json"
+  },
+  {
+    "customer_id": "spotify_199661",
+    "brand": "Spotify",
+    "sessions": 3,
+    "turns": 8,
+    "first_date": "2017-10-07",
+    "last_date": "2017-10-14",
+    "file": "data/conversations/spotify_199661.json"
+  },
+  {
+    "customer_id": "spotify_177340",
+    "brand": "Spotify",
+    "sessions": 3,
+    "turns": 8,
+    "first_date": "2017-10-05",
+    "last_date": "2017-11-26",
+    "file": "data/conversations/spotify_177340.json"
+  },
+  {
+    "customer_id": "delta_192534",
+    "brand": "Delta",
+    "sessions": 3,
+    "turns": 6,
+    "first_date": "2017-10-07",
+    "last_date": "2017-10-21",
+    "file": "data/conversations/delta_192534.json"
+  },
+  {
+    "customer_id": "delta_249310",
+    "brand": "Delta",
+    "sessions": 3,
+    "turns": 8,
+    "first_date": "2017-11-07",
+    "last_date": "2017-12-02",
+    "file": "data/conversations/delta_249310.json"
+  },
+  {
+    "customer_id": "delta_334701",
+    "brand": "Delta",
+    "sessions": 5,
+    "turns": 15,
+    "first_date": "2017-10-20",
+    "last_date": "2017-11-21",
+    "file": "data/conversations/delta_334701.json"
+  },
+  {
+    "customer_id": "delta_288499",
+    "brand": "Delta",
+    "sessions": 3,
+    "turns": 10,
+    "first_date": "2017-10-29",
+    "last_date": "2017-11-23",
+    "file": "data/conversations/delta_288499.json"
+  },
+  {
+    "customer_id": "delta_366952",
+    "brand": "Delta",
+    "sessions": 3,
+    "turns": 22,
+    "first_date": "2017-10-13",
+    "last_date": "2017-10-24",
+    "file": "data/conversations/delta_366952.json"
+  },
+  {
+    "customer_id": "delta_322394",
+    "brand": "Delta",
+    "sessions": 4,
+    "turns": 17,
+    "first_date": "2017-10-20",
+    "last_date": "2017-11-08",
+    "file": "data/conversations/delta_322394.json"
+  },
+  {
+    "customer_id": "delta_118263",
+    "brand": "Delta",
+    "sessions": 3,
+    "turns": 8,
+    "first_date": "2017-11-01",
+    "last_date": "2017-11-07",
+    "file": "data/conversations/delta_118263.json"
+  },
+  {
+    "customer_id": "delta_158129",
+    "brand": "Delta",
+    "sessions": 3,
+    "turns": 16,
+    "first_date": "2017-10-01",
+    "last_date": "2017-10-13",
+    "file": "data/conversations/delta_158129.json"
+  },
+  {
+    "customer_id": "delta_167488",
+    "brand": "Delta",
+    "sessions": 4,
+    "turns": 13,
+    "first_date": "2017-11-13",
+    "last_date": "2017-12-01",
+    "file": "data/conversations/delta_167488.json"
+  },
+  {
+    "customer_id": "delta_182412",
+    "brand": "Delta",
+    "sessions": 4,
+    "turns": 26,
+    "first_date": "2017-10-07",
+    "last_date": "2017-10-29",
+    "file": "data/conversations/delta_182412.json"
+  },
+  {
+    "customer_id": "delta_156910",
+    "brand": "Delta",
+    "sessions": 3,
+    "turns": 7,
+    "first_date": "2017-10-14",
+    "last_date": "2017-11-01",
+    "file": "data/conversations/delta_156910.json"
+  },
+  {
+    "customer_id": "delta_324273",
+    "brand": "Delta",
+    "sessions": 3,
+    "turns": 7,
+    "first_date": "2017-10-20",
+    "last_date": "2017-11-16",
+    "file": "data/conversations/delta_324273.json"
+  },
+  {
+    "customer_id": "delta_516016",
+    "brand": "Delta",
+    "sessions": 3,
+    "turns": 16,
+    "first_date": "2017-10-15",
+    "last_date": "2017-10-19",
+    "file": "data/conversations/delta_516016.json"
+  },
+  {
+    "customer_id": "delta_191031",
+    "brand": "Delta",
+    "sessions": 3,
+    "turns": 6,
+    "first_date": "2017-10-07",
+    "last_date": "2017-10-18",
+    "file": "data/conversations/delta_191031.json"
+  },
+  {
+    "customer_id": "delta_402946",
+    "brand": "Delta",
+    "sessions": 3,
+    "turns": 6,
+    "first_date": "2017-10-16",
+    "last_date": "2017-10-25",
+    "file": "data/conversations/delta_402946.json"
+  },
+  {
+    "customer_id": "delta_187964",
+    "brand": "Delta",
+    "sessions": 3,
+    "turns": 11,
+    "first_date": "2017-10-06",
+    "last_date": "2017-10-16",
+    "file": "data/conversations/delta_187964.json"
+  },
+  {
+    "customer_id": "delta_143228",
+    "brand": "Delta",
+    "sessions": 3,
+    "turns": 16,
+    "first_date": "2017-10-10",
+    "last_date": "2017-11-23",
+    "file": "data/conversations/delta_143228.json"
+  },
+  {
+    "customer_id": "delta_335779",
+    "brand": "Delta",
+    "sessions": 3,
+    "turns": 6,
+    "first_date": "2017-10-20",
+    "last_date": "2017-10-22",
+    "file": "data/conversations/delta_335779.json"
+  },
+  {
+    "customer_id": "delta_389344",
+    "brand": "Delta",
+    "sessions": 3,
+    "turns": 6,
+    "first_date": "2017-10-24",
+    "last_date": "2017-10-27",
+    "file": "data/conversations/delta_389344.json"
+  },
+  {
+    "customer_id": "delta_163498",
+    "brand": "Delta",
+    "sessions": 7,
+    "turns": 22,
+    "first_date": "2017-10-04",
+    "last_date": "2017-11-13",
+    "file": "data/conversations/delta_163498.json"
+  }
+]

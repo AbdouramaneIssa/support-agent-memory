@@ -1,0 +1,204 @@
+[
+  {
+    "session_no": 1,
+    "date": "2017-10-29",
+    "turns": [
+      {
+        "author": "customer",
+        "text": "I am a Prime member but Amazon echo purchase gives me another 1year so will that be applicable after my current one expires?"
+      },
+      {
+        "author": "brand",
+        "text": "Yes, you will be eligible for 1 year prime membership post your expiry of current plan. ^RW"
+      },
+      {
+        "author": "customer",
+        "text": "My shows expected to be received between Oct 30 to Nov 1st & it's not shipped yet. you sure u can make it? 🤔"
+      },
+      {
+        "author": "brand",
+        "text": "We're very positive the order will be delivered within the given time frame, Hardeep. Do keep us posted. ^HD"
+      },
+      {
+        "author": "customer",
+        "text": "That's almost my initials too.- H.D. 😁"
+      },
+      {
+        "author": "customer",
+        "text": "Just that has been absolutely shit and ruined my Diwali purchases so I am having #trustissues 😒"
+      },
+      {
+        "author": "brand",
+        "text": "Well, that's an amazing co-incidence! :D From one HD to another, I'm positive the order will be delivered on time! :D ^HD"
+      },
+      {
+        "author": "customer",
+        "text": "Cool HD.. I Must trust another HD then. Let's hope the experience is better than ..will keep you posted for sure. #FingersCrossed"
+      },
+      {
+        "author": "brand",
+        "text": "Haha, sure! Do keep us posted! I'll be waiting for you reply. :) ^HD"
+      },
+      {
+        "author": "customer",
+        "text": "Dude HD we are already a day behind now 😞"
+      },
+      {
+        "author": "brand",
+        "text": "Totally understand that! Think we'll have to wait till the estimates provided ! The package would be delivered by then. ^CA"
+      },
+      {
+        "author": "customer",
+        "text": "So won't make free calls like USA one? Is it ?? And when is coming?"
+      },
+      {
+        "author": "brand",
+        "text": "Here's the Alexa Skills Guide: Amazon Prime Music will be available to Prime (1/2) ^GS"
+      },
+      {
+        "author": "brand",
+        "text": "Members exclusively on echo devices starting 31st October. (2/2) ^GS"
+      },
+      {
+        "author": "customer",
+        "text": "What about no contacts or calls and no implementation of for music Service integration?🤦"
+      },
+      {
+        "author": "customer",
+        "text": "So no answer to lack of calls and contacts means you are avoiding that?😒😒"
+      },
+      {
+        "author": "brand",
+        "text": "Any updates will be listed on the Echo page. Please stay tuned. ^HK"
+      },
+      {
+        "author": "customer",
+        "text": "updates is an altogether another thing. Feature parity in different markets/countries is another."
+      },
+      {
+        "author": "customer",
+        "text": "the Skill is not enabled in India. SERIOUSLY? just English (US) and DE"
+      },
+      {
+        "author": "brand",
+        "text": "We do have certain smart lighting features available, Hardeep. For more info: ^HD"
+      },
+      {
+        "author": "customer",
+        "text": "Yes but I have installed & I don't see why it's not available in India. It doesn't make sense. I won't buy new lights just 4 u."
+      },
+      {
+        "author": "customer",
+        "text": "HD dude, this is unfair ... Why would u make the device so crippled. No calls, no contacts, not even all the skills. Not happy"
+      },
+      {
+        "author": "brand",
+        "text": "I understand your concern, Hardeep. I'll forward your feedback to the team concerned for review. ^HD"
+      }
+    ]
+  },
+  {
+    "session_no": 2,
+    "date": "2017-11-02",
+    "turns": [
+      {
+        "author": "customer",
+        "text": "can u guys help me change the country to India from USA I tried & failed."
+      },
+      {
+        "author": "brand",
+        "text": "We'll definitely look into this. Please contact our support team here: and we'd be glad to help you. ^OS"
+      },
+      {
+        "author": "customer",
+        "text": "is Alexa calling coming to India?"
+      },
+      {
+        "author": "brand",
+        "text": "As of now, we don't have a confirmation on this. Stay tuned and you have a good day. ^RS"
+      }
+    ]
+  },
+  {
+    "session_no": 3,
+    "date": "2017-11-13",
+    "turns": [
+      {
+        "author": "customer",
+        "text": "SanDisk Ultra MicroSDHC 32GB UHS-I Class 10 Memory Card With Adapter (Upto 80mbps Speed) I could order just 1 instead of 2. Same issue with another order where maximum allowed per person is 5 nos. Of camera & I could order just 1."
+      },
+      {
+        "author": "brand",
+        "text": "Apologies for the inconvenience. Did you happen to report this to our support team? If you haven't, please contact us here: so we can assist you.^PJ"
+      },
+      {
+        "author": "customer",
+        "text": "You need to stop treating Indians like second class citizens because its not working for a lot of lightning deals I found one more & there's no option to call. What Fucking Bullshit."
+      },
+      {
+        "author": "brand",
+        "text": "Apologies for the inconvenience. Could you please confirm if you have contacted our support team using the link provided earlier? ^RI"
+      },
+      {
+        "author": "customer",
+        "text": "I have contacted them & they were not so helpful. telling me that \"Lightning deal\"has an issue and they will pass it on to escalate it. How is this helpful?"
+      }
+    ]
+  },
+  {
+    "session_no": 4,
+    "date": "2017-11-15",
+    "turns": [
+      {
+        "author": "customer",
+        "text": "there's problem adding money to #Amazonpay . What's up"
+      },
+      {
+        "author": "brand",
+        "text": "I'm sorry for the inconvenience, Hardeep. Please report this to our support team here: and we'll look into this. Please don't provide your details, we consider it personal information. Our Twitter page is visible to public. ^MK"
+      },
+      {
+        "author": "customer",
+        "text": "If I have to provide details here and at other places, what's the use of reporting things on Twitter in the 1st place"
+      },
+      {
+        "author": "brand",
+        "text": "We cannot access your account from social media for security purposes. Please contact us from the link provided earlier and we'll check the status of your order. ^NR"
+      },
+      {
+        "author": "customer",
+        "text": "I am informed that it's an ongoing issue and a lot of customers are facing this issue. The concerned team is already aware and working on it so they expect this to be resolved in next 24 hours."
+      },
+      {
+        "author": "customer",
+        "text": "they did not need any information from my end to tell me about an issue that is affecting lot of customers ..so this is something very generic information, not account specific."
+      },
+      {
+        "author": "brand",
+        "text": "I get your concern. I request you to wait for the requested time frame. Do keep us posted if the issue still persists.^HS"
+      }
+    ]
+  },
+  {
+    "session_no": 5,
+    "date": "2017-11-20",
+    "turns": [
+      {
+        "author": "customer",
+        "text": "Any Black Friday deals in India?"
+      },
+      {
+        "author": "brand",
+        "text": "Black Friday sale isn't available in India. ^NR"
+      },
+      {
+        "author": "customer",
+        "text": "You should definitely make it available people..like really"
+      },
+      {
+        "author": "brand",
+        "text": "I'll share your feedback about this internally for review. ^NR"
+      }
+    ]
+  }
+]

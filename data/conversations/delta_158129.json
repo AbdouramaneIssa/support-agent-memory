@@ -1,0 +1,84 @@
+[
+  {
+    "session_no": 1,
+    "date": "2017-10-01",
+    "turns": [
+      {
+        "author": "customer",
+        "text": "Injured by a TV at 35,000 feet--when your flight goes massively wrong. #flying #Delta #flight"
+      },
+      {
+        "author": "brand",
+        "text": "Oh my! Are you alright? What happened? *TAC"
+      },
+      {
+        "author": "customer",
+        "text": "On top of the injury, haven't heard back from"
+      },
+      {
+        "author": "brand",
+        "text": "Hello, Rebecca. Sorry to hear. Was a report filed concerning this experience? *ARD"
+      }
+    ]
+  },
+  {
+    "session_no": 2,
+    "date": "2017-10-04",
+    "turns": [
+      {
+        "author": "customer",
+        "text": ". still hasn't returned my call. After waiting at the gate I was told the flight crew was filing a report, but they had 24 hours. 👎🏻"
+      },
+      {
+        "author": "brand",
+        "text": "Hi Rebecca, how may I assist you? I am so sorry no one has responded. *TJM"
+      },
+      {
+        "author": "customer",
+        "text": "It would help if someone from called me back. If you somehow can't find a record of the accident, dm for my mobile."
+      },
+      {
+        "author": "brand",
+        "text": "Please follow/DM. *HCK"
+      },
+      {
+        "author": "brand",
+        "text": "Hello Rebecca, We truly apologize for the inconvenience. *HCK"
+      },
+      {
+        "author": "brand",
+        "text": "Upon filing the claim it could take up to 45 days for our Customer Care Team to respond. *HCK"
+      },
+      {
+        "author": "brand",
+        "text": "This is due to the volume of existing cases that are being handled currently. *HCK"
+      },
+      {
+        "author": "brand",
+        "text": "If you would give me your confirmation, ticket and flight number, email address, phone number, case number. *HCK"
+      },
+      {
+        "author": "brand",
+        "text": "I will send a message directly to Customer Care for someone to contact you as soon as the possibly can. *HCK"
+      },
+      {
+        "author": "brand",
+        "text": "Thanks for reaching out to Twitter for assistance. *HCK"
+      }
+    ]
+  },
+  {
+    "session_no": 3,
+    "date": "2017-10-13",
+    "turns": [
+      {
+        "author": "customer",
+        "text": "Still haven't been contacted."
+      },
+      {
+        "author": "brand",
+        "text": "Rebecca, I am so sorry for the tough time you're having with the issue being resolved. Please contact them at 1-800-455-2720. *HPL"
+      }
+    ]
+  }
+]

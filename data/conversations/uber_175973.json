@@ -1,0 +1,52 @@
+[
+  {
+    "session_no": 1,
+    "date": "2017-10-12",
+    "turns": [
+      {
+        "author": "customer",
+        "text": "I had an issue with navigation tonight that resulted in the customer cancelling the ride because he got frustrated."
+      },
+      {
+        "author": "brand",
+        "text": "We're here to help! Send us a note here, and our team will be in touch."
+      },
+      {
+        "author": "customer",
+        "text": "Message sent"
+      }
+    ]
+  },
+  {
+    "session_no": 2,
+    "date": "2017-10-14",
+    "turns": [
+      {
+        "author": "customer",
+        "text": "I was in an accident while picking up a passenger please help"
+      },
+      {
+        "author": "brand",
+        "text": "Oh no! Thanks for bringing this to our attention. DM us your account email along with details for assistance."
+      }
+    ]
+  },
+  {
+    "session_no": 3,
+    "date": "2017-11-08",
+    "turns": [
+      {
+        "author": "customer",
+        "text": "I've been online for over 30 minutes with no ride requests and already restarted the app"
+      },
+      {
+        "author": "brand",
+        "text": "We're here to help! Please write in at and we'll be happy to look into it for you!"
+      },
+      {
+        "author": "customer",
+        "text": "As soon as I said something I started getting requests"
+      }
+    ]
+  }
+]

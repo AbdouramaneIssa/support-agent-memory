@@ -4,6 +4,7 @@ data/raw/
 # Generated databases
 *.db
 chroma_db/
+evaluation/.cache/
 
 # Secrets
 .env

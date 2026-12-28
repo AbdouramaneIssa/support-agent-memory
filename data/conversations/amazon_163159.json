@@ -1,0 +1,124 @@
+[
+  {
+    "session_no": 1,
+    "date": "2017-10-04",
+    "turns": [
+      {
+        "author": "customer",
+        "text": "Me parece muy mal que haya pedido una figura en agosto me ponga que llegue el dia 16 - 26 y aun no llegue muy mal muy descontentocon"
+      },
+      {
+        "author": "brand",
+        "text": "Lamento el contratiempo, ★Eriic10HD✤. ¿El pedido ha sido enviado por Amazon o un vendedor en nuestra página? ^JQ"
+      },
+      {
+        "author": "customer",
+        "text": "Lo pusimos desde la pagina web de mazon y desde los vendedores de bandai"
+      },
+      {
+        "author": "brand",
+        "text": "¿Has entrado en contacto con el vendedor para indicarle lo sucedido? ^JQ"
+      },
+      {
+        "author": "customer",
+        "text": "Y ponia que estaba en camino y luego lo habian reiniciado y ponia que estaba de 0 el camino"
+      },
+      {
+        "author": "brand",
+        "text": "Puedes reportar lo sucedido con nuestro Servicio de atención al cliente ( ^HC"
+      },
+      {
+        "author": "customer",
+        "text": "Muchas gracias por la atencion"
+      },
+      {
+        "author": "brand",
+        "text": "Con mucho gusto, estamos para servirte. ^JQ"
+      }
+    ]
+  },
+  {
+    "session_no": 2,
+    "date": "2017-11-20",
+    "turns": [
+      {
+        "author": "customer",
+        "text": "Amazon el blackfriday que teneis afecta a todo tipo de objetos? Porque yo queria cojerme alguna figura de estas y no esta en oferta como va eso de blackfriday en amazon?"
+      },
+      {
+        "author": "brand",
+        "text": "Black Friday es el 24 de noviembre, en este enlace puedes ver más detalles: ^AR"
+      },
+      {
+        "author": "customer",
+        "text": "Osea entonces da igual de donde sea el producto por ejemplo si es japon se podra en oferta no?"
+      },
+      {
+        "author": "brand",
+        "text": "Las ofertas se encuentran en el enlace que te enviamos ^AR"
+      },
+      {
+        "author": "customer",
+        "text": "Si yo pido una figura de one piece que viene de japon se pondra en oferta? Se pondra en oferta todos los productos de amazon¿¿?"
+      },
+      {
+        "author": "brand",
+        "text": "Hola Eriic10HD. Las promociones por lo general dependen del vendedor de los productos. Podrías indicarme ¿ el vendedor del producto que deseas es Amazon o es un Vender Externo? ^DQ"
+      },
+      {
+        "author": "customer",
+        "text": "Es que creo que es externo pero no lo se exactamente aqui te adjunto la imagen"
+      },
+      {
+        "author": "customer",
+        "text": "Contestame porfavor es que quiero saber si me pillo esta figura o no porque vale bastante cara y sin el descuento pues quiza no me pillo"
+      },
+      {
+        "author": "brand",
+        "text": "Lamento la demora, en ese caso te recomendamos que contactes directamente con el vendedor y aclares tu duda sobre las promociones que tenga para este Viernes Negro. Puedes ingresar a este enlace para saber como contactar al vendedor: ^DQ"
+      }
+    ]
+  },
+  {
+    "session_no": 3,
+    "date": "2017-11-21",
+    "turns": [
+      {
+        "author": "customer",
+        "text": "Resulta que quiero una figura de one piece y los creadores son de japon y la traen aqui pero no se si se les pondra la oferta de black friday y me gustaria que supieseis si la pondran la empresa se llama banpresto y ya se lo he preguntado y no me responden"
+      },
+      {
+        "author": "brand",
+        "text": "Hola Eriic, de momento no contamos con esta información. Te sugiero estar al tanto de las novedades en el Sitio Web :) ^VL"
+      },
+      {
+        "author": "customer",
+        "text": "Que sitio web? El de banpresto?"
+      },
+      {
+        "author": "brand",
+        "text": "Nuestro Sitio Web y Redes Sociales para estar al tanto de las novedades de Black Friday :) ^VL"
+      },
+      {
+        "author": "customer",
+        "text": "De acuerdo. Gracias por la atencion <3"
+      },
+      {
+        "author": "brand",
+        "text": "Con gusto Eriic <3 ^VL"
+      },
+      {
+        "author": "customer",
+        "text": "Alguna vez banpresto ha rebajado sus figuras en un blackfriday? Es que me interesa un figura pero quiero saber si estara en oferta"
+      },
+      {
+        "author": "brand",
+        "text": "¡Hola ☀Eriic10HD☁! Por el momento no tenemos información al respecto pero te invito a estar al tanto. ☺️ ^AD"
+      },
+      {
+        "author": "customer",
+        "text": "No podeis saber si ha estado en rebajas en algun black friday de vuestra pagina de amazon"
+      }
+    ]
+  }
+]

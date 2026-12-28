@@ -1,0 +1,56 @@
+[
+  {
+    "session_no": 1,
+    "date": "2017-11-07",
+    "turns": [
+      {
+        "author": "customer",
+        "text": "What I️ wish I️ knew is why this effen update fcuked up my 📱"
+      },
+      {
+        "author": "brand",
+        "text": "DM us some details on what you’re noticing with your iPhone. We’ll meet you there so we can work together to fix it."
+      },
+      {
+        "author": "customer",
+        "text": "This is for ; I️ am typing the letter I️ and it I️s all effed up. I️ want to thank you for the I️phone update that did this for me. I️ know you set me a ‘fix’ but I️ don’t believe I️t I️s working correctly. Perhaps I️f I️ just send you this annoying note."
+      },
+      {
+        "author": "brand",
+        "text": "We'd like to look into this further with you. Could you please send us DM so we can continue?"
+      },
+      {
+        "author": "customer",
+        "text": ". we have DMd and I️ have the ‘work around’ that asks me to do my own fix. I️ ask you to fix. I️ guess I️ am old school; customer service does not mean customer does the service. I️ would welcome your fix."
+      }
+    ]
+  },
+  {
+    "session_no": 2,
+    "date": "2017-11-13",
+    "turns": [
+      {
+        "author": "customer",
+        "text": "It’s OFFICIAL! I️ do not love this OS update! Aside from slow reaction time and inadvertent typos (hello, “I️”!), it sucks down power like #JoeyChestnut on July 4. #NeedAFixForTheFix"
+      },
+      {
+        "author": "brand",
+        "text": "We're here to help. We released an update created to address this issue. Backup your iPhone and update following these steps:"
+      }
+    ]
+  },
+  {
+    "session_no": 3,
+    "date": "2017-11-24",
+    "turns": [
+      {
+        "author": "customer",
+        "text": "I have been awake 35 minutes. I’ve used my iPhone during that time, checking news and social media. It started with 100-percent power and now has 66 percent. This ‘great, new’ upgrade MUST be reason for power suck, right? Now, 65 percent..."
+      },
+      {
+        "author": "brand",
+        "text": "Let's take a look at your iPhone's battery together. DM us more info, including which model of iPhone you're using and which exact version of the operating system it's running, and we'll get started."
+      }
+    ]
+  }
+]

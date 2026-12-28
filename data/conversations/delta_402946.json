@@ -1,0 +1,44 @@
+[
+  {
+    "session_no": 1,
+    "date": "2017-10-16",
+    "turns": [
+      {
+        "author": "customer",
+        "text": "How long will I need to wait for PREMIUM SELECT to become available on flights to Europe? I demand comfort!"
+      },
+      {
+        "author": "brand",
+        "text": "We appreciate your feedback and we will pass it along to our Leadership team, Chris. *ALA"
+      }
+    ]
+  },
+  {
+    "session_no": 2,
+    "date": "2017-10-18",
+    "turns": [
+      {
+        "author": "customer",
+        "text": "Can you confirm that DCA and ORD shuttles are moving from Marine Air Terminal to Terminals C-D at ?"
+      },
+      {
+        "author": "brand",
+        "text": "I have seen that rumor in the past but nothing firm as of yet. We sure thank you for checking with us. *HRO"
+      }
+    ]
+  },
+  {
+    "session_no": 3,
+    "date": "2017-10-25",
+    "turns": [
+      {
+        "author": "customer",
+        "text": "Looks like Platinum Medallion on next year. I guess four flights to Europe will do that for you."
+      },
+      {
+        "author": "brand",
+        "text": "Congratulations, in advance! Thank you for your continued loyalty. Have a day! *HPF"
+      }
+    ]
+  }
+]

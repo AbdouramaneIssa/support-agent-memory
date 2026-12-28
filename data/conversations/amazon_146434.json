@@ -1,0 +1,68 @@
+[
+  {
+    "session_no": 1,
+    "date": "2017-10-09",
+    "turns": [
+      {
+        "author": "customer",
+        "text": "Hats off to poor and shoddy Amazon Transport Service, My return pickup cancelled thrice even after assurance by Customer Care"
+      },
+      {
+        "author": "brand",
+        "text": "Apologies for the stretch with your pick up, Pradeep. Please fill up this form: We'll check. ^HK"
+      }
+    ]
+  },
+  {
+    "session_no": 2,
+    "date": "2017-11-24",
+    "turns": [
+      {
+        "author": "customer",
+        "text": "Item with MRP of Rs 320 being sold at Rs 340 in Amazon Fulfilled item, fully violating Government policy of pricing. And you have courage to call it discounted price. Unethical and cheating?"
+      },
+      {
+        "author": "brand",
+        "text": "The M.R.P. displayed for products on our website represents the full retail price listed on the product itself as shared by Manufacturers, Distributors or Sellers. Please refer here: for more information on pricing. ^AP"
+      },
+      {
+        "author": "customer",
+        "text": "Again a lie. The product was manufactred much earlier and MRP printed is 320. Amount charged now is 340 in full violation. Wish you see the pics. You dont even acknowledge."
+      },
+      {
+        "author": "brand",
+        "text": "I get your concern. Kindly get in touch with our support team here: so that we can assist you accordingly. ^MN"
+      },
+      {
+        "author": "customer",
+        "text": "No need for assistance. I have returned the product and lodged the complaint with Consumer Affairs Ministry. Thisbis just to warn others not to allow themselves cheated. Thanks"
+      },
+      {
+        "author": "brand",
+        "text": "Apologies for the inconvenience you've faced with the issue. I've noted your comments and have forwarded your feedback internally. ^PJ"
+      }
+    ]
+  },
+  {
+    "session_no": 3,
+    "date": "2017-11-26",
+    "turns": [
+      {
+        "author": "customer",
+        "text": "Your seller is charging more than MRP and you dont take action. I have submitted the review twice for benefit if othets but you are not allowing it. Have you any ethics left?"
+      },
+      {
+        "author": "brand",
+        "text": "Pricing and offers are decision of the sellers. Reviews are not posted if they do not meet the guidelines, you may check the review guidelines here: ^VH"
+      },
+      {
+        "author": "customer",
+        "text": "Under the rules, no one can charge more than MRP. Dont side with unethical sellers. This is not jungle raj."
+      },
+      {
+        "author": "brand",
+        "text": "Please allow our team to look into this for you. Kindly get in touch with our support team here: so that we can assist you accordingly. ^MN"
+      }
+    ]
+  }
+]

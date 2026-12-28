@@ -1,0 +1,64 @@
+[
+  {
+    "session_no": 1,
+    "date": "2017-10-06",
+    "turns": [
+      {
+        "author": "customer",
+        "text": "Hello. I just wanted to double check, but we can pay and upgrade to Comfort anytime before our flight, right?"
+      },
+      {
+        "author": "brand",
+        "text": "You may purchase an upgrade at least 3 hrs prior to flight departure providing that Comfort + seats are available. *ALS"
+      },
+      {
+        "author": "customer",
+        "text": "Thank you!!"
+      },
+      {
+        "author": "brand",
+        "text": "On behalf of *ALS, you are most welcome! *ASK"
+      }
+    ]
+  },
+  {
+    "session_no": 2,
+    "date": "2017-10-10",
+    "turns": [
+      {
+        "author": "customer",
+        "text": "Hi! Is there no way to hold a price on I know other airlines have that option."
+      },
+      {
+        "author": "brand",
+        "text": "Hi, Brie. There is no way to hold a price but after your purchase with us, you have a 24-hour risk free cancellation. *ALA"
+      }
+    ]
+  },
+  {
+    "session_no": 3,
+    "date": "2017-10-16",
+    "turns": [
+      {
+        "author": "customer",
+        "text": "Hi! We flew w/ Comfort & loved it last year & I just want to double check it's still $90 per person, per leg of the flight. Thanks!"
+      },
+      {
+        "author": "brand",
+        "text": "Hi, Brie. Fares are dynamic and subject to availability as well as dates of travel and booking. *ASK"
+      },
+      {
+        "author": "brand",
+        "text": "will always be the best resource for live pricing and availability. *ASK"
+      },
+      {
+        "author": "customer",
+        "text": "Okay, I'll see there. Thanks!!"
+      },
+      {
+        "author": "brand",
+        "text": "You are most welcome. Thank you so much for tweeting us today. *AOS"
+      }
+    ]
+  }
+]

@@ -1,0 +1,52 @@
+[
+  {
+    "session_no": 1,
+    "date": "2017-10-13",
+    "turns": [
+      {
+        "author": "customer",
+        "text": "has the pickup zone at Akron Canton Airport changed? I see cars in 2 locations. Want to make sure I'm in que"
+      },
+      {
+        "author": "brand",
+        "text": "Thanks for reaching out, Anthony. Please send us a message along with some details here: so we can follow up."
+      }
+    ]
+  },
+  {
+    "session_no": 2,
+    "date": "2017-10-21",
+    "turns": [
+      {
+        "author": "customer",
+        "text": "greed is going to be your undoing when you have no one who will drive for you anymore. you're taking WAY too much of fares"
+      },
+      {
+        "author": "brand",
+        "text": "Here to help! Please provide us more specific details regarding your concern so we can further assist."
+      }
+    ]
+  },
+  {
+    "session_no": 3,
+    "date": "2017-11-11",
+    "turns": [
+      {
+        "author": "customer",
+        "text": "I want to opt out of Uber Eats"
+      },
+      {
+        "author": "brand",
+        "text": "Happy to help! Please visit for more information on this topic. Let us know if we can assist further."
+      },
+      {
+        "author": "customer",
+        "text": "There's nothing in the app that says UberEats, so is Deliveries UberEats?"
+      },
+      {
+        "author": "brand",
+        "text": "That is correct, Anthony. You will then need to log out and in for it to take place."
+      }
+    ]
+  }
+]

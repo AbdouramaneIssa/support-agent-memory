@@ -1,0 +1,84 @@
+[
+  {
+    "session_no": 1,
+    "date": "2017-11-13",
+    "turns": [
+      {
+        "author": "customer",
+        "text": "Une fois de plus, les colis envoyés par le transporteur soit se perdent, soit ont plusieurs jours de retard #CommeDhabitude"
+      },
+      {
+        "author": "brand",
+        "text": "Bonjour, désolée pour cela, avez-vous un colis actuellement en retard? ^KE"
+      },
+      {
+        "author": "customer",
+        "text": "Oui"
+      },
+      {
+        "author": "brand",
+        "text": "Avez-vous contacté notre SAV pour leur faire part de la situation? ^MD"
+      },
+      {
+        "author": "customer",
+        "text": "Pas encore, là j’exprimais publiquement mon mécontentement car à chaque fois que vous m’envoyez UPS, ça « merle »"
+      },
+      {
+        "author": "brand",
+        "text": "Nous ne manquerons pas de remonter l'information. Je vous invite quand même à le signaler à notre SAV afin qu'il prenne les mesures nécessaires, via: ^FT"
+      }
+    ]
+  },
+  {
+    "session_no": 2,
+    "date": "2017-11-16",
+    "turns": [
+      {
+        "author": "customer",
+        "text": "J’adore quand un transporteur t’avoue qu’il ne faut pas ce fier au numéro de suivi car les machines scannent les non-colis. #ColisPerdu. Merci coucou"
+      },
+      {
+        "author": "brand",
+        "text": "Bonjour, je suis sincèrement désolée d'apprendre cela. Rencontrez-vous un souci avec une livraison en cours s'il vous plaît? ^FA"
+      },
+      {
+        "author": "customer",
+        "text": "On va dire ça oui"
+      },
+      {
+        "author": "brand",
+        "text": "Pourriez-vous nous expliquer davantage la situation je vous prie? ^FA"
+      },
+      {
+        "author": "customer",
+        "text": "2 colis pour le moment perdu acheté l’un Vendredi l’autre Dimanche ont été scanné depuis Mardi au dépôt pas loin de chez moi, mais le transporteur me dit ne pas les avoir car vous ne les aviez pas envoyé. Le suivi est « fictif »"
+      },
+      {
+        "author": "brand",
+        "text": "Navrée pour cela. Quelle est la date de livraison prévue pour vos colis? ^FA"
+      },
+      {
+        "author": "customer",
+        "text": "Ce n’est pas la date le problème c’est le suivis qui nous ai donné et qui part la suite ne sert à rien."
+      },
+      {
+        "author": "brand",
+        "text": "Nous allons de suite remonter cela, je vous prie également de le signaler à notre SAV via: afin de vérifier cela avec le transporteur. ^KE"
+      }
+    ]
+  },
+  {
+    "session_no": 3,
+    "date": "2017-11-27",
+    "turns": [
+      {
+        "author": "customer",
+        "text": "Le petit rire moqueur au téléphone d’ sur mon chèque cadeau de 0.36€ que je voulais récupérer me laisse perplexe. Merci de me perdre mes colis en permanence et super bien fermé ta gueule"
+      },
+      {
+        "author": "brand",
+        "text": "Je suis désolé pour cette expérience, avez-vous reçu votre remboursement au final ? ^AR"
+      }
+    ]
+  }
+]

@@ -1,0 +1,84 @@
+[
+  {
+    "session_no": 1,
+    "date": "2017-10-15",
+    "turns": [
+      {
+        "author": "customer",
+        "text": "Of my last 8 legs on flights, 7 have been delayed a total of 12 hours. Just unacceptable. Never again with this airline."
+      },
+      {
+        "author": "brand",
+        "text": "Sorry to hear this, Andrew. I'd be curious to know why the delays. Weather? Air Traffic? Maintenance? Various factors come to mind. *TSE"
+      },
+      {
+        "author": "customer",
+        "text": "7 delays, can’t explain all in 140 characters, but weather was never an issue. A couple were for unknown reasons. One needed a new plane?"
+      },
+      {
+        "author": "brand",
+        "text": "I apologize for your inconveniences. Just curious because we've been riddled with delays for weather, Air Traffic and constructions. *TSE"
+      },
+      {
+        "author": "customer",
+        "text": "I have no doubt you’ve been riddled with delays. That’s unfortunate, but not my burden to bear as a paying customer. Not to this extent."
+      }
+    ]
+  },
+  {
+    "session_no": 2,
+    "date": "2017-10-17",
+    "turns": [
+      {
+        "author": "customer",
+        "text": ". Have a scheduled Award trip to SFO/Napa this weekend. Obviously those places are an inferno. Can my miles be refunded?"
+      },
+      {
+        "author": "brand",
+        "text": "Hello there, Andrew. I'll be happy to look into this for you. Can you please share your confirmation number via DM? *HMB"
+      },
+      {
+        "author": "customer",
+        "text": "Bay Area in state of emergency and feels it prudent to charge $300 to reschedule trip there. Awful, awful airline."
+      },
+      {
+        "author": "brand",
+        "text": "Andrew, we would be happy to change your travel dates and/or destination. *HMB"
+      },
+      {
+        "author": "customer",
+        "text": "Can you change the destination to Palm Springs?"
+      },
+      {
+        "author": "brand",
+        "text": "...mileage. *HMB 2/2"
+      },
+      {
+        "author": "brand",
+        "text": "I do see we have flights to PSP with our delta connection carrier Sky West Airlines, however there would be a difference in the... 1/2"
+      },
+      {
+        "author": "customer",
+        "text": "Just asking y’all to do the right thing here."
+      },
+      {
+        "author": "brand",
+        "text": "We wouldn't charge any fee's for re-booking. You would just be responsible for any mileage difference. *HMB"
+      }
+    ]
+  },
+  {
+    "session_no": 3,
+    "date": "2017-10-19",
+    "turns": [
+      {
+        "author": "customer",
+        "text": "Deal. Please change our flights to Eagle/Vail on 12/29"
+      },
+      {
+        "author": "brand",
+        "text": "Andrew, you may contact our reservations team at 1-800-221-1212 for rebooking options to a different destination and quoting. *HMB"
+      }
+    ]
+  }
+]

@@ -1,0 +1,96 @@
+[
+  {
+    "session_no": 1,
+    "date": "2017-10-07",
+    "turns": [
+      {
+        "author": "customer",
+        "text": "I want 2 buy phone for my firm, where do I provide u GST no. So I can claim its input? Can't reach ur Cust. Executive."
+      },
+      {
+        "author": "brand",
+        "text": "Hi, you can add the GST no here: ^HN"
+      }
+    ]
+  },
+  {
+    "session_no": 2,
+    "date": "2017-10-09",
+    "turns": [
+      {
+        "author": "customer",
+        "text": "i have already oredered the phone n its dispatched. Ur link asks for Business ac on amazon which i dont have... solution ??"
+      },
+      {
+        "author": "brand",
+        "text": "To provide a GST number one has to create a business account. Hence, in this case you have to create an account.^HR"
+      },
+      {
+        "author": "customer",
+        "text": "If I create an account now. Can my order be transferred to this new business ac. Along with invoice with GST no."
+      },
+      {
+        "author": "brand",
+        "text": "Please reach out to our support team here: and we'll check this for you. ^SA"
+      }
+    ]
+  },
+  {
+    "session_no": 3,
+    "date": "2017-10-11",
+    "turns": [
+      {
+        "author": "customer",
+        "text": "how do I send my my Amazon pay balance to my bank account?"
+      },
+      {
+        "author": "brand",
+        "text": "We don't have the transfer feature available currently. For more info: ^HD"
+      },
+      {
+        "author": "customer",
+        "text": "Wtf."
+      }
+    ]
+  },
+  {
+    "session_no": 4,
+    "date": "2017-10-14",
+    "turns": [
+      {
+        "author": "customer",
+        "text": "i havent yet recieved my refund of 16k Reference No. #7433274__credit_card__"
+      },
+      {
+        "author": "brand",
+        "text": "If you've received the refund reference number, kindly file a charge dispute with your bank ^AK (1/2)"
+      },
+      {
+        "author": "brand",
+        "text": "and the refund will be credited to your account. Appreciate your understanding. ^AK (2/2)"
+      }
+    ]
+  },
+  {
+    "session_no": 5,
+    "date": "2017-11-15",
+    "turns": [
+      {
+        "author": "customer",
+        "text": "Hi, i want to withdraw my Amazon Pay money to my bank ac. Please do it !"
+      },
+      {
+        "author": "brand",
+        "text": "I'm sorry once the amount is added to Amazon pay balance we'll not be able to transfer it to the bank account or any other Amazon account. ^SH"
+      },
+      {
+        "author": "customer",
+        "text": "The last time I talked to your customer care, he said you guys Can manually do it even if there is no. Option on website"
+      },
+      {
+        "author": "brand",
+        "text": "Sorry for the incorrect information, as said earlier we'll not be able to transfer the amount to your bank account. ^SH"
+      }
+    ]
+  }
+]

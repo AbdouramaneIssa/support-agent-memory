@@ -1,0 +1,44 @@
+[
+  {
+    "session_no": 1,
+    "date": "2017-10-29",
+    "turns": [
+      {
+        "author": "customer",
+        "text": "why aren’t you available in India.."
+      },
+      {
+        "author": "brand",
+        "text": "Hey! We're launching in new countries as often as possible. Be sure to add your email at /CB"
+      }
+    ]
+  },
+  {
+    "session_no": 2,
+    "date": "2017-10-31",
+    "turns": [
+      {
+        "author": "customer",
+        "text": "Added! - India 😊👍🏻"
+      },
+      {
+        "author": "brand",
+        "text": "Awesome! Fingers crossed we'll be available in India soon. If there's anything else, just give us a shout /RH"
+      }
+    ]
+  },
+  {
+    "session_no": 3,
+    "date": "2017-11-05",
+    "turns": [
+      {
+        "author": "customer",
+        "text": "Shout! be in India soon .."
+      },
+      {
+        "author": "brand",
+        "text": "We hear you. Rest assured, your feedback will be passed on to the right folks /NQ"
+      }
+    ]
+  }
+]

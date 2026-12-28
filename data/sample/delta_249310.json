@@ -1,0 +1,52 @@
+[
+  {
+    "session_no": 1,
+    "date": "2017-11-07",
+    "turns": [
+      {
+        "author": "customer",
+        "text": "I made an in flight purchase today and had the receipt emailed to me. I've yet to receive it. Any idea when I can expect it?"
+      },
+      {
+        "author": "brand",
+        "text": "Hi Douglas. Have you checked your junk/spam email? *TMS"
+      },
+      {
+        "author": "customer",
+        "text": "I just did and it's not in there either."
+      },
+      {
+        "author": "brand",
+        "text": "If you DM the receipt number, I'll try to send it again. *TMS"
+      }
+    ]
+  },
+  {
+    "session_no": 2,
+    "date": "2017-11-14",
+    "turns": [
+      {
+        "author": "customer",
+        "text": "I recently flew a Delta flight operated by WestJet and didn't receive miles or mqms/mqs/mqds. I tried the website but it claimed all segments were credited on the ticket number. Help!"
+      },
+      {
+        "author": "brand",
+        "text": "Hi, Douglas, I'd be happy to take a look for you. Can you please provide me your SkyMiles number via this link? *TRR"
+      }
+    ]
+  },
+  {
+    "session_no": 3,
+    "date": "2017-12-02",
+    "turns": [
+      {
+        "author": "customer",
+        "text": "seriously? Two maintenance delays in one day? I always want to be safe but I'm tired, Delta. So ready to be home."
+      },
+      {
+        "author": "brand",
+        "text": "Douglas, delays are very inconvenient, but never intentional. We sincerely apologize. *ACJ"
+      }
+    ]
+  }
+]

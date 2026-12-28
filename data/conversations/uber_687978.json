@@ -1,0 +1,74 @@
+[
+  {
+    "session_no": 1,
+    "date": "2017-11-14",
+    "turns": [
+      {
+        "author": "customer",
+        "text": "Dear while you are charging every penny from customer on account of Cancellation fee, Waiting Charges, convenice fee etc.. what is your accountability on customer satisfaction.. today booked cab was showing 3 mins but cab arrived after 10 mins. 👎🏻"
+      },
+      {
+        "author": "brand",
+        "text": "Here to help! Send us a note at so our team can connect right away."
+      }
+    ]
+  },
+  {
+    "session_no": 2,
+    "date": "2017-11-20",
+    "turns": [
+      {
+        "author": "customer",
+        "text": "i want strict action against these drivers... most unprofessional behaviour and attitude... this is height now..."
+      },
+      {
+        "author": "brand",
+        "text": "Here to help! Please send us a note via so our team can connect."
+      },
+      {
+        "author": "customer",
+        "text": "I will not share any note. I want resolution here only. U & ur drivers making fool of customers. This was the worst exp in my life. The Response of your driver was “ mera 1k ka coupon pura hona maine cancel nai karni.” (My 1K coupon is completing with one ride i will not cancel’"
+      },
+      {
+        "author": "customer",
+        "text": "Even they don’t bothered 😕 when i told i will complaint. Both of them said.. “ Jo Karna Hai karlo hum cancel nai kareinge” (Do whatever ever you can do, we will not cancel”"
+      },
+      {
+        "author": "brand",
+        "text": "We are unable to resolve this issue via social media, please send us a message via the link previously provided."
+      },
+      {
+        "author": "customer",
+        "text": "You had my concerns now pls share resolution on my mail on these points... i have no time for such things... i have already shared complaints so many times ... how many times you have given me benefits.."
+      }
+    ]
+  },
+  {
+    "session_no": 3,
+    "date": "2017-11-27",
+    "turns": [
+      {
+        "author": "customer",
+        "text": "After knowing the destination they refused to come and made excuses"
+      },
+      {
+        "author": "brand",
+        "text": "It seems a member of our team has reached out to you. Please check your email and follow up with them there."
+      }
+    ]
+  },
+  {
+    "session_no": 4,
+    "date": "2017-11-28",
+    "turns": [
+      {
+        "author": "customer",
+        "text": "this is height of unfair practice by Uber and drivers. Resolution provided by your team is not correct. The amount charged by driver was supposed not to be charged. This very unfair and unethical that you are not understanding the customer issue."
+      },
+      {
+        "author": "brand",
+        "text": "We've responded via DM!"
+      }
+    ]
+  }
+]

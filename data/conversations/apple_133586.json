@@ -1,0 +1,52 @@
+[
+  {
+    "session_no": 1,
+    "date": "2017-10-06",
+    "turns": [
+      {
+        "author": "customer",
+        "text": "Same"
+      },
+      {
+        "author": "brand",
+        "text": "We'd love to help. Send us a DM and we'll continue from there."
+      }
+    ]
+  },
+  {
+    "session_no": 2,
+    "date": "2017-10-25",
+    "turns": [
+      {
+        "author": "customer",
+        "text": "genius told me to restore as new, been stuck for an hour"
+      },
+      {
+        "author": "brand",
+        "text": "We're here to help. Send us a DM, and we can assist you with the restore."
+      }
+    ]
+  },
+  {
+    "session_no": 3,
+    "date": "2017-11-27",
+    "turns": [
+      {
+        "author": "customer",
+        "text": "please help with this I.T autocorrect bug."
+      },
+      {
+        "author": "brand",
+        "text": "We're happy to help. Are you using iOS 11.1.2? Let us know in a DM and we'll get this resolved."
+      },
+      {
+        "author": "customer",
+        "text": "Im on 11.1.2. It seems an ios bug after doing some reading up and needs a software fix."
+      },
+      {
+        "author": "brand",
+        "text": "Let's see if we can get this fixed together. Use the link below to send us a Direct Message and we'll get started."
+      }
+    ]
+  }
+]

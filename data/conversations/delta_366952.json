@@ -1,0 +1,108 @@
+[
+  {
+    "session_no": 1,
+    "date": "2017-10-13",
+    "turns": [
+      {
+        "author": "customer",
+        "text": "Another week passes. It's now 11 weeks since I emailed and still no reply. My patience is exhausted and I don't understand why?"
+      },
+      {
+        "author": "brand",
+        "text": "...of yet. *AFC 2/2"
+      },
+      {
+        "author": "brand",
+        "text": "Thank you for your patience with me. I’m truly sorry that you have not received a response from our Corporate Customer Care Team as... 1/2"
+      },
+      {
+        "author": "brand",
+        "text": "Please feel free to contact them directly at 1-800-455-2720 8:00am-9:00 pm ET Monday-Friday (Closed on U.S. Holidays). *AFC"
+      },
+      {
+        "author": "customer",
+        "text": "Last time I tried to phone (from the UK) a voice message told me I was in a queue and it would be a 2 hour wait! Honestly?"
+      },
+      {
+        "author": "brand",
+        "text": "Keith, I am sorry for the long hold times. We are experiencing higher than normal call volume. We appreciate your patience with this. *TBW"
+      },
+      {
+        "author": "customer",
+        "text": "Sorry but \"we appreciate your patience\" is a total piss-take! Customer care does not exist Shame on you!"
+      }
+    ]
+  },
+  {
+    "session_no": 2,
+    "date": "2017-10-23",
+    "turns": [
+      {
+        "author": "customer",
+        "text": "Over 12 weeks, 86 days, since I emailed . Still no response. I've now contacted US DOT. See what they can do. rubbish"
+      },
+      {
+        "author": "brand",
+        "text": "Keith, sorry to hear that your concerns have yet to be addressed. *HPF"
+      },
+      {
+        "author": "brand",
+        "text": "Please provide your case number, email address, and/or SkyMiles account number in a private message. *HPF"
+      },
+      {
+        "author": "customer",
+        "text": "I have sent this information to you once before but still nothing happened! I've re-sent the info and hope something will happen"
+      }
+    ]
+  },
+  {
+    "session_no": 3,
+    "date": "2017-10-24",
+    "turns": [
+      {
+        "author": "customer",
+        "text": "contacted their customer care team to enquire progress on my case. After 87 days and counting I was told..... 1/3"
+      },
+      {
+        "author": "customer",
+        "text": "...my case would be handled \"as efficiently as possible\", \"in the coming days\". Anybody speak out there? 2/3"
+      },
+      {
+        "author": "customer",
+        "text": "And to add insult to injury thanked me for reaching out to them. ? 3/3"
+      },
+      {
+        "author": "brand",
+        "text": "Hi Keith, I'm so sorry you have not received a response concerning your case. Due to the high volume of cases being reviewed, *HML"
+      },
+      {
+        "author": "brand",
+        "text": "the wait time may be longer than normal. I sincerely apologize. *HML"
+      },
+      {
+        "author": "brand",
+        "text": "Please know that your case is important to us and our *HML"
+      },
+      {
+        "author": "brand",
+        "text": "Customer Care team will respond as soon as possible. Please continue to hang in there with us. *HML"
+      },
+      {
+        "author": "customer",
+        "text": "Do I have a choice? owes me money after they billed my credit card in error. I have waited 87 days for my money. Great customer care!"
+      },
+      {
+        "author": "customer",
+        "text": "Strange! 15 minutes after customer care team told me my email would be answered in the coming days I received an email from .... 1/3"
+      },
+      {
+        "author": "customer",
+        "text": "saying that the US DOT had asked them to contact me directly and advised me that payments had been made to my credit card... 2/3"
+      },
+      {
+        "author": "customer",
+        "text": "Anybody having a long wait to get a reply from my advise, contact US DOT. 3/3"
+      }
+    ]
+  }
+]

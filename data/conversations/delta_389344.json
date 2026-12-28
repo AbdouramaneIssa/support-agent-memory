@@ -1,0 +1,44 @@
+[
+  {
+    "session_no": 1,
+    "date": "2017-10-24",
+    "turns": [
+      {
+        "author": "customer",
+        "text": "quick ? I have 2 upcoming flights booked but person booking didn't add my Skymiles#. Can I add on website or app? Thx!"
+      },
+      {
+        "author": "brand",
+        "text": "Hi Betsy, please forward your SkyMiles # and confirmation #. *AMS"
+      }
+    ]
+  },
+  {
+    "session_no": 2,
+    "date": "2017-10-25",
+    "turns": [
+      {
+        "author": "customer",
+        "text": "thanks! Skymiles# 2081108827, confirmation #s G2TS99 for Houston, F9N86B for San Francisco. Appreciate it!"
+      },
+      {
+        "author": "brand",
+        "text": "I have added your Sky Miles # to this reservation. *AMS"
+      }
+    ]
+  },
+  {
+    "session_no": 3,
+    "date": "2017-10-27",
+    "turns": [
+      {
+        "author": "customer",
+        "text": "thanks for the help. Appreciate it!! Traveling a lot the next few months so looking to get those miles. Thanks again!"
+      },
+      {
+        "author": "brand",
+        "text": "You are welcome! *TCC"
+      }
+    ]
+  }
+]

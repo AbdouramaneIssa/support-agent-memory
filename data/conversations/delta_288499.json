@@ -1,0 +1,60 @@
+[
+  {
+    "session_no": 1,
+    "date": "2017-10-29",
+    "turns": [
+      {
+        "author": "customer",
+        "text": "failed the baggage delivery promise on #518. I will take points and then some!"
+      },
+      {
+        "author": "brand",
+        "text": "... *HCA 2/2"
+      },
+      {
+        "author": "brand",
+        "text": "Susan, very sorry for the delay in your bags. Pls see the following link for details regarding compensation for the delay ... 1/2"
+      }
+    ]
+  },
+  {
+    "session_no": 2,
+    "date": "2017-11-10",
+    "turns": [
+      {
+        "author": "customer",
+        "text": "epic failure with a Diamond, ck bag 2 hrs prior from GSO to CVG with 2 hr layover at ATL and you still can’t get my bag home?? That’s poor service redefined #thanksforbeingdiamond.. NoT"
+      },
+      {
+        "author": "brand",
+        "text": "Oh no, Susan! Please be sure to file a claim with our Baggage office so we can get it delivered to you as soon as it arrives. *HDG"
+      },
+      {
+        "author": "customer",
+        "text": "Done but still major failure when I pay full fare. I need more than that crap response"
+      },
+      {
+        "author": "customer",
+        "text": "Full fare in first class..."
+      },
+      {
+        "author": "brand",
+        "text": "I totally understand your frustration and I am really sorry about this. Once you file your baggage claim, you can also speak with an agent regarding compensation for your trouble. *HSD"
+      }
+    ]
+  },
+  {
+    "session_no": 3,
+    "date": "2017-11-23",
+    "turns": [
+      {
+        "author": "customer",
+        "text": "Thankful for Delta...."
+      },
+      {
+        "author": "brand",
+        "text": "We are thankful for your loyalty Susan. #EnjoyYourDay. *HKS"
+      }
+    ]
+  }
+]

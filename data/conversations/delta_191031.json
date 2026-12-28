@@ -1,0 +1,44 @@
+[
+  {
+    "session_no": 1,
+    "date": "2017-10-07",
+    "turns": [
+      {
+        "author": "customer",
+        "text": "wife traveled to MCO in April '17 the flight back was canceled last min. She was offrd a $200 voucher for the nxt ✈️, how 2 get it?"
+      },
+      {
+        "author": "brand",
+        "text": "Hi, Dave. Could you please follow/DM her ticket number? *AMV"
+      }
+    ]
+  },
+  {
+    "session_no": 2,
+    "date": "2017-10-13",
+    "turns": [
+      {
+        "author": "customer",
+        "text": "my wife's trip was going so good until the end. =( No assistance to the baggage area @ SYR. My lady almost fell down the stairs. 😲"
+      },
+      {
+        "author": "brand",
+        "text": "Dave, I am so sorry to hear about this. Can you DM the details of her trip? *TBW"
+      }
+    ]
+  },
+  {
+    "session_no": 3,
+    "date": "2017-10-18",
+    "turns": [
+      {
+        "author": "customer",
+        "text": "great job taking care or my wife on 10/17. Lt Gov of NY had rds around SYR closed off missed her flight but you guys came thru! 👍🏻✈️💯"
+      },
+      {
+        "author": "brand",
+        "text": "Hi Dave! So glad we could help. *TMC"
+      }
+    ]
+  }
+]

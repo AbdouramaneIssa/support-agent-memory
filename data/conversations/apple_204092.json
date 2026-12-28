@@ -1,0 +1,60 @@
+[
+  {
+    "session_no": 1,
+    "date": "2017-10-08",
+    "turns": [
+      {
+        "author": "customer",
+        "text": "problem with new Snapchat notifications icon on Apple Watch Series 3."
+      },
+      {
+        "author": "brand",
+        "text": "We'll be glad to help. Please try powering off the Apple Watch and restarting:"
+      },
+      {
+        "author": "customer",
+        "text": "thanks for the response. That did not solve the problem"
+      },
+      {
+        "author": "brand",
+        "text": "Thanks for giving that a try! Please try uninstalling the Snapchat app and reinstalling:"
+      },
+      {
+        "author": "customer",
+        "text": "It also happens with Twitter. Definitely a Watch OS4 issue. Other Series 3 owners are having the same issue"
+      },
+      {
+        "author": "brand",
+        "text": "There are some steps that may help us overcome this issue. Let’s team up in DM and we’ll do our best to assist you."
+      }
+    ]
+  },
+  {
+    "session_no": 2,
+    "date": "2017-10-23",
+    "turns": [
+      {
+        "author": "customer",
+        "text": "issue at checkout page. Called att, updated IMEI information successfully, getting the same issue. Please help!!"
+      },
+      {
+        "author": "brand",
+        "text": "We'd love to help and recommend that you contact our Online Store team directly:"
+      }
+    ]
+  },
+  {
+    "session_no": 3,
+    "date": "2017-12-03",
+    "turns": [
+      {
+        "author": "customer",
+        "text": "11.2 released and added Apple Pay Cash, yet it’s nowhere to be found...iOS 11 has been a nightmare 🙄"
+      },
+      {
+        "author": "brand",
+        "text": "Thanks for reaching out about those features. If you're in the US, those features will require iOS 11.2 and will begin rolling out early next week."
+      }
+    ]
+  }
+]

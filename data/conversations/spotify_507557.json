@@ -1,0 +1,68 @@
+[
+  {
+    "session_no": 1,
+    "date": "2017-11-06",
+    "turns": [
+      {
+        "author": "customer",
+        "text": "MAGDADALAWANG ORAS NA PO"
+      },
+      {
+        "author": "brand",
+        "text": "Hey! We’ll have it available to you as soon as it’s available to us. More info here: Anything else, let us know /NY"
+      },
+      {
+        "author": "customer",
+        "text": "Please! Thank youuu"
+      },
+      {
+        "author": "brand",
+        "text": "No worries! Give us a shout if you need us again. 🙂 /NY"
+      }
+    ]
+  },
+  {
+    "session_no": 2,
+    "date": "2017-11-13",
+    "turns": [
+      {
+        "author": "customer",
+        "text": "1-1=0 Nothing Without You please 🙏"
+      },
+      {
+        "author": "brand",
+        "text": "Hey! We'd love to have it on Spotify too. Rest assured, we'll make it available to you as soon as licensing allows /AY"
+      },
+      {
+        "author": "customer",
+        "text": "Thank youuu!!!"
+      },
+      {
+        "author": "brand",
+        "text": "No worries! If there's anything else, just give us a nudge. Have a... 🙂 /AY"
+      }
+    ]
+  },
+  {
+    "session_no": 3,
+    "date": "2017-11-19",
+    "turns": [
+      {
+        "author": "customer",
+        "text": "CORRECT ARTIST LINK:"
+      },
+      {
+        "author": "brand",
+        "text": "Hi there! We'll get this reported. Great detective work! /JF"
+      },
+      {
+        "author": "customer",
+        "text": "Thank you!"
+      },
+      {
+        "author": "brand",
+        "text": "Awesome! Let us know if you ever need us again. We'd be happy to help you out 🙂 /JF"
+      }
+    ]
+  }
+]

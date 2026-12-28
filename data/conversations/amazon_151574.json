@@ -1,0 +1,68 @@
+[
+  {
+    "session_no": 1,
+    "date": "2017-11-24",
+    "turns": [
+      {
+        "author": "customer",
+        "text": "only 3 hours left on the clock⏱. If I've waited in for 12 hours on my only day off for this order not to be delivered I'll be angry."
+      },
+      {
+        "author": "brand",
+        "text": "Please let us know when your parcel arrives, Vicky! ^MW"
+      },
+      {
+        "author": "customer",
+        "text": "Update: the parcel's still not here but I have"
+      },
+      {
+        "author": "brand",
+        "text": "Has the tracking been updated? You can see that information here: ^GP"
+      },
+      {
+        "author": "customer",
+        "text": "No update since 08:27am this morning when it was out for delivery. Don't leave me hanging guys"
+      },
+      {
+        "author": "customer",
+        "text": "Update: one minute to go still no parcel"
+      },
+      {
+        "author": "brand",
+        "text": "I'm terribly sorry for any inconvenience! Some parcels may arrive later than 8 PM. If your parcel doesn't arrive tonight and the tracking isn't updated by morning, please reach us here: for available options. ^EZ"
+      },
+      {
+        "author": "customer",
+        "text": "Cheers for wasting my time today guys😁 is this amazon talk for \"we've lost your stuff?\""
+      }
+    ]
+  },
+  {
+    "session_no": 2,
+    "date": "2017-11-26",
+    "turns": [
+      {
+        "author": "customer",
+        "text": "I’m still here, waiting."
+      },
+      {
+        "author": "brand",
+        "text": "I'm sorry for the delay. Orders like this typically arrive the following business day. Please let us know if you haven't received it by the 1st. ^MB"
+      }
+    ]
+  },
+  {
+    "session_no": 3,
+    "date": "2017-12-01",
+    "turns": [
+      {
+        "author": "customer",
+        "text": "Not cool Amazon, not cool."
+      },
+      {
+        "author": "brand",
+        "text": "Oh no! I'm so sorry to see that, Vicky. We'd like to look into this with you. When you have a moment, please reach out to us via phone or chat here: ^BL"
+      }
+    ]
+  }
+]

@@ -1,0 +1,64 @@
+[
+  {
+    "session_no": 1,
+    "date": "2017-10-09",
+    "turns": [
+      {
+        "author": "customer",
+        "text": "yo guys, i am a driver, tryng 2 use rider 1st time and pymt is not valid, check and try agn? sme debitu pay me. WTF, imma b late 4 wrk"
+      },
+      {
+        "author": "brand",
+        "text": "We apologize for any inconvenience. Kindly send a note here: so our team will get in touch."
+      },
+      {
+        "author": "customer",
+        "text": "i already did, just waiting.....stillllll waiting"
+      },
+      {
+        "author": "customer",
+        "text": "and waiting..........................gonna be freakin late 4 wrk now thanx 2 u"
+      },
+      {
+        "author": "customer",
+        "text": "so now i'm banned from using Uber? what the heck is going on here guys?"
+      },
+      {
+        "author": "customer",
+        "text": "oh, still waiting too........"
+      },
+      {
+        "author": "brand",
+        "text": "So sorry about the trouble! Please send us a DM with your email address and phone number so we can connect."
+      }
+    ]
+  },
+  {
+    "session_no": 2,
+    "date": "2017-10-24",
+    "turns": [
+      {
+        "author": "customer",
+        "text": "yo, my app said my phone# and email changed, now i can't log in or get a hold of you. WTF is happening? someone hack u?"
+      },
+      {
+        "author": "brand",
+        "text": "This is concerning. Please DM us your Uber account information so we can follow up."
+      }
+    ]
+  },
+  {
+    "session_no": 3,
+    "date": "2017-12-03",
+    "turns": [
+      {
+        "author": "customer",
+        "text": "you guys get hacked again? My phone number changed and I can’t do xl trips anymore"
+      },
+      {
+        "author": "brand",
+        "text": "Here to help. Please send us a note at so we can further investigate this for you."
+      }
+    ]
+  }
+]

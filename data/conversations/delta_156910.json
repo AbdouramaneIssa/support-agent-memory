@@ -1,0 +1,48 @@
+[
+  {
+    "session_no": 1,
+    "date": "2017-10-14",
+    "turns": [
+      {
+        "author": "customer",
+        "text": "in what terminal in the JFK airport delta airlines is located? Thanks"
+      },
+      {
+        "author": "brand",
+        "text": "Hi Kendreth. Looking into your inquiry now. ^HPZ"
+      },
+      {
+        "author": "brand",
+        "text": "Delta Air Lines flights operate out of Terminals 2 and 4. ^HPZ"
+      }
+    ]
+  },
+  {
+    "session_no": 2,
+    "date": "2017-10-15",
+    "turns": [
+      {
+        "author": "customer",
+        "text": "despite I lost the first flight today just arrived from N.Y. and want to say great flight and your ..."
+      },
+      {
+        "author": "brand",
+        "text": "Happy to hear you had a great flight with us. Thanks for choosing us. 😊 *AMV"
+      }
+    ]
+  },
+  {
+    "session_no": 3,
+    "date": "2017-11-01",
+    "turns": [
+      {
+        "author": "customer",
+        "text": "are most of your flights to Nashville,TN have stops in Atlanta from San Juan, Puerto Rico?"
+      },
+      {
+        "author": "brand",
+        "text": "Hello, Kendreth. All flights from and to SJU and BNA connect in ATL. *AOS"
+      }
+    ]
+  }
+]

@@ -1,0 +1,44 @@
+[
+  {
+    "session_no": 1,
+    "date": "2017-10-05",
+    "turns": [
+      {
+        "author": "customer",
+        "text": "worrst exp Not get the balance from the driver for a ride on last week and estimate fare is different when I completed the ride...."
+      },
+      {
+        "author": "brand",
+        "text": "We're here to help! Please follow the link for more info."
+      }
+    ]
+  },
+  {
+    "session_no": 2,
+    "date": "2017-10-07",
+    "turns": [
+      {
+        "author": "customer",
+        "text": "but I didn't get the balance ya"
+      },
+      {
+        "author": "brand",
+        "text": "Thank you for getting back to us. Please DM us your account email and phone number so we can look into this."
+      }
+    ]
+  },
+  {
+    "session_no": 3,
+    "date": "2017-10-09",
+    "turns": [
+      {
+        "author": "customer",
+        "text": "__email__ 9746516720"
+      },
+      {
+        "author": "brand",
+        "text": "Thanks, Nisha. A member of our team has reached out via in-app support to further assist you with this."
+      }
+    ]
+  }
+]

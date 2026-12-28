@@ -1,0 +1,80 @@
+[
+  {
+    "session_no": 1,
+    "date": "2017-10-17",
+    "turns": [
+      {
+        "author": "customer",
+        "text": "cannot get app to work"
+      },
+      {
+        "author": "brand",
+        "text": "We followed up with you via DM."
+      }
+    ]
+  },
+  {
+    "session_no": 2,
+    "date": "2017-10-31",
+    "turns": [
+      {
+        "author": "customer",
+        "text": "driver using handheld phone to follow GPS while driving; constantly looking down while driving - not safe!"
+      },
+      {
+        "author": "brand",
+        "text": "Oh no! Please reach out to us here and we'll get you sorted:"
+      },
+      {
+        "author": "customer",
+        "text": "Thanks for not responding to tweets about unsafe ride!"
+      },
+      {
+        "author": "customer",
+        "text": "I responded after the end of trip to Uber."
+      },
+      {
+        "author": "brand",
+        "text": "Hi Sherrie! We see your outreach and a member of our team will be following up via email as soon as possible. We appreciate your patience."
+      }
+    ]
+  },
+  {
+    "session_no": 3,
+    "date": "2017-11-15",
+    "turns": [
+      {
+        "author": "customer",
+        "text": "cannot request ride as website just keeps loading."
+      },
+      {
+        "author": "brand",
+        "text": "Hey Sherrie, please use the app to schedule a ride. You shouldn't face any issues there. If you have any further questions, please let us know."
+      },
+      {
+        "author": "customer",
+        "text": "I have a blackberry so I need to use web"
+      },
+      {
+        "author": "brand",
+        "text": "Hi, Sherrie. In order to schedule a ride you will need to do so through the Uber app. Thank you for understanding."
+      },
+      {
+        "author": "customer",
+        "text": "I have always been able to use on my BlackBerry until today. Please help me fix."
+      },
+      {
+        "author": "brand",
+        "text": "We want to look into this with you, Sherrie. Please send a note our way via so we can connect."
+      },
+      {
+        "author": "customer",
+        "text": "I sent a note."
+      },
+      {
+        "author": "brand",
+        "text": "We see your outreach and a member of our team will be following up via email as soon as possible. We appreciate your patience."
+      }
+    ]
+  }
+]

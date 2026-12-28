@@ -1,0 +1,84 @@
+[
+  {
+    "session_no": 1,
+    "date": "2017-10-12",
+    "turns": [
+      {
+        "author": "customer",
+        "text": "Note to self: never again update your iphone 6 if you still want to make calls. Clearly, there is a flaw that kills that function."
+      },
+      {
+        "author": "brand",
+        "text": "We're here to help. To better assist, what currently happens when you attempt to make a call?"
+      },
+      {
+        "author": "customer",
+        "text": "Thanks for offering to help! I either could not hear the other person at all (though they could hear me) or they would cut in and out. 1/2"
+      },
+      {
+        "author": "customer",
+        "text": "This is the 2nd time this has happened after an update. Also the 2nd time I had to take it to ATT. I tried network & hard resets. 2/?"
+      },
+      {
+        "author": "customer",
+        "text": "Didn't work. ATT did a reset and it's working now. I would like to be able to keep up with updates, but for now it seems I can only do 3/?"
+      },
+      {
+        "author": "customer",
+        "text": "an update if I have time to go to AT&T and have them troubleshoot it for me. 4/4"
+      },
+      {
+        "author": "brand",
+        "text": "Can you let us know what type of reset was done by AT&T? We also want you able to enjoy the latest features of each update."
+      },
+      {
+        "author": "customer",
+        "text": "They held down the home button and the sleep/wake button. However, I don't think they put it into recovery mode. They took the phone from me"
+      },
+      {
+        "author": "customer",
+        "text": "and did the process in the back, so I'm not 100% certain, but that's what he said he did. I would *also* like to be able to enjoy updates!"
+      },
+      {
+        "author": "customer",
+        "text": "Plus, I was talking to a client this afternoon and the call was going in and out (again), so I had to hang up and use my house phone."
+      },
+      {
+        "author": "brand",
+        "text": "Sounds like they did a force restart. We're glad it has resolved the issue for you. Feel free to reach out if any questions arise."
+      }
+    ]
+  },
+  {
+    "session_no": 2,
+    "date": "2017-10-17",
+    "turns": [
+      {
+        "author": "customer",
+        "text": "Turns out, it hasn't resolved the issue. I have to do a force restart 1x a day or more to be able to make calls."
+      },
+      {
+        "author": "customer",
+        "text": "Dropped calls and terrible reception are my new norm. This update has destroyed my phone's ability to do the 1 thing I need: to make calls."
+      },
+      {
+        "author": "brand",
+        "text": "Thank you for reaching back out to us. We'd like to look further into this. Please DM us to get started."
+      }
+    ]
+  },
+  {
+    "session_no": 3,
+    "date": "2017-11-08",
+    "turns": [
+      {
+        "author": "customer",
+        "text": "I'm running into a storage issue with my macbook and I want to remove all my music and photos that are synced from cloud without deleting them from the cloud. How can I do that?"
+      },
+      {
+        "author": "brand",
+        "text": "We'd like to help! check out this article:"
+      }
+    ]
+  }
+]

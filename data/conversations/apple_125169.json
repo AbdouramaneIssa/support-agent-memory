@@ -1,0 +1,48 @@
+[
+  {
+    "session_no": 1,
+    "date": "2017-10-06",
+    "turns": [
+      {
+        "author": "customer",
+        "text": "any plans to release another 11.1 beta? This current one is super buggy and lags quite a bit too much for my liking. ☹️"
+      },
+      {
+        "author": "brand",
+        "text": "We're always happy to see how we can help. DM us the device you're using, and we'll go from there."
+      }
+    ]
+  },
+  {
+    "session_no": 2,
+    "date": "2017-11-01",
+    "turns": [
+      {
+        "author": "customer",
+        "text": "Pretty sure this isn’t legit 🧐"
+      },
+      {
+        "author": "brand",
+        "text": "Good eye! This article explains what to do and how to report these types of emails:"
+      }
+    ]
+  },
+  {
+    "session_no": 3,
+    "date": "2017-11-06",
+    "turns": [
+      {
+        "author": "customer",
+        "text": "I keep getting question marks in place of the word “I” pls fix this shit."
+      },
+      {
+        "author": "brand",
+        "text": "Here’s what you can do to work around the issue until it’s fixed in a future software update:"
+      },
+      {
+        "author": "customer",
+        "text": "oh sweet, thanks ☺️"
+      }
+    ]
+  }
+]

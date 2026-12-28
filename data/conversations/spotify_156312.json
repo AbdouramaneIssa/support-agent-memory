@@ -1,0 +1,48 @@
+[
+  {
+    "session_no": 1,
+    "date": "2017-11-17",
+    "turns": [
+      {
+        "author": "customer",
+        "text": "So, if we are from Spain we have Paypal As payment method, but in Portugal only Credit Card FFSK pls update this to have Paypal on Portugal as payment method"
+      },
+      {
+        "author": "brand",
+        "text": "Hi Flavio, thanks for reaching out! We hear you - we'll make sure your feedback is passed on to the relevant folks /GT"
+      }
+    ]
+  },
+  {
+    "session_no": 2,
+    "date": "2017-11-21",
+    "turns": [
+      {
+        "author": "customer",
+        "text": "If we think , and let me be an idiot. im not in a university (false) but wanna have this discount just because its op, this Spotify for students needs a declaration of scholarship (i think)"
+      },
+      {
+        "author": "brand",
+        "text": "Hey Flávio! Spotify uses the verification service SheerID to confirm eligibility for the student discount. On the other hand, we appreciate your feedback about having PayPal again as a payment method for some of our offers. We'll be sure to pass it on to the right team /AR"
+      }
+    ]
+  },
+  {
+    "session_no": 3,
+    "date": "2017-11-24",
+    "turns": [
+      {
+        "author": "customer",
+        "text": "How to catch a Black Friday Discount One image from Facebook (ads) , the other from Spotify desktop"
+      },
+      {
+        "author": "brand",
+        "text": "Hey there! Can you DM us your account's email address or username? We'll take a look backstage /MT"
+      },
+      {
+        "author": "customer",
+        "text": "sent"
+      }
+    ]
+  }
+]

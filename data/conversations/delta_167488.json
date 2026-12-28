@@ -1,0 +1,78 @@
+[
+  {
+    "session_no": 1,
+    "date": "2017-11-13",
+    "turns": [
+      {
+        "author": "customer",
+        "text": "I didn’t finish my bottle of Jameson. Can I put it in my checked luggage?"
+      },
+      {
+        "author": "brand",
+        "text": "Hi there. You are allowed to place in checked luggage with consideration to proper packaging to prevent breakage/leakage. *TAA"
+      },
+      {
+        "author": "customer",
+        "text": "Do I just show my delta sky miles card for the checked bag free? Idk how it works"
+      },
+      {
+        "author": "brand",
+        "text": "Hi there. I looked at your SkyMiles account and your Gold Delta SkyMiles Amex is linked to your profile. As long as your SkyMiles account number is attached to your reservation, which it is on Nov 13, then the baggage fee waiver will be automatic! *TAA"
+      },
+      {
+        "author": "customer",
+        "text": "Thank you 🖤"
+      },
+      {
+        "author": "brand",
+        "text": "You are so very welcome. Enjoy! *TAA"
+      }
+    ]
+  },
+  {
+    "session_no": 2,
+    "date": "2017-11-20",
+    "turns": [
+      {
+        "author": "customer",
+        "text": "I love 🖤 thank goodness for miles lol"
+      },
+      {
+        "author": "brand",
+        "text": "Glad to hear it! We love you too! *TBW"
+      }
+    ]
+  },
+  {
+    "session_no": 3,
+    "date": "2017-11-22",
+    "turns": [
+      {
+        "author": "customer",
+        "text": "I’m trying to book a flight by redeeming miles, but I can’t seem to pick a seat. Is this not a option when redeeming miles? I’ve never redeemed miles before, so I’m curious how seating works"
+      },
+      {
+        "author": "brand",
+        "text": "Pre assign seating is allowed for tickets booked with SkyMiles. *AMR"
+      },
+      {
+        "author": "brand",
+        "text": "Please DM your ticket number. I will take a look. *AMR"
+      }
+    ]
+  },
+  {
+    "session_no": 4,
+    "date": "2017-12-01",
+    "turns": [
+      {
+        "author": "customer",
+        "text": "Can I take my theraflu in a checked luggage? Currently fighting a cold and desperately need this lol"
+      },
+      {
+        "author": "brand",
+        "text": "Hi, Lajoyce! You sure can have that item in your checked luggage! I'm sorry to hear that you're feeling under the weather, I do wish you a speedy recovery. *TJN"
+      }
+    ]
+  }
+]

@@ -1,0 +1,52 @@
+[
+  {
+    "session_no": 1,
+    "date": "2017-11-06",
+    "turns": [
+      {
+        "author": "customer",
+        "text": "Whoever decided that “it” should autocorrect to “I️t” is the LITERAL WORST and I️ am not a fan"
+      },
+      {
+        "author": "customer",
+        "text": "Typing I️t apparently auto crashes my texting now 🙄🙄🙄🙄🙄🙄🙄 ughhhhhh"
+      },
+      {
+        "author": "brand",
+        "text": "Here’s what you can do to work around the issue until it’s fixed in a future software update:"
+      },
+      {
+        "author": "brand",
+        "text": "We're here for you. First, let's try the following steps and then restart afterward; see if they help:"
+      }
+    ]
+  },
+  {
+    "session_no": 2,
+    "date": "2017-11-08",
+    "turns": [
+      {
+        "author": "customer",
+        "text": "Seriously are we not doing something about the it I️t situation"
+      },
+      {
+        "author": "brand",
+        "text": "Thanks for reaching out. We have a workaround for this here: DM us if you still need help."
+      }
+    ]
+  },
+  {
+    "session_no": 3,
+    "date": "2017-11-09",
+    "turns": [
+      {
+        "author": "customer",
+        "text": "Tried I️t and still having issues"
+      },
+      {
+        "author": "brand",
+        "text": "We've got you. We just released iOS 11.1.1 to address this. Make sure you have a current backup and try updating."
+      }
+    ]
+  }
+]

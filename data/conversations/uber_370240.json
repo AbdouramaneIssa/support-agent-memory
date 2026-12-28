@@ -1,0 +1,52 @@
+[
+  {
+    "session_no": 1,
+    "date": "2017-10-15",
+    "turns": [
+      {
+        "author": "customer",
+        "text": "trying to charge me 58 something for a 18 dollar ride because the driver got lost and didn't know what he was doing"
+      },
+      {
+        "author": "brand",
+        "text": "We're ready to look into this. Please send us a message with details of the trip here: so we can follow up."
+      },
+      {
+        "author": "customer",
+        "text": "I already did that and you still gave me problems had to send you pics of the address I was going to. From my uber app. Smb"
+      },
+      {
+        "author": "brand",
+        "text": "Sorry to hear about the trouble. Please DM us with the email linked to your account and we'll get a closer look at your support inquiry!"
+      }
+    ]
+  },
+  {
+    "session_no": 2,
+    "date": "2017-10-23",
+    "turns": [
+      {
+        "author": "customer",
+        "text": "you did it again over charged me because the GPS kept giving the driver wrong directions. BBB I am not paying for your GPS"
+      },
+      {
+        "author": "brand",
+        "text": "Please DM us your email and trip details so we can look into this."
+      }
+    ]
+  },
+  {
+    "session_no": 3,
+    "date": "2017-11-16",
+    "turns": [
+      {
+        "author": "customer",
+        "text": "how your driver cancel on me and he was in the wrong place. Then you charge me 5 dollars. I'm in a uber right now that picked me up from the right address"
+      },
+      {
+        "author": "brand",
+        "text": "Here to help! Send us a note here, and our team will follow up."
+      }
+    ]
+  }
+]

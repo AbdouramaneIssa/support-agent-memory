@@ -1,0 +1,44 @@
+[
+  {
+    "session_no": 1,
+    "date": "2017-10-07",
+    "turns": [
+      {
+        "author": "customer",
+        "text": "super early morning flight to Minnesota, but all smiles when you get upgraded to first 🙏🏻🤘🏻✈️"
+      },
+      {
+        "author": "brand",
+        "text": "Yay! We love having you onboard, Caitlin! Thanks for flying with us. ✈ *AFN"
+      }
+    ]
+  },
+  {
+    "session_no": 2,
+    "date": "2017-10-18",
+    "turns": [
+      {
+        "author": "customer",
+        "text": "well , you failed me."
+      },
+      {
+        "author": "brand",
+        "text": "Hello Caitlin. How may I assist you? *TMS"
+      }
+    ]
+  },
+  {
+    "session_no": 3,
+    "date": "2017-10-21",
+    "turns": [
+      {
+        "author": "customer",
+        "text": "MCO ✈️ SFO"
+      },
+      {
+        "author": "brand",
+        "text": "Hello, Caitlin! Have a great flight to SFO today! *TCC"
+      }
+    ]
+  }
+]

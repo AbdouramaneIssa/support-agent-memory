@@ -1,0 +1,43 @@
+{
+  "dataset": "thoughtvector/customer-support-on-twitter",
+  "tweets": 2811774,
+  "distinct_brand_handles": 108,
+  "distinct_customer_ids": 702669,
+  "session_gap_hours": 24,
+  "customers_with_3_or_more_sessions": 14335,
+  "returning_customers_by_brand": {
+    "Amazon": 2092,
+    "Apple": 959,
+    "TMobileHelp": 704,
+    "GWRHelp": 672,
+    "AmericanAir": 551,
+    "Uber": 538,
+    "Delta": 524,
+    "British_Airways": 481,
+    "SW_Help": 447,
+    "SouthwestAir": 427
+  },
+  "selected_brands": [
+    "Amazon",
+    "Apple",
+    "Uber",
+    "Spotify",
+    "Delta"
+  ],
+  "selected_customers": 100,
+  "selected_per_brand": {
+    "Amazon": 20,
+    "Apple": 20,
+    "Uber": 20,
+    "Spotify": 20,
+    "Delta": 20
+  },
+  "sample_customers": 10,
+  "sample_per_brand": {
+    "Amazon": 2,
+    "Apple": 2,
+    "Uber": 2,
+    "Spotify": 2,
+    "Delta": 2
+  }
+}

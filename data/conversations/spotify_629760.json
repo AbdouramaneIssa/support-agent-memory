@@ -1,0 +1,44 @@
+[
+  {
+    "session_no": 1,
+    "date": "2017-09-08",
+    "turns": [
+      {
+        "author": "customer",
+        "text": "After using your new web player, I think you should change your twitter handle to ."
+      },
+      {
+        "author": "brand",
+        "text": "2: we'd like to clarify if you're looking for the Now Playing bar, which should be at the bottom of the web player /RK"
+      }
+    ]
+  },
+  {
+    "session_no": 2,
+    "date": "2017-11-08",
+    "turns": [
+      {
+        "author": "customer",
+        "text": "Are you being sarcastic? How would *anyone* be looking for the now playing bar? I'm referring to the massive loss of functionality."
+      },
+      {
+        "author": "brand",
+        "text": "Sorry about that. Don't worry, your feedback's been noted and passed on to the team. Thanks for sharing your thoughts /RH"
+      }
+    ]
+  },
+  {
+    "session_no": 3,
+    "date": "2017-11-22",
+    "turns": [
+      {
+        "author": "customer",
+        "text": "Can you stop allowing banner ads with sound on your web player? Interstitials I get, pausing music first would be annoying but tolerable, but playing them at the same time is a bit much. No way to even report the offenders."
+      },
+      {
+        "author": "brand",
+        "text": "Hi Lucas. Thanks for reporting! We'll make sure it's passed on to the folks backstage. Let us know if you need anything else 🙂 /DN"
+      }
+    ]
+  }
+]

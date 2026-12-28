@@ -1,0 +1,88 @@
+[
+  {
+    "session_no": 1,
+    "date": "2017-11-05",
+    "turns": [
+      {
+        "author": "customer",
+        "text": "do you guys have a Trap / Bass Playlist? I need it in my life currently. 🔥"
+      },
+      {
+        "author": "brand",
+        "text": "Hey there! Is this is what you're looking for: /NQ"
+      },
+      {
+        "author": "customer",
+        "text": "Yes!"
+      },
+      {
+        "author": "brand",
+        "text": "Awesome! Let us know if you ever need us again. We'd be... /NQ"
+      },
+      {
+        "author": "customer",
+        "text": "I love that you used a song there 😂❤️"
+      }
+    ]
+  },
+  {
+    "session_no": 2,
+    "date": "2017-11-14",
+    "turns": [
+      {
+        "author": "customer",
+        "text": "how Can I determine how many songs I’ve saved in my library over the years, I wanna know my total record 😂"
+      },
+      {
+        "author": "brand",
+        "text": "Hey Chris! We're here to help. Could you let us know what device you're using? We'll see what we can suggest /JT"
+      },
+      {
+        "author": "customer",
+        "text": "An iPod Touch 6th gen, running iOS 11.1.1"
+      },
+      {
+        "author": "brand",
+        "text": "1: Thanks. To find the number of tracks you've saved in Your Music: log in to the desktop version of the app > head to the Songs /JT"
+      },
+      {
+        "author": "brand",
+        "text": "2: section > ctrl+A (CMD+A if you're using a Mac) > click and hold on a song then drag your cursor down slightly."
+      },
+      {
+        "author": "brand",
+        "text": "3: The number of tracks you've saved would then be shown. Hope that helps. Let us know if you have other questions /JT"
+      },
+      {
+        "author": "customer",
+        "text": "Thank you!"
+      },
+      {
+        "author": "brand",
+        "text": "You're welcome! We're always here if you need help with anything else. Have a... 🙂 /JT"
+      }
+    ]
+  },
+  {
+    "session_no": 3,
+    "date": "2017-11-28",
+    "turns": [
+      {
+        "author": "customer",
+        "text": "the PlayStation Spotify app was t working correctly for me these past few hours, it sounded like my songs were cutting off, was it due to my WiFi connection or? If there’s an update for it, where do I go?"
+      },
+      {
+        "author": "brand",
+        "text": "Hey Chris! Everything should be running smoothly now. Let us know if this is still happening /GS"
+      },
+      {
+        "author": "customer",
+        "text": "Thank you so much!"
+      },
+      {
+        "author": "brand",
+        "text": "No worries! Just give us a shout if the problem persists. We're... /GS"
+      }
+    ]
+  }
+]

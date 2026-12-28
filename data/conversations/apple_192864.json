@@ -1,0 +1,108 @@
+[
+  {
+    "session_no": 1,
+    "date": "2017-10-04",
+    "turns": [
+      {
+        "author": "customer",
+        "text": "this problem AGAIN 😑😑🙄🙄"
+      },
+      {
+        "author": "brand",
+        "text": "We take your privacy & security seriously, so we ask you to verify your info now and then: Questions? DM:"
+      }
+    ]
+  },
+  {
+    "session_no": 2,
+    "date": "2017-10-06",
+    "turns": [
+      {
+        "author": "customer",
+        "text": "hey there 👋, the battery life in my iPhone is bad, REALLY BAD. It is already restored, nothing changed. How do I fix it?"
+      },
+      {
+        "author": "brand",
+        "text": "Let's meet in a DM and work together to get your battery life issue addressed. Please tap here to continue, then tell us more:"
+      },
+      {
+        "author": "customer",
+        "text": "Things I HATE about #iOS11 : notifications view, HORRIBLE BATTERY LIFE, slow performance. I have to say this is CRAP"
+      },
+      {
+        "author": "brand",
+        "text": "We can get this figured out. Please send us a DM for more help."
+      }
+    ]
+  },
+  {
+    "session_no": 3,
+    "date": "2017-10-11",
+    "turns": [
+      {
+        "author": "customer",
+        "text": "Hey I can’t find the album RED by Taylor Swift on Music, Why? 🤔🤔 and you of course I don’t want the karaoke ver."
+      },
+      {
+        "author": "brand",
+        "text": "Great screenshot. If you tap on the > it should take you to see the full album information. Let us know what happens."
+      }
+    ]
+  },
+  {
+    "session_no": 4,
+    "date": "2017-10-17",
+    "turns": [
+      {
+        "author": "customer",
+        "text": "Hey my iPad is SOOOOOOOOOOOOOO FREAKING SLOOOW with iOS 10.0.3 let go back to is 10."
+      },
+      {
+        "author": "brand",
+        "text": "Let's work on resolving the issue with your iPad together. Please reach out to us in DM below."
+      }
+    ]
+  },
+  {
+    "session_no": 5,
+    "date": "2017-10-30",
+    "turns": [
+      {
+        "author": "customer",
+        "text": "Hey how do I turn off that stupid little photo that appears in the corner when you take a screenshot? I hate it, its annoying"
+      },
+      {
+        "author": "brand",
+        "text": "We'd love to help. The new screenshot thumbnail cannot be disabled in iOS 11. DM any additional questions."
+      }
+    ]
+  },
+  {
+    "session_no": 6,
+    "date": "2017-11-16",
+    "turns": [
+      {
+        "author": "customer",
+        "text": "OH MY FUCKING GOD I AM SO HAPPY, I have access to my account again, thank you YOU ARE GREAT 😍😍😍"
+      },
+      {
+        "author": "brand",
+        "text": "Awesome! Thanks for letting us know the issues are resolved. If you have other questions or concerns, please let us know. Have a great day."
+      }
+    ]
+  },
+  {
+    "session_no": 7,
+    "date": "2017-11-23",
+    "turns": [
+      {
+        "author": "customer",
+        "text": "what is this? Why I can’t play that song? 🙄🙄"
+      },
+      {
+        "author": "brand",
+        "text": "We know how important your music is, so we'd be happy to look into what's going on. To start, can you DM us which device and software version you're experiencing this issue on?"
+      }
+    ]
+  }
+]

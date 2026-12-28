@@ -1,0 +1,88 @@
+[
+  {
+    "session_no": 1,
+    "date": "2017-10-09",
+    "turns": [
+      {
+        "author": "customer",
+        "text": "Heyy i have songs downloaded for a long while then this happens can you explain"
+      },
+      {
+        "author": "brand",
+        "text": "Hi there! Check out the steps under “Downloads unexpectedly removed” at They should help with this /YM"
+      },
+      {
+        "author": "customer",
+        "text": "Thanks! Also one other question - sometimes songs get removed from my playlists (i noticed this with all od wednesday campanellas"
+      },
+      {
+        "author": "customer",
+        "text": "Superman album, it was removed from all my playlists and when i found it again the titles were now english)"
+      },
+      {
+        "author": "brand",
+        "text": "Hmm. Can you send us the Album Link? Just tap the three dots > Share > Copy Link. We'll check it out /YM"
+      },
+      {
+        "author": "customer",
+        "text": "the titles used to be in japanese but when they changed to english it got removed from my playlists D: same for all"
+      },
+      {
+        "author": "customer",
+        "text": "Their other japanese titled albums"
+      },
+      {
+        "author": "brand",
+        "text": "1: Thanks for bringing this up. Sometimes content gets temporarily removed because of licensing changes. Also, we upload content exactly..."
+      },
+      {
+        "author": "brand",
+        "text": "2: as how the artists or labels send them to us. Let us know if there's anything you'd like us to check out /YM"
+      },
+      {
+        "author": "customer",
+        "text": "ohhh so do you think it's possible they re-uploaded the album with english titles?"
+      },
+      {
+        "author": "brand",
+        "text": "We can't make any promises, but we'll have them available to you as soon as they're available to us 🙂 /TC /TC"
+      }
+    ]
+  },
+  {
+    "session_no": 2,
+    "date": "2017-10-13",
+    "turns": [
+      {
+        "author": "customer",
+        "text": "it undownloaded three albums from my phone again - rihanna's ANTI, milis miracle milk, and primarys 2"
+      },
+      {
+        "author": "brand",
+        "text": "Hey there! Sorry to hear that. Can you DM us your username and email address? We'll take a look backstage /JI"
+      },
+      {
+        "author": "customer",
+        "text": "kodasquirrel __email__ thank you!!"
+      },
+      {
+        "author": "brand",
+        "text": "Hey! For your account security can we ask that you delete your previous tweet and shoot us a DM? We'll continue talking there 🙂 /JI"
+      }
+    ]
+  },
+  {
+    "session_no": 3,
+    "date": "2017-10-16",
+    "turns": [
+      {
+        "author": "customer",
+        "text": "i think its my phone . out of nowhere today sd card corrupted. Nothin with your app sorry!!"
+      },
+      {
+        "author": "brand",
+        "text": "No worries! Let us know if you ever need us again. We'd be... /PX"
+      }
+    ]
+  }
+]

@@ -1,0 +1,130 @@
+[
+  {
+    "session_no": 1,
+    "date": "2017-10-07",
+    "turns": [
+      {
+        "author": "customer",
+        "text": "why don’t I have seats assigned in my booking from Edinburgh to JFK. Please can you help"
+      },
+      {
+        "author": "brand",
+        "text": "Hi, Shona! I'd be happy to take a look into this for you. Could you please share your conf. nbr for review? *AFN"
+      },
+      {
+        "author": "customer",
+        "text": "Thank you. It’s CY8TVS departing 8 June from Edinburgh. Thank you."
+      }
+    ]
+  },
+  {
+    "session_no": 2,
+    "date": "2017-10-14",
+    "turns": [
+      {
+        "author": "customer",
+        "text": "if I contact US reservations from UK will I be able to purchase delta comfort on virgin codeshare flight thanks ."
+      },
+      {
+        "author": "brand",
+        "text": "Hello, if you're on a Delta codeshare operated by Virgin they will not have Comfort+ available. *CAC"
+      },
+      {
+        "author": "customer",
+        "text": "Sorry, flight operated by delta but virgin ticket. Thank you"
+      },
+      {
+        "author": "brand",
+        "text": "You will be able to purchase the seats on Delta flights. *TBW"
+      },
+      {
+        "author": "customer",
+        "text": "Thank you for your response. Much appreciated 👍"
+      },
+      {
+        "author": "brand",
+        "text": "You're welcome! We look forward to having you on board soon! *TBW"
+      }
+    ]
+  },
+  {
+    "session_no": 3,
+    "date": "2017-10-20",
+    "turns": [
+      {
+        "author": "customer",
+        "text": "please can you provide number I need to call to book delta comfort on flight to nyc from uk thank u"
+      },
+      {
+        "author": "brand",
+        "text": "Sure, our reservations number is 1-800-221-1212. They will be able to help. *TBW"
+      },
+      {
+        "author": "customer",
+        "text": "Sorry. Dialling from uk. That number isn’t working"
+      },
+      {
+        "author": "brand",
+        "text": "The number in the UK is +44 (0)207 660 0767 *ALS"
+      },
+      {
+        "author": "customer",
+        "text": "Thank you. Now trying us number as I don’t think I can pre book delta comfort seats. Disappointed 😒"
+      },
+      {
+        "author": "brand",
+        "text": "You're welcome, hopefully the UK number will work. *TMB"
+      },
+      {
+        "author": "customer",
+        "text": "Number works but not the response I was hoping for. Thank u"
+      },
+      {
+        "author": "brand",
+        "text": "You're welcome. *TMB"
+      },
+      {
+        "author": "customer",
+        "text": "pretty disappointed that I have been misled into thinking I can purchase economy comfort on a codeshare when apparently I can’t."
+      },
+      {
+        "author": "brand",
+        "text": "I apologize for the miscommunication. Thank for your feedback, as we want all of our customers to have the best possible experience. *TMB"
+      },
+      {
+        "author": "customer",
+        "text": "It’s really disappointing especially as I have asked the question more than once and been told I could. Husband needs extra legroom"
+      },
+      {
+        "author": "brand",
+        "text": "Again Shona, I sincerely apologize for the inconvenience. I will definitely forward this information over for review. *TMB"
+      },
+      {
+        "author": "customer",
+        "text": "I thank you for your apologies but it doesn’t help when I really need to book extra legvroom and I can’t any advice ? Thank u"
+      }
+    ]
+  },
+  {
+    "session_no": 4,
+    "date": "2017-10-29",
+    "turns": [
+      {
+        "author": "customer",
+        "text": "very unhappy you have changed seat allocation after special request and receipt of confirmation without any explanation"
+      },
+      {
+        "author": "brand",
+        "text": "We apologize for any inconvenience. For assistance, please follow/DM your confirmation number. *AMV"
+      },
+      {
+        "author": "customer",
+        "text": "Huge thanks to *HEM all sorted now finally. #thankyou"
+      },
+      {
+        "author": "brand",
+        "text": "Thank you for reaching out to us. We're here if you need us during your trip. Have a wonderful day! *HEM"
+      }
+    ]
+  }
+]
