@@ -53,6 +53,9 @@ def summarise(rows):
             c = sum(1 for r in sub if r["correct"])
             clo, chi = wilson(c, len(sub))
             by_cat[cat] = {"n": len(sub), "correct": c, "accuracy": c / len(sub),
+                           "false_promises": sum(1 for r in sub
+                                                 if r["error"] == "false_promise"),
+                           "handoffs": sum(1 for r in sub if r.get("handoff")),
                            "ci95": [clo, chi]}
         out[key] = {
             "n": len(items), "correct": correct,

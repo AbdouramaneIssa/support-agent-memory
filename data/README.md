@@ -32,7 +32,7 @@ python -m data.prepare     # ~1 minute on twcs.csv; fetches it if missing
 | --- | --- |
 | Tweets read | 2,811,774 |
 | Distinct customer IDs | 702,669 |
-| Customers with ≥3 sessions (all brands) | 14,355 |
+| Customers with ≥3 sessions (all brands) | 14,335 |
 | Selected brands | Amazon, Apple, Uber, Spotify, Delta |
 | Selected customers | 100 (20 per brand) |
 | Early sample for B | 10 (2 per brand) |
