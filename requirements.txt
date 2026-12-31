@@ -8,3 +8,4 @@ tokenizers==0.23.3  # chromadb 1.5.9 does not work with tokenizers 1.x
 pandas
 kagglehub
 pytest
+openpyxl
