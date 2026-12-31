@@ -25,24 +25,36 @@ class Answer:
 def ask_json(model, system, user, schema):
     """Ask a model for an answer that must follow a JSON schema.
     Temperature 0 and a fixed seed make runs as repeatable as possible."""
-    first = _ask_json(model, system, user, schema, 300)
+    first = _ask_json(model, system, user, schema, num_predict=300)
     try:
         return _parse(first)
     except json.JSONDecodeError:
-        # The answer was cut before its end: try once more with more room.
-        second = _parse(_ask_json(model, system, user, schema, 1200))
+        # The answer was cut, or the model repeated itself: try once more, with
+        # more room and a penalty on repeated words.
+        second = _parse(_ask_json(model, system, user, schema,
+                                  num_predict=1200, repeat_penalty=1.3))
         cost = _cost(first)
         return Answer(second.data, second.tokens + cost[0], second.seconds + cost[1])
 
 
-def _ask_json(model, system, user, schema, length):
-    return _client.chat(
+def _chat(**request):
+    """Small models sometimes repeat the same words for ever. Ollama then stops
+    with an error, which we treat as an empty (unreadable) answer."""
+    try:
+        return _client.chat(**request)
+    except ollama.ResponseError as e:
+        if "repeat limit" not in str(e):
+            raise
+        return {"message": {"role": "assistant", "content": ""}}
+
+
+def _ask_json(model, system, user, schema, **options):
+    return _chat(
         model=model,
         messages=[{"role": "system", "content": system},
                   {"role": "user", "content": user}],
         format=schema,
-        options={"temperature": 0, "seed": 2026, "num_predict": length,
-                 "num_ctx": CONTEXT},
+        options={"temperature": 0, "seed": 2026, "num_ctx": CONTEXT, **options},
     )
 
 
@@ -59,7 +71,7 @@ def _cost(r):
 
 def ask_tools(model, messages, tools):
     """Let a model choose tools. Returns (message, tokens, seconds)."""
-    r = _client.chat(model=model, messages=messages, tools=tools,
-                     options={"temperature": 0, "seed": 2026, "num_predict": 300,
+    r = _chat(model=model, messages=messages, tools=tools,
+              options={"temperature": 0, "seed": 2026, "num_predict": 300,
                  "num_ctx": CONTEXT})
     return r["message"], *_cost(r)
